@@ -13,6 +13,8 @@ _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 | N-7 | Contar con la capacidad de operar y sostener la plataforma: entre esto está gestionar usuarios, atender incidentes y soporte, y analizar los datos de rastreo para mejorar el servicio.|
 | N-8 | Tener una plataforma que permita incorporar nuevos servicios en el futuro (por ejemplo alertas de salud general de la mascota) sin hacer todo el sistema de nuevo.|
 | N-9 | Poner el producto en el mercado dentro de un plazo de seis meses.|
+| N-10 | Garantizar la continuidad del rastreo durante un extravío real, y así el dueño no se quede sin información sobre su mascota porque se agote la batería del collar o por una pérdida temporal de cobertura móvil en entornos urbanos.|
+| N-11 | Aumentar la efectividad de la búsqueda y la prevención de escapes, conociendo los desplazamientos recientes de la mascota para encontrar rutas de escape y zonas frecuentadas.|
 
 
 
