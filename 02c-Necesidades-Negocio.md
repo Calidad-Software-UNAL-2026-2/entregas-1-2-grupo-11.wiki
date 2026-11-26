@@ -2,8 +2,8 @@
 
 _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 
-| ID  | Necesidad                    |
-| :-- | :--------------------------- |
+| ID  | Necesidad                    | Origen |
+| :-- | :--------------------------- | ------ |
 | N-1 | Reducir el tiempo que tarda un dueño en localizar a su mascota extraviada, y con esto; el número de mascotas que se pierden sin ser recuperadas.|
 | N-2 | Pasar de un modelo que es reactivo a uno preventivo, detectando a tiempo que la mascota salió de una zona segura.|
 | N-3 | Ampliar la cantidad o red de personas que pueden ayudar a encontrar y cuidar a una mascota, aparte de su dueño.|
