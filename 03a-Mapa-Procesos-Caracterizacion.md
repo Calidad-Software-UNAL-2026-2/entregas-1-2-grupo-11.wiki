@@ -16,7 +16,10 @@ En resumen:
 
 ## 2. Selección y tailoring de procesos
 
-De los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, seleccione los pertinentes al alcance del proyecto, clasificándolos en las tres categorías anteriores, y justifique brevemente por qué se incluye cada uno (*tailoring*). No es necesario citar textualmente ninguna cláusula en este paso — eso solo aplica al Paso 7.
+De los 30 procesos de la norma se seleccionan 21. Los procesos **clave** son
+los procesos técnicos que producen directamente el software que se entrega
+al cliente; los **estratégicos** dirigen y controlan el proyecto; los **de
+apoyo** dan servicios y recursos a los demás.
 
 ## 3. Molde de caracterización (copiar y pegar por cada proceso)
 
