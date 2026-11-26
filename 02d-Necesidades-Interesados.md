@@ -37,15 +37,15 @@ cada actor para que se cumpla la necesidad de negocio._
 
 **Necesidades sin requisito de solución en esta versión**
 
- (NI-06, NI-24, NI-26):**Comunidad y educación.** El modelo verbal menciona
+ **(NI-06, NI-24, NI-26):Comunidad y educación.** El modelo verbal menciona
    una comunidad de usuarios, pero la decisión de incluirla en el alcance se
    toma en el Paso 4 (ver 04b-Declaracion-Alcance). Mientras no se incluya, no
    tiene requisitos funcionales.
- (NI-08, NI-27): **Costo accesible.** No es una capacidad del software: se
+ **(NI-08, NI-27): Costo accesible.** No es una capacidad del software: se
    atiende con la elección de componentes de bajo costo, el presupuesto
    (Paso 6) y el contrato. RNF-15 cubre solo la parte de accesibilidad
    tecnológica (que la app funcione en teléfonos de gama baja).
- (NI-25) **Menos abandono.** Es un beneficio indirecto que resulta de cumplir
+ **(NI-25): Menos abandono.** Es un beneficio indirecto que resulta de cumplir
    NI-01, NI-02 y NI-03; no requiere funciones propias.
 
 > Los requisitos funcionales y no funcionales (desglose de estas
