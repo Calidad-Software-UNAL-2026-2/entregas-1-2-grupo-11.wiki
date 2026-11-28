@@ -4,62 +4,67 @@
 
 | Objetivo | Descripción |
 | -------- | ----------- |
-| Objetivo general | Desarrollar una plataforma web denominada PetAdopt que conecte a personas interesadas en adoptar mascotas con refugios y centros de adopción de su área, facilitando la búsqueda, el contacto y la adopción responsable. |
-| Objetivo específico 1 | Implementar perfiles personales para adoptantes y perfiles gestionables para refugios. |
-| Objetivo específico 2 | Implementar un motor de búsqueda que permita filtrar mascotas por tipo, tamaño, edad y otros criterios relevantes. |
-| Objetivo específico 3 | Implementar un canal de comunicación entre adoptantes y administradores de refugios, junto con notificaciones de nuevas mascotas que coincidan con las preferencias del adoptante. |
-| Objetivo específico 4 | Permitir la publicación y actualización de mascotas disponibles, así como la valoración de la experiencia con los refugios mediante calificaciones y reseñas. |
-| Objetivo específico 5 | Entregar una plataforma usable, segura, disponible, escalable y mantenible que cumpla los umbrales de calidad establecidos en el modelo verbal. |
-| Meta de impacto | Contribuir a que al menos 500 mascotas sean adoptadas durante el primer año y fomentar una comunidad activa de adopción responsable. La adopción real depende de usuarios y refugios externos y se registra como meta de resultado, no como funcionalidad propia del sistema. |
+| Objetivo general | Desarrollar PetTracker, un sistema compuesto por un dispositivo de rastreo GPS para el collar y una aplicación móvil que permita a los dueños localizar y proteger a sus mascotas. |
+| Objetivo específico 1 | Diseñar e integrar un dispositivo de rastreo GPS ligero y resistente al agua, apto para colocarse en el collar de la mascota, junto con el firmware necesario para reportar su ubicación. |
+| Objetivo específico 2 | Desarrollar una aplicación móvil intuitiva para Android e iOS, donde los dueños puedan registrarse, gestionar la información de sus mascotas y activar el dispositivo. |
+| Objetivo específico 3 | Mostrar en un mapa la ubicación de la mascota y notificar al dueño cuando esta salga del área de seguridad definida. |
+| Objetivo específico 4 | Permitir compartir la ubicación de la mascota con familiares o amigos y ofrecer funciones de comunidad para compartir experiencias y consejos sobre su cuidado. |
+| Objetivo específico 5 | Proveer herramientas de administración y soporte para gestionar usuarios, consultar datos de rastreo y atender consultas o reportes de incidentes. |
+| Objetivo específico 6 | Entregar un sistema usable, seguro, confiable, mantenible y compatible con Android e iOS, de acuerdo con los umbrales de calidad definidos para el proyecto. |
+| Meta de impacto | Contribuir a la seguridad y bienestar de las mascotas y brindar tranquilidad a sus dueños. La recuperación de una mascota perdida depende también de la cobertura, las condiciones de operación y la respuesta de personas externas; no se garantiza como resultado del sistema. |
 
 ## 2. Restricciones del proyecto
 
 | Tipo | Restricción |
 | ---- | ----------- |
 | Tiempo | La ejecución estimada es de seis meses, incluyendo desarrollo, pruebas y lanzamiento. |
-| Tecnología de frontend | La interfaz debe desarrollarse con HTML, CSS y JavaScript. |
-| Tecnología de backend | El backend debe desarrollarse en Python con Django. |
-| Datos | La información debe almacenarse en una base de datos SQL. |
-| Plataforma | La solución entregada es una aplicación web; no se incluyen aplicaciones móviles nativas. |
-| Rendimiento | Las cargas de páginas y las acciones críticas, incluida la búsqueda, no deben exceder 3 segundos y 2 segundos respectivamente bajo las condiciones definidas en las pruebas. |
-| Disponibilidad | El sistema debe estar operativo al menos el 99% del tiempo. |
-| Escalabilidad y carga | La plataforma debe funcionar con al menos 1.000 usuarios simultáneos sin fallos y adaptarse al crecimiento de la base de usuarios. |
-| Seguridad | La información personal debe protegirse mediante cifrado y deben realizarse pruebas periódicas de vulnerabilidad. |
-| Usabilidad | El diseño debe ser intuitivo y obtener al menos 80 puntos en la escala System Usability Scale (SUS). |
-| Accesibilidad | La interfaz debe cumplir las pautas WCAG 2.1. |
-| Mantenibilidad | El código debe estar estructurado y documentado para facilitar futuras actualizaciones y mejoras. |
-| Entorno académico | El alcance se limita a los artefactos y al desarrollo definido por la entrega; no presupone proveedores, despliegues, servicios comerciales ni aprobaciones externas no descritas en el modelo verbal. |
+| Aplicación móvil | La aplicación debe desarrollarse para Android e iOS; el modelo verbal propone React Native. |
+| Dispositivo de rastreo | El sistema integra un módulo GPS en un dispositivo ligero y resistente al agua que se coloca en el collar. El trabajo de hardware se limita al diseño/prototipo e integración con el dispositivo disponible; no comprende fabricación industrial. |
+| Comunicaciones | El dispositivo transmite su ubicación mediante redes móviles. La cobertura y disponibilidad de la red dependen del operador y del entorno. |
+| Rendimiento | El tiempo de carga de la aplicación no debe exceder 3 segundos en conexiones estándar y las funciones de rastreo deben responder en un máximo de 2 segundos, según las condiciones de prueba acordadas. |
+| Disponibilidad | Se establece como objetivo una disponibilidad del sistema del 99,9%; su verificación dependerá del entorno y las condiciones de operación definidos para las pruebas. |
+| Notificaciones | Se establece una tasa mínima de éxito del 95% en la recepción de notificaciones, medida bajo las condiciones de prueba acordadas. |
+| Compatibilidad | La solución debe ser compatible con dispositivos móviles y sistemas operativos Android e iOS contemplados en la matriz de pruebas. |
+| Escalabilidad | La arquitectura debe facilitar el crecimiento y la incorporación de funcionalidades; no se fija un umbral de usuarios simultáneos que no esté definido en el modelo verbal. |
+| Seguridad | La información personal debe protegerse mediante cifrado y deben realizarse pruebas periódicas de vulnerabilidad. |
+| Seguridad y privacidad | Los datos sensibles deben protegerse mediante cifrado, incluido el cifrado de extremo a extremo indicado en el modelo verbal, y controles de acceso para usuarios y administradores. La arquitectura debe conciliar la protección de los datos con las funciones administrativas autorizadas. |
+| Usabilidad | La aplicación debe ser intuitiva y accesible para usuarios de distintas edades, con una puntuación mínima de 80 en la escala System Usability Scale (SUS). |
+| Mantenibilidad | La arquitectura debe permitir incorporar funcionalidades futuras y facilitar el mantenimiento y las actualizaciones. |
+| Entorno académico | La declaración delimita el producto y los entregables planificados; no presupone proveedores, servicios comerciales, publicación en tiendas ni operación productiva permanente no acordados para el proyecto. |
 
 ## 3. Qué entra en el alcance
 
-- Registro y gestión de perfiles personales de adoptantes.
-- Registro y gestión de perfiles de refugios y centros de adopción.
-- Consulta y visualización de información de refugios según ubicación o preferencias del usuario.
-- Publicación, consulta y actualización de perfiles de mascotas, incluyendo su estado de adopción.
-- Búsqueda y filtrado de mascotas por tipo, tamaño, edad y otros filtros relevantes acordados durante el análisis de requisitos.
-- Recepción de notificaciones sobre nuevas mascotas disponibles que coincidan con las preferencias del adoptante.
-- Comunicación entre adoptantes y administradores de refugios mediante consultas y respuestas dentro de la plataforma.
-- Registro de calificaciones y reseñas de adoptantes sobre su experiencia con los refugios.
-- Diseño responsive e inclusivo de la interfaz web conforme a las pautas WCAG 2.1.
-- Implementación de cifrado para la protección de datos personales y pruebas de vulnerabilidad.
-- Pruebas funcionales y no funcionales de rendimiento, carga, disponibilidad, usabilidad, seguridad y mantenibilidad.
-- Preparación del lanzamiento y documentación técnica y de usuario requerida por el proyecto.
+- Registro de dueños y administración de la información de sus mascotas.
+- Diseño/prototipado e integración del dispositivo de rastreo GPS para collar, incluyendo el firmware para reportar la ubicación en modos normal y de ahorro, almacenar hasta 180 registros localmente, sincronizarlos por lotes al recuperar la cobertura y admitir actualizaciones remotas.
+- Activación y asociación del dispositivo con la mascota y la cuenta de su dueño.
+- Visualización en un mapa de la ubicación actual, la última ubicación conocida y los recorridos históricos, así como configuración de un área de seguridad.
+- Notificaciones al dueño cuando la mascota salga del área de seguridad o cuando la batería del dispositivo esté baja; la interfaz con el servicio de notificaciones móviles forma parte de la solución.
+- Compartición de la ubicación de la mascota con familiares o amigos autorizados.
+- Funciones de comunidad dentro de la aplicación para compartir experiencias y consejos sobre el cuidado de mascotas.
+- Panel de administración para gestionar usuarios, analizar datos de rastreo y atender consultas o reportes de incidentes.
+- Canal de soporte técnico accesible desde la aplicación.
+- Diseño e implementación de la plataforma y la aplicación móvil para Android e iOS, con React Native propuesto para la aplicación.
+- Integración con GPS/GNSS, redes móviles, mapas y notificaciones móviles; los proveedores concretos se seleccionarán durante el diseño y no se presuponen en esta declaración.
+- Protección de la información sensible y controles de acceso, considerando las necesidades de privacidad tanto de los dueños como de las funciones administrativas.
+- Pruebas funcionales, de integración y de validación del dispositivo, firmware, plataforma y aplicación; evaluación de rendimiento, disponibilidad, notificaciones, usabilidad, compatibilidad, seguridad y mantenibilidad según los umbrales definidos.
+- Preparación del lanzamiento y documentación técnica y de usuario requerida por el proyecto, dentro de las condiciones académicas acordadas.
 - Gestión del alcance, riesgos, estimación, cronograma, presupuesto y demás artefactos de planificación definidos en esta entrega.
 
 ## 4. Qué NO entra en el alcance
 
-- Desarrollo de aplicaciones móviles nativas para Android o iOS.
-- Gestión física de adopciones, transporte de mascotas, visitas domiciliarias, firmas notariales o entrega presencial de animales.
-- Procesos clínicos, historias médicas veterinarias, agendamiento de citas, servicios veterinarios o gestión de pagos y facturación.
-- Integración con pasarelas de pago, sistemas tributarios, redes sociales, sistemas veterinarios o plataformas externas no especificadas en el modelo verbal.
-- Operación comercial 24/7 por una organización real, contratación de proveedores de infraestructura o compra de dominios y certificados fuera del ejercicio académico.
-- Garantía de que se alcanzarán 500 adopciones reales en el primer año; esta cifra se considera una meta de impacto que depende de la participación externa de usuarios y refugios.
-- Modificación de datos o políticas de refugios ajenos sin mecanismos de administración explícitamente autorizados por el proyecto.
-- Construcción de una red comunitaria general que incluya foros sociales, donaciones o comercio de productos no asociados a los procesos de adopción descritos.
+- Fabricación industrial, producción masiva, certificación regulatoria o comercialización del dispositivo; el proyecto se limita a su diseño/prototipo e integración con hardware disponible.
+- Garantía de localización ininterrumpida o de recuperación de una mascota, especialmente cuando no haya señal GPS/GNSS o cobertura de red móvil.
+- Desarrollo de aplicaciones de escritorio o de una aplicación web como producto sustituto de las aplicaciones móviles Android e iOS.
+- Servicios veterinarios, historias clínicas, diagnóstico o alertas de salud de mascotas; estas últimas se mencionan como posible funcionalidad futura, no como parte de esta versión.
+- Gestión de rescates, transporte, búsqueda física de mascotas o coordinación con autoridades y organizaciones externas.
+- Integración con pasarelas de pago, redes sociales, plataformas veterinarias u otros servicios no especificados en el modelo verbal, aparte de las interfaces de mapas, GPS/GNSS, red móvil y notificaciones requeridas.
+- Operación comercial 24/7, contratación de infraestructura de producción o compra de cuentas de desarrollador para tiendas de aplicaciones, salvo que se acuerde expresamente como parte de la ejecución.
+- Implementación de una red social general, comercio de productos o servicios ajenos al rastreo y al intercambio de experiencias y consejos sobre el cuidado de mascotas.
+- Incorporación de métricas de capacidad o promesas de servicio que no estén definidas en los requisitos aprobados.
 
-> Los criterios de aceptación y las exclusiones no se redactan como
-> secciones separadas: quedan cubiertos implícitamente por los
-> requisitos no funcionales y por lo declarado aquí como fuera de alcance.
+> Los criterios de aceptación detallados de cada requisito se gestionan en
+> los issues de requisitos y sus pruebas asociadas. Esta declaración fija
+> los límites del producto y del trabajo del proyecto.
 
 ## 5. EDT / WBS
 
@@ -67,46 +72,47 @@ La siguiente descomposición organiza el proyecto por entregables y productos de
 
 ```mermaid
 flowchart TD
-    A[1. Proyecto PetAdopt]
+    A[1. Proyecto PetTracker]
 
     A --> B[1.1 Planificación y gestión]
     B --> B1[1.1.1 Alcance y EDT]
     B --> B2[1.1.2 Riesgos]
-    B --> B3[1.1.3 Cronograma y presupuesto]
-    B --> B4[1.1.4 Plan PMP y contrato]
+    B --> B3[1.1.3 Estimación, cronograma y presupuesto]
+    B --> B4[1.1.4 PMP y contrato]
 
     A --> C[1.2 Ingeniería de requisitos]
     C --> C1[1.2.1 Modelo y extensión verbal]
     C --> C2[1.2.2 Actores y necesidades]
-    C --> C3[1.2.3 Requisitos funcionales y no funcionales]
-    C --> C4[1.2.4 Requisitos de interfaz]
+    C --> C3[1.2.3 Requisitos funcionales]
+    C --> C4[1.2.4 Requisitos no funcionales y de calidad]
+    C --> C5[1.2.5 Requisitos de interfaz]
 
-    A --> D[1.3 Diseño de la plataforma]
-    D --> D1[1.3.1 Arquitectura web]
-    D --> D2[1.3.2 Diseño de datos SQL]
-    D --> D3[1.3.3 Diseño de interfaz accesible]
-    D --> D4[1.3.4 Definición del modelo de ciclo de vida]
+    A --> D[1.3 Arquitectura y diseño del sistema]
+    D --> D1[1.3.1 Arquitectura del dispositivo y firmware]
+    D --> D2[1.3.2 Arquitectura de plataforma y aplicación móvil]
+    D --> D3[1.3.3 Interfaces de comunicación y seguridad]
+    D --> D4[1.3.4 Diseño de interacción y mapas]
 
-    A --> E[1.4 Desarrollo]
-    E --> E1[1.4.1 Perfiles de adoptantes]
-    E --> E2[1.4.2 Perfiles y publicación de refugios]
-    E --> E3[1.4.3 Gestión de mascotas]
-    E --> E4[1.4.4 Búsqueda y filtros]
-    E --> E5[1.4.5 Comunicación y notificaciones]
-    E --> E6[1.4.6 Calificaciones y reseñas]
-    E --> E7[1.4.7 Seguridad y cifrado]
+    A --> E[1.4 Desarrollo de componentes]
+    E --> E1[1.4.1 Prototipo e integración del collar GPS]
+    E --> E2[1.4.2 Firmware de ubicación y comunicación]
+    E --> E3[1.4.3 Plataforma y servicios de rastreo]
+    E --> E4[1.4.4 Aplicación móvil y perfiles]
+    E --> E5[1.4.5 Mapas, áreas seguras y notificaciones]
+    E --> E6[1.4.6 Compartición, comunidad y soporte]
+    E --> E7[1.4.7 Panel de administración y privacidad]
 
     A --> F[1.5 Verificación y validación]
-    F --> F1[1.5.1 Pruebas funcionales]
-    F --> F2[1.5.2 Pruebas de rendimiento y carga]
-    F --> F3[1.5.3 Pruebas de seguridad y vulnerabilidad]
-    F --> F4[1.5.4 Pruebas de usabilidad y accesibilidad]
-    F --> F5[1.5.5 Corrección de defectos]
+    F --> F1[1.5.1 Verificación de firmware y dispositivo]
+    F --> F2[1.5.2 Verificación de plataforma y aplicación]
+    F --> F3[1.5.3 Integración del sistema completo]
+    F --> F4[1.5.4 Validación de campo y usabilidad]
+    F --> F5[1.5.5 Pruebas de calidad y corrección de defectos]
 
     A --> G[1.6 Preparación y entrega]
     G --> G1[1.6.1 Documentación técnica]
-    G --> G2[1.6.2 Manual de usuario]
-    G --> G3[1.6.3 Entregables del lanzamiento]
+    G --> G2[1.6.2 Guía de usuario y soporte]
+    G --> G3[1.6.3 Preparación del lanzamiento y entrega]
     G --> G4[1.6.4 Revisión final y cierre]
 ```
 
