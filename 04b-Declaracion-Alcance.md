@@ -89,7 +89,7 @@
 
 ## 5. EDT / WBS
 
-La siguiente Estructura de Desglose del Trabajo (EDT/WBS) organiza el proyecto por entregables y paquetes de trabajo alineados con el mapa de procesos del Paso 3 (`03a`) y el modelo de ciclo de vida concurrente (`04c`). Cada paquete servirá de base para los hitos (*Milestones*) y actividades (`[ACT-XX]`) del cronograma en el Paso 6.
+La siguiente Estructura de Desglose del Trabajo (EDT/WBS) organiza el proyecto por entregables y paquetes de trabajo alineados con la declaración de alcance (secciones 3 y 4), el mapa de procesos del Paso 3 (`03a`) y el modelo de ciclo de vida concurrente (`04c`). Cada paquete servirá de base para los hitos (*Milestones*) y actividades (`[ACT-XX]`) del cronograma en el Paso 6.
 
 ```mermaid
 flowchart TD
