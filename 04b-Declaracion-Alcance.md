@@ -91,49 +91,105 @@
 
 La siguiente Estructura de Desglose del Trabajo (EDT/WBS) organiza el proyecto por entregables y paquetes de trabajo alineados con la declaración de alcance (secciones 3 y 4), el mapa de procesos del Paso 3 (`03a`) y el modelo de ciclo de vida concurrente (`04c`). Cada paquete servirá de base para los hitos (*Milestones*) y actividades (`[ACT-XX]`) del cronograma en el Paso 6.
 
+> **Criterios de coherencia con el alcance (regla del 100 %):**
+> - **Ramas técnicas concurrentes (`04c`):** los entregables **1.4** (adquisición de collar comercial `6.1.1` y firmware embebido) y **1.5** (plataforma backend, app móvil React Native y componentes web autorizados) representan las dos líneas de construcción paralelas que convergen en **1.6.4 Integración extremo a extremo**.
+> - **Exclusiones respetadas (Sección 4):** no existen paquetes de trabajo para comunidad/educación (`NI-06`, `NI-24`, `NI-26`), diseño/prototipado/fabricación o homologación de hardware propio, operación comercial 24/7 ni costos recurrentes post-entrega, rescate físico ni garantía de cobertura continua, servicios veterinarios/salud, ni plataformas o integraciones no solicitadas (app de escritorio, app web sustituta, pasarelas de pago o redes sociales externas).
+
 ```mermaid
+%%{init: {'flowchart': {'curve': 'basis', 'nodeSpacing': 16, 'rankSpacing': 28, 'padding': 10}}}%%
 flowchart TD
-    A["1. Proyecto PetTracker"]
+    ROOT("1. Proyecto PetTracker<br/>Ecosistema de Software v1.0 · 6 meses")
 
-    A --> B["1.1 Planificación y gestión"]
-    B --> B1["1.1.1 Alcance, EDT y ciclo de vida"]
-    B --> B2["1.1.2 Gestión de riesgos"]
-    B --> B3["1.1.3 Estimación, cronograma y presupuesto"]
-    B --> B4["1.1.4 Aplicación normativa, PMP y contrato"]
+    ROOT --- B1("1.1 Gestión, planificación<br/>y soporte")
+    B1 --- B1_1("1.1.1 Mapa de procesos:<br/>estratégicos, apoyo y clave (03a)")
+    B1_1 --- B1_2("1.1.2 Alcance, EDT y ciclo<br/>de vida concurrente (04b, 04c)")
+    B1_2 --- B1_3("1.1.3 Gestión y Registro de<br/>Riesgos (05a, Issues)")
+    B1_3 --- B1_4("1.1.4 Estimación FPA/Planning Poker,<br/>PERT y presupuesto curva S (06)")
+    B1_4 --- B1_5("1.1.5 Aplicación normativa, procesos<br/>críticos, PMP ISO 16326 y contrato")
+    B1_5 --- B1_6("1.1.6 Infraestructura dev/pruebas y<br/>gestión de configuración (6.2.2, 6.3.5)")
 
-    A --> C["1.2 Ingeniería de requisitos"]
-    C --> C1["1.2.1 Modelo verbal y extensión"]
-    C --> C2["1.2.2 Actores y necesidades (negocio e interesados)"]
-    C --> C3["1.2.3 Requisitos funcionales y no funcionales"]
-    C --> C4["1.2.4 Requisitos de interfaz"]
+    ROOT --- B2("1.2 Ingeniería de<br/>requisitos")
+    B2 --- B2_1("1.2.1 Extensión del modelo verbal:<br/>continuidad de rastreo (01)")
+    B2_1 --- B2_2("1.2.2 Actores y necesidades<br/>sin comunidad v1.0 (02b–02d)")
+    B2_2 --- B2_3("1.2.3 Requisitos funcionales por<br/>módulo y RNF verificables (Issues)")
+    B2_3 --- B2_4("1.2.4 Requisitos de interfaz externa<br/>RI-01 a RI-08 (02e)")
 
-    A --> D["1.3 Arquitectura y diseño del sistema"]
-    D --> D1["1.3.1 Arquitectura del sistema y protocolo IoT"]
-    D --> D2["1.3.2 Diseño de seguridad E2E y anonimización"]
-    D --> D3["1.3.3 Diseño del firmware del collar"]
-    D --> D4["1.3.4 Diseño de plataforma backend, app móvil y panel"]
+    ROOT --- B3("1.3 Arquitectura y<br/>diseño")
+    B3 --- B3_1("1.3.1 Arquitectura modular/escalable,<br/>análisis (6.4.6) y protocolo IoT")
+    B3_1 --- B3_2("1.3.2 Seguridad y privacidad:<br/>cifrado E2E, roles y anonimización")
+    B3_2 --- B3_3("1.3.3 Diseño técnico del firmware<br/>embebido — Rama Firmware (6.4.5)")
+    B3_3 --- B3_4("1.3.4 Diseño de backend, app React Native,<br/>visor web y panel admin (6.4.5)")
 
-    A --> E["1.4 Adquisición de hardware y desarrollo de software"]
-    E --> E1["1.4.1 Adquisición y aceptación de collares GPS (proveedor 6.1.1)"]
-    E --> E2["1.4.2 Firmware: rastreo, ahorro de energía, modo offline y OTA"]
-    E --> E3["1.4.3 Plataforma backend, ingestión y motor de alertas"]
-    E --> E4["1.4.4 App móvil Android/iOS: cuentas, mascotas y vinculación"]
-    E --> E5["1.4.5 Mapas, geocercas, historial (7 días) y exportación GPX/KML"]
-    E --> E6["1.4.6 Compartición de ubicación (enlace web) y soporte técnico"]
-    E --> E7["1.4.7 Panel administrativo y analítica anonimizada"]
+    ROOT --- B4("1.4 Collar (6.1.1) y<br/>Firmware · Rama 1")
+    B4 --- B4_1("1.4.1 Criterios compra collar (≤45 g,<br/>IP67, GPS/GNSS, SDK) y proveedor")
+    B4_1 --- B4_2("1.4.2 Recepción y aceptación de collares<br/>comerciales (prueba y lote inicial)")
+    B4_2 --- B4_3("1.4.3 Firmware: reporte cada 30 s,<br/>nivel de batería y estado de carga")
+    B4_3 --- B4_4("1.4.4 Firmware: ahorro bajo 15 % (5 min),<br/>modo offline 180 FIFO y sync ≤60 s")
+    B4_4 --- B4_5("1.4.5 Firmware: actualización remota<br/>(OTA) y pruebas unitarias embebidas")
 
-    A --> F["1.5 Verificación, integración y validación"]
-    F --> F1["1.5.1 Verificación rama firmware (batería, 180 reg., sync)"]
-    F --> F2["1.5.2 Verificación rama plataforma y app (RF, carga, respuesta)"]
-    F --> F3["1.5.3 Integración extremo a extremo (firmware + collar + nube + app)"]
-    F --> F4["1.5.4 Validación de campo (precisión 10 m, SUS >= 80, aceptación)"]
-    F --> F5["1.5.5 Gestión y cierre de defectos"]
+    ROOT --- B5("1.5 Plataforma, app<br/>y web · Rama 2")
+    B5 --- B5_1("1.5.1 Backend: ingestión IoT, cifrado<br/>E2E, sync por lotes y motor de alertas")
+    B5_1 --- B5_2("1.5.2 Integración servicios externos<br/>(GPS/GNSS, red móvil, mapas, push, correo)")
+    B5_2 --- B5_3("1.5.3 App React Native (Android/iOS):<br/>registro/correo, mascotas, collar y batería")
+    B5_3 --- B5_4("1.5.4 App: mapa real, última ubicación,<br/>geocercas, historial 7 días y GPX/KML")
+    B5_4 --- B5_5("1.5.5 Visor web temporal de solo lectura<br/>para familiares/amigos (sin cuenta)")
+    B5_5 --- B5_6("1.5.6 Panel administrativo web: usuarios,<br/>analítica anonimizada e incidentes")
+    B5_6 --- B5_7("1.5.7 Canal de soporte técnico integrado<br/>en la app móvil y escalamiento")
 
-    A --> G["1.6 Transición, despliegue y cierre"]
-    G --> G1["1.6.1 Documentación técnica y manuales de usuario"]
-    G --> G2["1.6.2 Despliegue en producción y publicación en Google Play / App Store"]
-    G --> G3["1.6.3 Carga de firmware en lote inicial y acta de entrega"]
-    G --> G4["1.6.4 Revisión final y cierre del proyecto"]
+    ROOT --- B6("1.6 Verificación,<br/>integración y validación")
+    B6 --- B6_1("1.6.1 Verificación firmware: 24 h + 6 h,<br/>180 reg. 0 % pérdida, sync ≤60 s y OTA")
+    B6_1 --- B6_2("1.6.2 Verificación app/backend: carga ≤3 s,<br/>resp. ≤2 s, notif. ≥95 % y Android/iOS")
+    B6_2 --- B6_3("1.6.3 Verificación seguridad E2E, disp.<br/>99,9 %, MTTR ≤30 min y cierre defectos")
+    B6_3 --- B6_4("1.6.4 Integración extremo a extremo:<br/>collar + firmware + red móvil + nube + app")
+    B6_4 --- B6_5("1.6.5 Validación en campo: precisión ≤10 m<br/>a cielo abierto, SUS ≥80 y aceptación")
+
+    ROOT --- B7("1.7 Transición v1.0<br/>y cierre (sin op. 24/7)")
+    B7 --- B7_1("1.7.1 Documentación técnica del<br/>sistema y manuales de usuario")
+    B7_1 --- B7_2("1.7.2 Despliegue inicial en producción<br/>(infraestructura del cliente)")
+    B7_2 --- B7_3("1.7.3 Publicación primera versión (v1.0)<br/>en Google Play y App Store")
+    B7_3 --- B7_4("1.7.4 Carga de firmware en lote inicial<br/>de collares aceptados y acta de entrega")
+    B7_4 --- B7_5("1.7.5 Revisión final y cierre contractual<br/>(sin operación comercial 24/7)")
+
+    classDef rootStyle fill:#DC3B33,stroke:#991B1B,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef l1Blue fill:#2563EB,stroke:#1D4ED8,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef l2Blue fill:#EFF6FF,stroke:#93C5FD,stroke-width:1.5px,color:#1E3A8A
+    classDef l1Teal fill:#0D9488,stroke:#0F766E,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef l2Teal fill:#F0FDFA,stroke:#5EEAD4,stroke-width:1.5px,color:#115E59
+    classDef l1Violet fill:#7C3AED,stroke:#6D28D9,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef l2Violet fill:#F5F3FF,stroke:#C4B5FD,stroke-width:1.5px,color:#5B21B6
+    classDef l1Orange fill:#EA580C,stroke:#C2410C,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef l2Orange fill:#FFF7ED,stroke:#FDBA74,stroke-width:1.5px,color:#9A3412
+    classDef l1Emerald fill:#059669,stroke:#047857,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef l2Emerald fill:#ECFDF5,stroke:#6EE7B7,stroke-width:1.5px,color:#065F46
+    classDef l1Rose fill:#E11D48,stroke:#BE123C,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef l2Rose fill:#FFF1F2,stroke:#FDA4AF,stroke-width:1.5px,color:#9F1239
+    classDef l1Sky fill:#0284C7,stroke:#0369A1,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef l2Sky fill:#F0F9FF,stroke:#7DD3FC,stroke-width:1.5px,color:#075985
+
+    class ROOT rootStyle
+    class B1 l1Blue
+    class B1_1,B1_2,B1_3,B1_4,B1_5,B1_6 l2Blue
+    class B2 l1Teal
+    class B2_1,B2_2,B2_3,B2_4 l2Teal
+    class B3 l1Violet
+    class B3_1,B3_2,B3_3,B3_4 l2Violet
+    class B4 l1Orange
+    class B4_1,B4_2,B4_3,B4_4,B4_5 l2Orange
+    class B5 l1Emerald
+    class B5_1,B5_2,B5_3,B5_4,B5_5,B5_6,B5_7 l2Emerald
+    class B6 l1Rose
+    class B6_1,B6_2,B6_3,B6_4,B6_5 l2Rose
+    class B7 l1Sky
+    class B7_1,B7_2,B7_3,B7_4,B7_5 l2Sky
+
+    linkStyle 0,7,12,17,23,31,37 stroke:#94A3B8,stroke-width:2px
+    linkStyle 1,2,3,4,5,6 stroke:#60A5FA,stroke-width:2px
+    linkStyle 8,9,10,11 stroke:#2DD4BF,stroke-width:2px
+    linkStyle 13,14,15,16 stroke:#A78BFA,stroke-width:2px
+    linkStyle 18,19,20,21,22 stroke:#FB923C,stroke-width:2px
+    linkStyle 24,25,26,27,28,29,30 stroke:#34D399,stroke-width:2px
+    linkStyle 32,33,34,35,36 stroke:#FB7185,stroke-width:2px
+    linkStyle 38,39,40,41,42 stroke:#38BDF8,stroke-width:2px
 ```
 
 ---
