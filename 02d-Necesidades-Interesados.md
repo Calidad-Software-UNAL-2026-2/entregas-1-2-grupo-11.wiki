@@ -1,4 +1,4 @@
-# Paso 2.3 — Necesidades de los Interesados.
+# Paso 2.3 — Necesidades de los Interesados
 
 _Derivadas de los actores y las necesidades de negocio: qué necesita
 cada actor para que se cumpla la necesidad de negocio._
@@ -15,10 +15,10 @@ cada actor para que se cumpla la necesidad de negocio._
 | Dueño de mascota | **NI-08** – Contar con una solución integrada (dispositivo y app) de costo accesible. | N-4 | RNF-15 _(ver nota 2)_ |
 | Dueño de mascota | **NI-09** – Saber cuánta batería le queda al collar, si se está cargando y cuándo terminó la carga, y ser avisado antes de que se agote. _(Extensión; el estado de carga lo infirió el equipo en el Paso 2)_ | N-10 | RF-09, RF-10, RF-11, RF-13, RF-14, RNF-11 |
 | Dueño de mascota | **NI-10** – Que el collar prolongue su operación cuando la batería esté baja, mientras él busca a su mascota. _(Extensión)_ | N-10 | RF-12, RNF-02 |
-| Dueño de mascota | **NI-11** – Conocer la última ubicación válida de su mascota y la hora de ese reporte cuando se pierda la señal móvil. _(Extensión)_ | N-10, N-1 | RF-07, RF-15, RF-18 |
+| Dueño de mascota | **NI-11** – Conocer la última ubicación válida de su mascota y la hora de ese reporte cuando se pierda la señal móvil, saber si el collar está en línea o fuera de línea y recibir alerta si la falta de señal se prolonga. _(Extensión)_ | N-10, N-1 | RF-07, RF-15, RF-18 |
 | Dueño de mascota | **NI-12** – Recuperar el recorrido hecho durante una desconexión cuando el collar vuelva a tener red. _(Extensión)_ | N-10 | RF-16, RF-17, RNF-04, RNF-05 |
 | Dueño de mascota | **NI-13** – Consultar los recorridos recientes de su mascota para identificar rutas de escape y zonas que frecuenta. _(Extensión)_ | N-11 | RF-19, RF-20, RF-21, RF-22, RNF-06, RNF-07 |
-| Dueño de mascota | **NI-29** – Que el collar adquirido sea ligero, resistente al agua y dure al menos un día completo con una carga para que la mascota pueda llevarlo puesto siempre. _(Ver nota 4)_ | N-1, N-10 | RNF-01, RNF-08, RNF-19 |
+| Dueño de mascota | **NI-29** – Que el collar adquirido sea ligero, resistente al agua y dure al menos un día completo con una carga para que la mascota pueda llevarlo puesto siempre. _(Ver nota 4)_ | N-1, N-10 | RNF-01, RNF-08 |
 | Administrador de la plataforma | **NI-14** – Gestionar usuarios y sus cuentas desde un panel de control. | N-7 | RF-31 |
 | Administrador de la plataforma | **NI-15** – Analizar los datos de rastreo (agregados y anonimizados) para detectar problemas y mejorar el servicio. | N-7 | RF-30, RF-32 |
 | Administrador de la plataforma | **NI-16** – Recibir y responder reportes de incidentes de los usuarios. | N-7 | RF-29, RF-32 |
@@ -40,6 +40,10 @@ cada actor para que se cumpla la necesidad de negocio._
 1. **Nota 1 — Comunidad y educación (`NI-06`, `NI-24`, `NI-26`):** El modelo verbal menciona una comunidad de usuarios, pero por decisión formal del equipo en el Paso 4 (ver `04b-Declaracion-Alcance`) el módulo de comunidad, foros y publicación de consejos **no entra en el alcance de esta primera versión (v1.0)** para priorizar la entrega en 6 meses del núcleo de rastreo resiliente. Por tanto, estas necesidades no generan requisitos funcionales en este ciclo y quedan postergadas para versiones futuras.
 2. **Nota 2 — Costo accesible (`NI-08`, `NI-27`):** No es una funcionalidad del software; se atiende mediante la selección de un collar GPS comercial de bajo costo en el proceso de Adquisición (`6.1.1`), el presupuesto (Paso 6) y el contrato (Paso 8). `RNF-15` cubre únicamente la accesibilidad tecnológica (compatibilidad de la app con teléfonos de gama baja).
 3. **Nota 3 — Reducción de abandono (`NI-25`):** Es un beneficio indirecto derivado de satisfacer `NI-01`, `NI-02` y `NI-03`; no requiere funciones propias.
-4. **Nota 4 — Criterios físicos del collar (`NI-29`):** El equipo no diseña ni fabrica hardware; el peso máximo (≤ 45 g) y la protección IP67 se exigen como criterios técnicos de compra y aceptación al proveedor externo (`Adquisición 6.1.1`), mientras que la autonomía operativa de 24 h (+ 6 h en ahorro) se garantiza mediante la gestión energética del firmware desarrollado sobre dicho dispositivo. _(El identificador `NI-29` se agrupa junto a las demás necesidades del Dueño de mascota conservando su código original para no alterar referencias existentes en Issues)._
+4. **Nota 4 — Criterios físicos del collar (`NI-29`):** El equipo no diseña ni fabrica hardware; el peso máximo (≤ 45 g) y la protección IP67 (ambos consolidados en `RNF-08`) se exigen como criterios técnicos de compra y aceptación al proveedor externo (`Adquisición 6.1.1`), mientras que la autonomía operativa de 24 h (+ 6 h en ahorro, `RNF-01`/`RNF-02`) se garantiza mediante la gestión energética del firmware desarrollado sobre dicho dispositivo. _(El identificador `NI-29` se agrupa junto a las demás necesidades del Dueño de mascota conservando su código original para no alterar referencias existentes en Issues)._
 
-
+> Los requisitos funcionales y no funcionales (desglose de estas
+> necesidades) se gestionan como **Issues**: cada módulo es un issue padre
+> (`tipo:modulo`) y sus requisitos son sub-issues (`tipo:funcional` /
+> `tipo:no-funcional`). Se listan, agrupados por módulo, en la vista
+> "Registro de Requisitos" del GitHub Project — no en esta página.

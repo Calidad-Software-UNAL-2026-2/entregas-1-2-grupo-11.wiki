@@ -16,11 +16,25 @@ En resumen:
 
 ## 2. Selección y tailoring de procesos
 
-De los 30 procesos de la norma **ISO/IEC/IEEE 12207:2017** se seleccionan **21 procesos distintos**: **6 estratégicos** (que dirigen y controlan el proyecto y los acuerdos de adquisición/suministro), **6 de apoyo** (que proveen infraestructura, configuración, información, medición, aseguramiento de la calidad y análisis) y **9 clave/misionales** (procesos técnicos que producen directamente el software entregado al cliente).
+De los **30 procesos** de la norma **ISO/IEC/IEEE 12207:2017** se seleccionan **21 procesos distintos**: **6 estratégicos** (que dirigen y controlan el proyecto y los acuerdos de adquisición/suministro), **6 de apoyo** (que proveen infraestructura, configuración, información, medición, aseguramiento de la calidad y análisis) y **9 clave/misionales** (procesos técnicos que producen directamente el software entregado al cliente).
 
 Dado que el proyecto desarrolla dos líneas técnicas concurrentes (firmware del collar y plataforma/app móvil), tres procesos clave —*Definición del diseño (6.4.5)*, *Implementación (6.4.7)* y *Verificación (6.4.9)*— se instancian en ambas ramas, generando **24 bloques de caracterización** en total (12 bloques clave, 100 % sincronizados con `docs/mapa-procesos.md`).
 
-Los 9 procesos restantes de la norma (como gestión de portafolio, recursos humanos, operación productiva post-entrega, mantenimiento evolutivo y retiro) se omiten en el *tailoring* por corresponder al nivel organizacional o a fases posteriores al cierre del proyecto de seis meses.
+### Procesos omitidos en el *tailoring* (9 de 30)
+
+Los **9 procesos** de ISO/IEC/IEEE 12207:2017 excluidos del alcance del proyecto y su justificación normativa son:
+
+| Cláusula | Proceso omitido | Grupo en la norma | Justificación de la exclusión |
+|---|---|---|---|
+| 6.2.1 | Gestión del modelo de ciclo de vida | Habilitación organizacional | Proceso a nivel corporativo para estandarizar políticas de ciclos de vida de toda la organización; en PetTracker el ciclo de vida del proyecto se define puntualmente dentro de `Planificación del proyecto (6.3.1)` y `04c-Modelo-Ciclo-Vida`. |
+| 6.2.3 | Gestión de portafolio | Habilitación organizacional | La consultora responde a una única licitación (PetTracker); no se administra un portafolio multiprojecto dentro de este alcance. |
+| 6.2.4 | Gestión de recursos humanos | Habilitación organizacional | El equipo de 5 integrantes ya está conformado y asignado desde el inicio; la contratación, formación y carrera profesional corresponden a la organización, no al proyecto de 6 meses. |
+| 6.2.5 | Gestión de la calidad | Habilitación organizacional | En ISO/IEC/IEEE 12207:2017, `6.2.5` establece las políticas y objetivos de calidad a nivel de **toda la organización**. La calidad **a nivel del proyecto PetTracker** se cubre de forma directa y explícita mediante `Aseguramiento de la calidad (6.3.8)`, `Medición (6.3.7)`, `Verificación (6.4.9)` y `Validación (6.4.11)`. |
+| 6.2.6 | Gestión del conocimiento | Habilitación organizacional | Abarca activos reutilizables entre distintos proyectos de la empresa; la trazabilidad y documentación propia de PetTracker se cubren completamente mediante `Gestión de la información (6.3.6)` y `Gestión de la configuración (6.3.5)`. |
+| 6.4.1 | Análisis de negocio o misión | Técnicos | La problemática de negocio y el caso de oportunidad vienen definidos por el cliente en el modelo verbal (RFP); su refinamiento en necesidades de negocio (`02c`) se integra directamente al inicio de `Definición de necesidades y requisitos de los interesados (6.4.2)`. |
+| 6.4.12 | Operación | Técnicos | Corresponde a la operación diaria 24/7 del sistema tras su lanzamiento; según `04b-Declaracion-Alcance`, el alcance contractual cierra al completar `Transición (6.4.10)` y entregar en producción. |
+| 6.4.13 | Mantenimiento | Técnicos | Cubre el soporte correctivo/evolutivo post-entrega (como futuras alertas de salud o módulo de comunidad); queda fuera del contrato inicial de 6 meses. |
+| 6.4.14 | Retiro (Disposición) | Técnicos | No aplica durante la construcción y puesta en marcha inicial de la versión `1.0` del sistema. |
 
 ## 3. Caracterización de procesos seleccionados
 
@@ -30,7 +44,7 @@ Los 9 procesos restantes de la norma (como gestión de portafolio, recursos huma
 
 - **Tipo:** Estratégico
 - **Justificación de la selección:** el collar físico no lo fabrica ni diseña el equipo; se compra a un proveedor externo y debe cumplir los criterios técnicos mínimos de aceptación (peso ≤ 45 g, IP67, módulo GPS/GNSS, módem celular y capacidad de batería/memoria para soportar el firmware).
-- **Entradas:** especificaciones del dispositivo (Paso 1, RNF-01, RNF-07, RNF-08, RNF-19); arquitectura del sistema (interfaz entre el firmware y el hardware); presupuesto del proyecto.
+- **Entradas:** especificaciones del dispositivo (Paso 1, RNF-01, RNF-07, RNF-08); arquitectura del sistema (interfaz entre el firmware y el hardware, `RI-09`); presupuesto del proyecto.
 - **Actividades:** preparar la adquisición (definir especificaciones y criterios de aceptación del collar); seleccionar al proveedor; establecer el acuerdo de compra; hacer seguimiento a la entrega de unidades de prueba y del lote inicial; aceptar los collares contra los criterios definidos.
 - **Salidas:** proveedor seleccionado; acuerdo de compra; collares de prueba y lote inicial aceptados; acta de aceptación del dispositivo.
 - **Recursos:** líder del proyecto; responsable de firmware (evaluación técnica); especificaciones del Paso 1; catálogos y cotizaciones de proveedores.
@@ -66,7 +80,7 @@ Los 9 procesos restantes de la norma (como gestión de portafolio, recursos huma
 
 - **Tipo:** Estratégico
 - **Justificación de la selección:** varias decisiones tienen alternativas con costos distintos y deben quedar documentadas.
-- **Entradas:** alternativas planteadas (por ejemplo: frecuencia de reporte del collar, proveedor del hardware, esquema de cifrado y anonimización); requisitos y riesgos relacionados; análisis del sistema (6.4.6).
+- **Entradas:** alternativas planteadas (por ejemplo: frecuencia de reporte del collar, proveedor del hardware, esquema de cifrado en tránsito/reposo y anonimización); requisitos y riesgos relacionados; análisis del sistema (6.4.6).
 - **Actividades:** preparar la decisión (definir criterios y responsables); analizar la información de cada alternativa; tomar la decisión, registrarla y comunicarla.
 - **Salidas:** registro de decisiones con su justificación.
 - **Recursos:** equipo; resultados de 6.4.6; issues o páginas de la wiki para registrar las decisiones.
@@ -162,7 +176,7 @@ Los 9 procesos restantes de la norma (como gestión de portafolio, recursos huma
 
 - **Tipo:** Clave
 - **Justificación de la selección:** PetTracker reparte responsabilidades entre un collar de terceros, la red móvil, la plataforma y la app; esa división condiciona todo lo demás.
-- **Entradas:** requisitos del sistema/software; requisitos de interfaz (02e); especificaciones del collar adquirido; resultados del análisis del sistema (6.4.6).
+- **Entradas:** requisitos del sistema/software; requisitos de interfaz (02e, incluyendo `RI-09`); especificaciones del collar adquirido; resultados del análisis del sistema (6.4.6).
 - **Actividades:** preparar la definición de la arquitectura; definir los puntos de vista relevantes (dispositivo, comunicación, datos, seguridad); desarrollar y evaluar arquitecturas candidatas; relacionar la arquitectura con el diseño; gestionar la arquitectura seleccionada.
 - **Salidas:** arquitectura del sistema (componentes, interfaces y protocolo entre collar y plataforma); decisiones de seguridad y privacidad.
 - **Recursos:** arquitecto de software del equipo; herramienta libre de diagramas.
@@ -171,7 +185,7 @@ Los 9 procesos restantes de la norma (como gestión de portafolio, recursos huma
 
 - **Tipo:** Clave
 - **Justificación de la selección:** el firmware debe resolver dentro del collar el modo de ahorro, el almacenamiento offline y la sincronización.
-- **Entradas:** arquitectura del sistema; especificaciones del collar adquirido; RF-12, RF-13, RF-14, RF-16, RF-17; RNF-01, RNF-02, RNF-04.
+- **Entradas:** arquitectura del sistema; especificaciones del collar adquirido y su SDK (`RI-09`); RF-12, RF-13, RF-14, RF-16, RF-17; RNF-01, RNF-02, RNF-04.
 - **Actividades:** preparar el diseño del firmware; diseñar sus elementos (ciclo de reporte normal y de ahorro, almacenamiento en memoria local, sincronización por lotes, actualización remota); evaluar alternativas (librerías del proveedor o desarrollo propio); gestionar el diseño.
 - **Salidas:** diseño del firmware.
 - **Recursos:** responsable de firmware; documentación técnica del collar.
@@ -244,10 +258,10 @@ Los 9 procesos restantes de la norma (como gestión de portafolio, recursos huma
 - **Tipo:** Clave
 - **Justificación de la selección:** el software solo genera valor cuando el cliente lo tiene funcionando en producción.
 - **Entradas:** sistema validado; aceptación del cliente.
-- **Actividades:** preparar la transición; ejecutarla (desplegar la plataforma, publicar la app en Google Play y App Store, cargar el firmware en los collares, entregar documentación al cliente); gestionar los resultados.
+- **Actividades:** preparar la transición; ejecutarla (desplegar la plataforma, publicar la app en Google Play y App Store, cargar el firmware en el lote inicial de collares aceptados, entregar documentación al cliente); gestionar los resultados.
 - **Salidas:** sistema en producción; app publicada; acta de entrega.
 - **Recursos:** cuentas de desarrollador en las tiendas; infraestructura de producción; manuales de uso.
 
 ## 4. Diagrama del mapa de procesos
 
-_(Pendiente de incorporar en la Fase 2: diagrama gráfico de los tres tipos de procesos —estratégicos, clave en ramas paralelas y de apoyo— y sus relaciones principales)._
+_(Pendiente de incorporar el diagrama revisado manualmente por el equipo)._

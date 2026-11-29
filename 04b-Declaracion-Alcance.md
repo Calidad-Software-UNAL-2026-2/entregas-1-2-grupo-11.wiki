@@ -35,7 +35,7 @@
 | --- | --- |
 | Peso y ergonomía | Dispositivo comercial apto para mascotas pequeñas, medianas y grandes, con peso máximo de **45 gramos**. |
 | Resistencia ambiental | Certificación de resistencia al agua y polvo **IP67**. |
-| Conectividad y posicionamiento | Módulo GPS/GNSS de bajo costo y módem de red móvil compatibles con las bandas locales, con SDK/entorno de programación abierto para cargar firmware propio y soportar actualizaciones remotas (OTA). |
+| Conectividad y posicionamiento | Módulo GPS/GNSS de bajo costo y módem de red móvil compatibles con las bandas locales, con SDK/entorno de programación abierto (`RI-09`) para cargar firmware propio y soportar actualizaciones remotas (OTA). |
 | Capacidad de soporte energético y de memoria | Batería recargable y memoria flash interna suficientes para que el firmware alcance la autonomía de **24 h estándar + 6 h ahorro** y almacene al menos **180 registros** sin pérdida. |
 
 ### 2.3 Restricciones y umbrales de calidad del firmware y software (Responsabilidad directa del equipo)
@@ -49,7 +49,7 @@
 | Precisión del historial | Meta del equipo de **≤ 10 metros** de precisión espacial para posiciones mostradas en el historial, verificada en espacios a cielo abierto. |
 | Disponibilidad y recuperación | Disponibilidad objetivo de la plataforma del **99,9 %** y tiempo medio de recuperación (**MTTR**) **≤ 30 minutos** ante incidentes. |
 | Usabilidad | Diseño claro y accesible para usuarios de distintas edades, con puntuación mínima de **80 en la escala SUS** (*System Usability Scale*). |
-| Seguridad y privacidad | Protección de datos sensibles mediante **cifrado de extremo a extremo (E2E)** para la información y el historial accesible solo a cada dueño, junto con controles de acceso por rol; para compatibilizar el cifrado con la gestión operativa, el panel administrativo trabaja únicamente con **datos agregados y anonimizados**. |
+| Seguridad y privacidad | Protección de datos sensibles mediante **cifrado en tránsito (TLS 1.3)** entre collar, plataforma y aplicación, **cifrado en reposo (AES-256)** en base de datos, **control de acceso por rol** (solo el dueño accede al historial de sus mascotas; enlaces compartidos de solo lectura y temporales) y **datos agregados y anonimizados** en el panel administrativo. _Nota técnica:_ el cifrado de extremo a extremo (E2E estricto) mencionado en el modelo verbal es técnicamente incompatible con el cálculo de geocercas, el despacho de alertas en el servidor, el visor web compartido sin cuenta y la analítica agregada; esta adaptación arquitectónica se declarará y acordará formalmente con el cliente en el Contrato (Paso 8). |
 | Escalabilidad y mantenibilidad | Arquitectura modular y desacoplada que permita incorporar futuras funcionalidades (como alertas de salud veterinaria o comunidad) y actualizaciones remotas de firmware sin rehacer el sistema. |
 
 ---
@@ -58,7 +58,7 @@
 
 ### 3.1 Adquisición e integración del collar + desarrollo de firmware
 - Definición de especificaciones técnicas de compra, selección de proveedor y pruebas de aceptación de los collares GPS físicos (`Adquisición`).
-- Desarrollo, pruebas unitarias y carga de firmware en el collar para: reporte periódico (30 s), reporte de nivel de batería y estado de carga, activación automática del Modo de Ahorro de Emergencia (< 15 %, reporte cada 5 min), almacenamiento local *offline* (180 registros FIFO cuando haya GPS sin red celular), sincronización por lotes (≤ 60 s) y actualización remota (OTA).
+- Desarrollo, pruebas unitarias y carga de firmware en el collar (a través del SDK del proveedor, `RI-09`) para: reporte periódico (30 s), reporte de nivel de batería y estado de carga, activación automática del Modo de Ahorro de Emergencia (< 15 %, reporte cada 5 min), almacenamiento local *offline* (180 registros FIFO cuando haya GPS sin red celular), sincronización por lotes (≤ 60 s) y actualización remota (OTA).
 
 ### 3.2 Plataforma backend, aplicación móvil y panel administrativo
 - Registro y autenticación de dueños (con verificación por correo), gestión de perfiles de mascotas y activación/vinculación del collar.
@@ -67,11 +67,11 @@
 - Compartición segura de la ubicación de la mascota con familiares o amigos mediante enlace temporal de solo lectura accesible desde navegador web, sin requerir cuenta ni instalación de la app.
 - Panel administrativo web para gestión de cuentas de usuarios, consulta de métricas y datos de rastreo agregados/anonimizados y atención/escalamiento de reportes de incidentes.
 - Canal de soporte técnico integrado en la aplicación móvil.
-- Integración con servicios externos necesarios (GPS/GNSS, red móvil, mapas, notificaciones push, correo electrónico, navegador web, formatos GPX/KML y tiendas de aplicaciones).
+- Integración con servicios e interfaces externas necesarias (`RI-01` a `RI-09`: GPS/GNSS, red móvil, mapas, notificaciones push, correo electrónico, navegador web, formatos GPX/KML, tiendas de aplicaciones y hardware/SDK del collar).
 
 ### 3.3 Calidad, transición y gestión del proyecto
 - Verificación independiente de las ramas de firmware y plataforma/app, integración extremo a extremo (collar + red móvil + plataforma + app) y validación en campo con usuarios y mascotas (incluyendo prueba SUS y pruebas de precisión a cielo abierto).
-- Despliegue inicial de la plataforma en entorno de producción, carga del firmware en el lote inicial de collares aceptados, publicación de la primera versión  en Google Play y App Store y entrega de documentación técnica y manuales de usuario.
+- Despliegue inicial de la plataforma en entorno de producción, carga del firmware en el lote inicial de collares aceptados, publicación de la primera versión en Google Play y App Store y entrega de documentación técnica y manuales de usuario.
 - Gestión integral del proyecto y artefactos normativos de planificación (requisitos, mapa de procesos, alcance/EDT, riesgos, estimación, cronograma, presupuesto, aplicación normativa, PMP y contrato).
 
 ---
@@ -116,7 +116,7 @@ flowchart TD
 
     ROOT --- B3("1.3 Arquitectura y<br/>diseño")
     B3 --- B3_1("1.3.1 Arquitectura modular/escalable,<br/>análisis (6.4.6) y protocolo IoT")
-    B3_1 --- B3_2("1.3.2 Seguridad y privacidad:<br/>cifrado E2E, roles y anonimización")
+    B3_1 --- B3_2("1.3.2 Seguridad y privacidad: TLS 1.3,<br/>cifrado en reposo, roles y anonimización")
     B3_2 --- B3_3("1.3.3 Diseño técnico del firmware<br/>embebido — Rama Firmware (6.4.5)")
     B3_3 --- B3_4("1.3.4 Diseño de backend, app React Native,<br/>visor web y panel admin (6.4.5)")
 
@@ -128,7 +128,7 @@ flowchart TD
     B4_4 --- B4_5("1.4.5 Firmware: actualización remota<br/>(OTA) y pruebas unitarias embebidas")
 
     ROOT --- B5("1.5 Plataforma, app<br/>y web · Rama 2")
-    B5 --- B5_1("1.5.1 Backend: ingestión IoT, cifrado<br/>E2E, sync por lotes y motor de alertas")
+    B5 --- B5_1("1.5.1 Backend: ingestión IoT, TLS 1.3/reposo,<br/>sync por lotes y motor de alertas")
     B5_1 --- B5_2("1.5.2 Integración servicios externos<br/>(GPS/GNSS, red móvil, mapas, push, correo)")
     B5_2 --- B5_3("1.5.3 App React Native (Android/iOS):<br/>registro/correo, mascotas, collar y batería")
     B5_3 --- B5_4("1.5.4 App: mapa real, última ubicación,<br/>geocercas, historial 7 días y GPX/KML")
@@ -139,7 +139,7 @@ flowchart TD
     ROOT --- B6("1.6 Verificación,<br/>integración y validación")
     B6 --- B6_1("1.6.1 Verificación firmware: 24 h + 6 h,<br/>180 reg. 0 % pérdida, sync ≤60 s y OTA")
     B6_1 --- B6_2("1.6.2 Verificación app/backend: carga ≤3 s,<br/>resp. ≤2 s, notif. ≥95 % y Android/iOS")
-    B6_2 --- B6_3("1.6.3 Verificación seguridad E2E, disp.<br/>99,9 %, MTTR ≤30 min y cierre defectos")
+    B6_2 --- B6_3("1.6.3 Verificación seguridad (TLS/reposo),<br/>disp. 99,9 %, MTTR ≤30 min y defectos")
     B6_3 --- B6_4("1.6.4 Integración extremo a extremo:<br/>collar + firmware + red móvil + nube + app")
     B6_4 --- B6_5("1.6.5 Validación en campo: precisión ≤10 m<br/>a cielo abierto, SUS ≥80 y aceptación")
 
@@ -205,7 +205,7 @@ A continuación se enumeran todos los artefactos que componen este proyecto, dó
 | Actores | Wiki: `02b-Actores` | Actores y roles mencionados o inferibles del modelo verbal y de su extensión. |
 | Necesidades del negocio | Wiki: `02c-Necesidades-Negocio` | El porqué de alto nivel del proyecto: qué problema de negocio resuelve. |
 | Necesidades de los interesados | Wiki: `02d-Necesidades-Interesados` | Necesidades derivadas de los actores y de las necesidades de negocio: qué requiere cada actor para que la necesidad de negocio se satisfaga. |
-| Requisitos de interfaz | Wiki: `02e-Requisitos-Interfaz` | Interacciones con otros sistemas o servicios mencionados o inferidos (APIs, notificaciones, mapas, tiendas, etc.). |
+| Requisitos de interfaz | Wiki: `02e-Requisitos-Interfaz` | Interacciones con otros sistemas o servicios mencionados o inferidos (APIs, notificaciones, mapas, tiendas, SDK del collar, etc.). |
 | Requisitos funcionales/no funcionales | Issues: módulos (`tipo:modulo`, issues padre) y requisitos (`tipo:funcional` / `tipo:no-funcional`, sub-issues) + Project, vista **Registro de Requisitos** | Requisitos de solución: funcionales, agrupados por módulo del sistema, y no funcionales. |
 | Mapa de procesos (completo) | Wiki: `03a-Mapa-Procesos-Caracterizacion` | Selección justificada de los procesos del ciclo de vida (estratégicos, de apoyo y clave), con su desglose de Entradas, Actividades, Salidas y Recursos, y el diagrama del mapa de procesos resultante. |
 | Mapa de procesos (clave, generado) | `docs/mapa-procesos.md` | Representación interactiva, generada por el workflow de GitHub Actions, de las Entradas, Actividades, Salidas y Recursos de los procesos clave seleccionados. |
