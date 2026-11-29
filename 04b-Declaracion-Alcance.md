@@ -112,7 +112,7 @@ flowchart TD
     B2 --- B2_1("1.2.1 Extensión del modelo verbal:<br/>continuidad de rastreo (01)")
     B2_1 --- B2_2("1.2.2 Actores y necesidades<br/>sin comunidad v1.0 (02b–02d)")
     B2_2 --- B2_3("1.2.3 Requisitos funcionales por<br/>módulo y RNF verificables (Issues)")
-    B2_3 --- B2_4("1.2.4 Requisitos de interfaz externa<br/>RI-01 a RI-08 (02e)")
+    B2_3 --- B2_4("1.2.4 Requisitos de interfaz externa<br/>RI-01 a RI-09 (02e)")
 
     ROOT --- B3("1.3 Arquitectura y<br/>diseño")
     B3 --- B3_1("1.3.1 Arquitectura modular/escalable,<br/>análisis (6.4.6) y protocolo IoT")
