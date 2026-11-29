@@ -1,4 +1,4 @@
-# Paso 2.3 — Necesidades de los Interesados
+# Paso 2.3 — Necesidades de los Interesados.
 
 _Derivadas de los actores y las necesidades de negocio: qué necesita
 cada actor para que se cumpla la necesidad de negocio._
