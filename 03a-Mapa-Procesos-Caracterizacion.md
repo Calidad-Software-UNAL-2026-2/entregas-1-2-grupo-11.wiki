@@ -264,4 +264,4 @@ Los **9 procesos** de ISO/IEC/IEEE 12207:2017 excluidos del alcance del proyecto
 
 ## 4. Diagrama del mapa de procesos
 
-_(Pendiente de incorporar el diagrama revisado manualmente por el equipo)._
+![Mapa de Procesos PetTracker — ISO/IEC/IEEE 12207:2017](imagenes/mapa-procesos-pettracker.jpeg)
