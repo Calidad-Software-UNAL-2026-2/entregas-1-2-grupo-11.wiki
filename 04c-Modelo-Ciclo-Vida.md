@@ -1,9 +1,5 @@
 # Paso 4.4 — Modelo de Ciclo de Vida
 
-_Definición formal del modelo de ciclo de vida del proyecto (p. ej.
-cascada, paralelo, iterativo, incremental, etc.), a partir del mapa de
-procesos generado en el Paso 3 (ver `docs/mapa-procesos.md`)._
-
 ## Modelo seleccionado
 
 **Modelo de Desarrollo Concurrente en Ramas Paralelas (Secuencial por Fases con Bifurcación)**
@@ -50,4 +46,4 @@ La adopción de un **modelo concurrente con ramas paralelas** responde a las exi
 
 ## Diagrama del modelo de ciclo de vida
 
-_(Pendiente de incorporar el diagrama revisado manualmente por el equipo)._
+![Modelo de Ciclo de Vida en Paralelo — PetTracker](imagenes/ciclo-de-vida-pettracker.jpeg)
