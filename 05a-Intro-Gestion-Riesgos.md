@@ -1,24 +1,12 @@
 # Paso 5.1 — Introducción a la Gestión de Riesgos
 
-Redactar una breve introducción de cómo el equipo abordará la gestión
-de riesgos, mediante un ejercicio de *tailoring* de los procesos
-correspondientes de la norma de ciclo de vida (ISO/IEC/IEEE 12207:2017)
-y de los objetivos y prácticas específicas y genéricas del CMMI
-asociados a dicho proceso.
+> **Líder del ejercicio de *tailoring*:** Manuel Restrepo
+> **Revisor :** 
 
-> Este ejercicio debe ser liderado por un (1) integrante del equipo,
-> distinto de quienes lideren los ejercicios de *tailoring* de los
-> Pasos 6 y 7, de modo que — entre este paso, el Paso 6 y los tres (3)
-> procesos mínimos del Paso 7 — cada uno de los cinco integrantes del
-> equipo realice un ejercicio completo e independiente de *tailoring*
-> de ISO/IEC/IEEE 12207 y CMMI.
 
-## Desarrollo del tailoring
+## 1. Introducción
 
-_(redactar aquí)_
+### 1.1 Propósito del documento
 
----
-
-> El Registro de Riesgos completo (causa, efecto, responsable, análisis
-> cualitativo, estrategia, plan de acción) se lleva como **Issues** con
-> label `riesgo` — ver vista "Registro de Riesgos" en el Project.
+Este documento define cómo el equipo llevará a cabo la **gestión de riesgos** de PetTracker , adaptando la ISO/IEC/IEEE 12207:2017 y CMMI al proyecto. Establece la estrategia, los roles, los parámetros de análisis, el tratamiento y monitoreo. 
+Insumos:
