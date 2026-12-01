@@ -1,19 +1,18 @@
 # Paso 5.1 — Introducción a la Gestión de Riesgos
 
 > **Líder del ejercicio de *tailoring*:** Manuel Restrepo
->
-> **Revisor :** 
 
 
 ## 1. Introducción
 
-** 1.1 Propósito del documento **
+### 1.1 Propósito del documento
 
-Este documento define cómo el equipo llevará a cabo la **gestión de riesgos** de PetTracker , adaptando la ISO/IEC/IEEE 12207:2017 y CMMI al proyecto. Establece la estrategia, los roles, los parámetros de análisis, el tratamiento y monitoreo. 
-#### Insumos: 
-* línea base de requisitos (Paso 2)
-* el mapa de procesos (*Gestión de riesgos 6.3.4* quedó seleccionado como proceso estratégico) 
-* la declaración de alcance, la EDT y el modelo de ciclo de vida concurrente.
+Este documento define cómo el equipo llevará a cabo la **gestión de riesgos** de PetTracker, adaptando la ISO/IEC/IEEE 12207:2017 y CMMI al proyecto. Establece la estrategia, los roles, los parámetros de análisis, el tratamiento y monitoreo. 
+
+**Insumos:**
+* Línea base de requisitos (Paso 2).
+* Mapa de procesos (*Gestión de riesgos 6.3.4* quedó seleccionado como proceso estratégico).
+* Declaración de alcance, EDT y modelo de ciclo de vida concurrente.
 
 ### 1.2 Documentos complementarios de esta sección
 
@@ -38,11 +37,11 @@ Este documento define cómo el equipo llevará a cabo la **gestión de riesgos**
 
 ### 2.2 Proceso 6.3.4 *Risk Management*
 
-**Propósito (6.3.4.1).** Según la norma, el propósito del proceso es *"to identify, analyze, treat and monitor the risks continually"*. Según la nota de 6.3.4.1, un riesgo puede ser positivo, a esto se le llama oportunidad.
+**Propósito (6.3.4.1).** Según la norma, el propósito del proceso es *"to identify, analyze, treat and monitor the risks continually"*. Según la nota de 6.3.4.1, un riesgo positivo se conoce como oportunidad y también se gestiona en este proceso.
 
 **Contexto que justifica la adaptación.** PetTracker depende de tres factores que el equipo no controla: el **hardware de un proveedor** (el collar y su SDK), la **red móvil** y la **constelación GNSS**. A esto se suman umbrales de calidad exigentes sobre un dispositivo de 45 g (24 h de batería reportando cada 30 s, 95 % de entrega de notificaciones) y datos de ubicación que podrían revelar la rutina y el domicilio de su dueño. Por eso:
 
-- Se ejecutarán en la Entrega 1 las actividades **a** y **c**, la **b** excepto mantener el perfil, y las tareas **d.1**, **d.3** y la parte de planificación de **d.4**.
+- Se ejecutan en la Entrega 1 las actividades **a** y **c**, la **b** excepto mantener el perfil, y las tareas **d.1**, **d.3** y la parte de planificación de **d.4**.
 - La implementación del tratamiento (**d.2**) y el monitoreo (**e**) requieren el proyecto en marcha: **no se ejecutan**, pero quedan **definidos** en la sección 3.7.
 
 **Resultados esperados (6.3.4.2) y compromiso para esta entrega:**
@@ -59,15 +58,15 @@ Este documento define cómo el equipo llevará a cabo la **gestión de riesgos**
 
 | Actividad / tarea (6.3.4.3) | Decisión | Cómo se aplicará en PetTracker |
 |---|---|---|
-| **a) Plan risk management** — a.1 *"Define the risk management strategy."* | **Se aplica** | Sección 3 de esta página. Siguiendo la nota de la tarea, la estrategia tomara en cuenta los riesgos del proveedor del collar. |
-| a.2 *"Define and record the context of the Risk Management process."* | **Se aplica** | La nota la tarea pide registrar tres cosas: las perspectivas de los interesados (3.2), las categorías de riesgo (3.3) y los objetivos y restricciones con referencia a [[04b-Declaracion-Alcance]]. Según la otra nota el contexto también incluirá oportunidades. |
-| **b) Manage the risk profile** — b.1 "Define and record the risk thresholds and conditions under which a level of risk may be accepted." | **Se aplica** | Escalas, una matriz 3 × 3, umbrales de exposición y condiciones de aceptación (sección 3.4). |
+| **a) Plan risk management** — a.1 *"Define the risk management strategy."* | **Se aplica** | Sección 3 de esta página. Siguiendo la nota de la tarea, la estrategia tomará en cuenta los riesgos del proveedor del collar. |
+| a.2 *"Define and record the context of the Risk Management process."* | **Se aplica** | La nota de la tarea pide registrar tres cosas: las perspectivas de los interesados (3.2), las categorías de riesgo (3.3) y los objetivos y restricciones con referencia a [[04b-Declaracion-Alcance]]. Según la otra nota el contexto también incluirá oportunidades. |
+| **b) Manage the risk profile** — b.1 *"Define and record the risk thresholds and conditions under which a level of risk may be accepted."* | **Se aplica** | Escalas, una matriz 3 × 3, umbrales de exposición y condiciones de aceptación (sección 3.4). |
 | b.2 *"Establish and maintain a risk profile."* | **Aplicamos establecer pero solo definimos el mantenimiento** | El perfil se establecerá con los issues `[RSG-XX]` y la vista *Registro de Riesgos*. Mantenerlo es parte del monitoreo (sección 3.7.2). |
-| b.3 "Periodically provide the relevant risk profile to stakeholders based upon their needs." | **Se aplica una vez - periodicidad definida** | En la Entrega 1, el perfil se presentará al comité evaluador en la sustentación. Durante la ejecución, se presentará al cliente en cada revisión de hito. |
-| **c) Analyze risks** — c.1 *"Identify risks in the categories described in the risk management context."* | **Se aplica** | Sesión de identificación del equipo que recorrerá cada categoría de 3.3 contra cada etapa de [[04c-Modelo-Ciclo-Vida]]. |
+| b.3 *"Periodically provide the relevant risk profile to stakeholders based upon their needs."* | **Se aplica una vez - periodicidad definida** | En la Entrega 1, el perfil se presentará al comité evaluador en la sustentación. Durante la ejecución, se presentará al cliente en cada revisión de hito. |
+| **c) Analyze risks** — c.1 *"Identify risks in the categories described in the risk management context."* | **Se aplica** | Se recorre cada categoría de 3.3 contra cada etapa de [[04c-Modelo-Ciclo-Vida]] (3.6). |
 | c.2 *"Estimate the likelihood of occurrence and consequences of each identified risk."* | **Se aplica (cualitativamente)** | Escalas Baja/Media/Alta del formulario.|
 | c.3 *"Evaluate each risk against its risk thresholds."* | **Se aplica** | Cada riesgo quedará clasificado como de exposición baja, media o alta. |
-| c.4 "For each risk that does not meet its risk threshold, define and record recommended treatment strategies and measures." | **Se aplica** | Estrategia y plan de acción en cada issue. Según la nota de la tarea, las medidas informan sobre la efectividad del tratamiento: para cada riesgo se definirá un **disparador** observable. |
+| c.4 *"For each risk that does not meet its risk threshold, define and record recommended treatment strategies and measures."* | **Se aplica** | Estrategia y plan de acción en cada issue. Según la nota de la tarea, las medidas informan sobre la efectividad del tratamiento: para cada riesgo se definirá un **disparador** observable. |
 | **d) Treat risks** — d.1 *"Identify recommended alternatives for risk treatment."* | **Se aplica** | Campo *Estrategia de respuesta* (evitar / transferir / mitigar / aceptar) y plan preventivo o de contingencia. |
 |  d.2 *"Implement risk treatment alternatives"*  | **Se define, no se ejecuta** | Procedimiento de la sección 3.7.1.
 |  d.3 *"consider it a high priority and monitor it continually"* | **Se aplica como regla** | Regla de aceptación excepcional de la sección 3.4. |
@@ -86,7 +85,6 @@ Se buscará el objetivo **GG 2 Institucionalizar un proceso administrado** (*Una
 | **GP 2.4 Asignar responsabilidades** | Aplica | Roles (3.5) y *Assignee* de cada issue |
 | **GP 2.6 Administrar la configuración** | Aplica | Historial de la wiki y de los issues. Los riesgos no se borran |
 | **GP 2.7 Identificar e involucrar a los interesados** | Aplica | Perspectivas de los interesados (3.2) |
-| **GP 2.9 Evaluar adhesión objetivamente** | Aplica | Revisor independiente |
 | **SG1 Preparar la gestión del riesgo** (SP 1.1 *Determinar fuentes y categorías de riesgo*; SP 1.2 *Definir parámetros de riesgo*; SP 1.3 *Establecer una estrategia para la gestión del riesgo*) | Aplica | Secciones 3.1 a 3.4 |
 | **SG2 Identificar y analizar riesgos** (SP 2.1 *Identificar riesgos*; SP 2.2 *Evaluar, categorizar y priorizar riesgos*) | Aplica | Registro de Riesgos |
 | **SG3 Mitigar riesgos** (SP 3.1 *Desarrollar planes de mitigación de riesgo*) | Aplica | Plan de acción en cada issue |
@@ -94,7 +92,7 @@ Se buscará el objetivo **GG 2 Institucionalizar un proceso administrado** (*Una
 | PP SP 2.2 *Identificar los riesgos del proyecto* | Aplica | Cumplido por el Paso 5, como remite 04a |
 | PMC SP 1.3 *Monitorear los riesgos del proyecto* | Se define, no se ejecuta | Sección 3.7.2 |
 
-No seleccionadas: GP 2.1 y GP 2.5, por ser de la organización o de entrenamiento formal. GP 2.8 no se selecciona porque se refiere al monitoreo del proceso; el monitoreo de los riesgos se cubre con PMC SP 1.3 (3.7.2).
+*No seleccionadas:* GP 2.1 y GP 2.5, por ser de la organización o de entrenamiento formal, que no aplican a un proyecto académico. GP 2.8 y GP 2.9 evalúan el proceso mientras se ejecuta, por lo que no aplican en la Entrega 1; el monitoreo de los riesgos sí se define en 3.7.2 (PMC SP 1.3).
 
 ### 2.4 Limitaciones y adaptaciones razonadas
 
@@ -167,7 +165,6 @@ La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema 
 | **Gestor de riesgos** | Coordina el proceso, convoca las revisiones y presenta el perfil |
 | **Autoridad de aceptación** | Aprueba umbrales, acepta riesgos fuera de umbral y aprueba el uso de reservas |
 | **Dueño del riesgo** (*Assignee*) | Vigila el disparador, comenta cada revisión y activa la contingencia |
-| **Revisor independiente** | Verifica cada issue antes de la línea base |
 
 **Roles de área (dueños de riesgo)**
 
@@ -182,12 +179,11 @@ La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema 
 ### 3.6 Plan del proceso (GP 2.2)
 
 1. **Preparar** (a.1, a.2, b.1): el gestor publica esta estrategia.
-2. **Identificar** (c.1): sesión de todo el equipo que recorre cada categoría de 3.3 contra cada etapa de [[04c-Modelo-Ciclo-Vida]], con una propuesta inicial de riesgos como insumo.
+2. **Identificar** (c.1): se recorre cada categoría de 3.3 contra cada etapa de [[04c-Modelo-Ciclo-Vida]].
 3. **Analizar y evaluar** (c.2, c.3): probabilidad, impacto y exposición.
 4. **Definir respuesta** (c.4, d.1): estrategia, plan de acción y disparador.
-5. **Registrar** (b.2): cada dueño crea su issue, con *Exposición* y *Estado* = *Identificado*.
-6. **Revisar** (GP 2.9): el revisor independiente verifica el issue y deja su comentario.
-7. **Criterio de salida:** todos los riesgos registrados, con dueño y revisados. Entonces se consolida la línea base.
+5. **Registrar** (b.2): un issue `[RSG-XX]` por riesgo, con su dueño en *Assignee*, *Exposición* y *Estado* = *Identificado*.
+6. **Criterio de salida:** todos los riesgos registrados con dueño. Ese conjunto es la línea base de riesgos.
 
 ### 3.7 Tratamiento y monitoreo durante la ejecución
 
