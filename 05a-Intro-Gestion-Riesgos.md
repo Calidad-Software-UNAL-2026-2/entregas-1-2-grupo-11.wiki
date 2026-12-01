@@ -60,13 +60,13 @@ Este documento define cómo el equipo llevará a cabo la **gestión de riesgos**
 |---|---|---|
 | **a) Plan risk management** — a.1 *"Define the risk management strategy."* | **Se aplica** | Sección 3 de esta página. Siguiendo la nota de la tarea, la estrategia tomara en cuenta los riesgos del proveedor del collar. |
 | a.2 *"Define and record the context of the Risk Management process."* | **Se aplica** | La nota la tarea pide registrar tres cosas: las perspectivas de los interesados (3.2), las categorías de riesgo (3.3) y los objetivos y restricciones con referencia a [[04b-Declaracion-Alcance]]. Según la otra nota el contexto también incluirá oportunidades. |
-| **b) Manage the risk profile** — b.1 Definir y registrar los umbrales y las condiciones bajo las que un nivel de riesgo puede aceptarse | **Se aplica** | Escalas, una matriz 3 × 3, umbrales de exposición y condiciones de aceptación (sección 3.4). |
+| **b) Manage the risk profile** — b.1 "Define and record the risk thresholds and conditions under which a level of risk may be accepted." | **Se aplica** | Escalas, una matriz 3 × 3, umbrales de exposición y condiciones de aceptación (sección 3.4). |
 | b.2 *"Establish and maintain a risk profile."* | **Aplicamos establecer pero solo definimos el mantenimiento** | El perfil se establecerá con los issues `[RSG-XX]` y la vista *Registro de Riesgos*. Mantenerlo es parte del monitoreo (sección 3.7.2). |
-| b.3 Proveer periódicamente el perfil a los interesados según sus necesidades | **Se aplica una vez - periodicidad definida** | En la Entrega 1, el perfil se presentará al comité evaluador en la sustentación. Durante la ejecución, se presentará al cliente en cada revisión de hito. |
+| b.3 "Periodically provide the relevant risk profile to stakeholders based upon their needs." | **Se aplica una vez - periodicidad definida** | En la Entrega 1, el perfil se presentará al comité evaluador en la sustentación. Durante la ejecución, se presentará al cliente en cada revisión de hito. |
 | **c) Analyze risks** — c.1 *"Identify risks in the categories described in the risk management context."* | **Se aplica** | Sesión de identificación del equipo que recorrerá cada categoría de 3.3 contra cada etapa de [[04c-Modelo-Ciclo-Vida]]. |
 | c.2 *"Estimate the likelihood of occurrence and consequences of each identified risk."* | **Se aplica (cualitativamente)** | Escalas Baja/Media/Alta del formulario.|
 | c.3 *"Evaluate each risk against its risk thresholds."* | **Se aplica** | Cada riesgo quedará clasificado como de exposición baja, media o alta. |
-| c.4 Definir y registrar estrategias de tratamiento y medidas para cada riesgo que no cumpla su umbral | **Se aplica** | Estrategia y plan de acción en cada issue. Según la nota de la tarea, las medidas informan sobre la efectividad del tratamiento: para cada riesgo se definirá un **disparador** observable. |
+| c.4 "For each risk that does not meet its risk threshold, define and record recommended treatment strategies and measures." | **Se aplica** | Estrategia y plan de acción en cada issue. Según la nota de la tarea, las medidas informan sobre la efectividad del tratamiento: para cada riesgo se definirá un **disparador** observable. |
 | **d) Treat risks** — d.1 *"Identify recommended alternatives for risk treatment."* | **Se aplica** | Campo *Estrategia de respuesta* (evitar / transferir / mitigar / aceptar) y plan preventivo o de contingencia. |
 |  d.2 *"Implement risk treatment alternatives"*  | **Se define, no se ejecuta** | Procedimiento de la sección 3.7.1.
 |  d.3 *"consider it a high priority and monitor it continually"* | **Se aplica como regla** | Regla de aceptación excepcional de la sección 3.4. |
@@ -93,7 +93,7 @@ Se buscará el objetivo **GG 2 Institucionalizar un proceso administrado** (*Una
 | PP SP 2.2 *Identificar los riesgos del proyecto* | Aplica | Cumplido por el Paso 5, como remite 04a |
 | PMC SP 1.3 *Monitorear los riesgos del proyecto* | Se define, no se ejecuta | Sección 3.7.2 |
 
-*No seleccionadas:* GP 2.1 y GP 2.5, por ser de la organización o de entrenamiento formal, que no aplican a un proyecto académico. GP 2.8 y GP 2.9 se refieren al proceso y no a los riesgos; el monitoreo de riesgos sí se define en 3.7.2.
+No seleccionadas: GP 2.1 y GP 2.5, por ser de la organización o de entrenamiento formal. GP 2.8 no se selecciona porque se refiere al monitoreo del proceso; el monitoreo de los riesgos se cubre con PMC SP 1.3 (3.7.2).
 
 ### 2.4 Limitaciones y adaptaciones razonadas
 
