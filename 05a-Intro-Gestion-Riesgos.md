@@ -144,7 +144,7 @@ La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema 
 
 **Probabilidad:** Baja (1), Media (2), Alta (3).
 
-**Impacto:** Bajo (1): retraso menor de 1 semana fuera de la ruta crítica. Medio (2): retraso de 1 a 2 semanas o degradación de un RNF no contractual. Alto (3): retraso de más de 2 semanas en la ruta crítica, incumplimiento de un umbral comprometido (24 h + 6 h de batería, ≥ 95 % de notificaciones, ≤ 10 m, SUS ≥ 80), incidente de privacidad o bloqueo de la v1.0.
+**Impacto:** Bajo (1): retraso menor de 1 semana fuera de la ruta crítica. Medio (2): retraso de 1 a 2 semanas o degradación de un RNF no contractual. Alto (3): retraso de más de 2 semanas en la ruta crítica, incumplimiento de un umbral comprometido (24 h + 6 h de batería, ≥ 95 % de notificaciones, 0 % de pérdida en el buffer, SUS ≥ 80), incidente de privacidad o bloqueo de la v1.0.
 
 **Exposición = P × I**, con valores 1, 2, 3, 4, 6 y 9:
 
