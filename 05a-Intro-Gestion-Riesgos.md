@@ -42,8 +42,8 @@ Este documento define cómo el equipo llevará a cabo la **gestión de riesgos**
 
 **Contexto que justifica la adaptación.** PetTracker depende de tres factores que el equipo no controla: el **hardware de un proveedor** (el collar y su SDK), la **red móvil** y la **constelación GNSS**. A esto se suman umbrales de calidad exigentes sobre un dispositivo de 45 g (24 h de batería reportando cada 30 s, 95 % de entrega de notificaciones) y datos de ubicación que podrían revelar la rutina y el domicilio de su dueño. Por eso:
 
-- Las actividades de **planificación y análisis** (a, b y c) se ejecutarán completas en la Entrega 1.
-- Las de **tratamiento y monitoreo** requieren el proyecto ya en funcionamiento, por eso **no se ejecutan en esta entrega**, pero quedan **definidas** (sección 3.7), por si un riesgo se da.
+- Se ejecutarán en la Entrega 1 las actividades **a** y **c**, la **b** excepto mantener el perfil, y las tareas **d.1**, **d.3** y la parte de planificación de **d.4**.
+- La implementación del tratamiento (**d.2**) y el monitoreo (**e**) requieren el proyecto en marcha: **no se ejecutan**, pero quedan **definidos** en la sección 3.7.
 
 **Resultados esperados (6.3.4.2) y compromiso para esta entrega:**
 
