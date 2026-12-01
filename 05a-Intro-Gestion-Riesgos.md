@@ -1,6 +1,7 @@
 # Paso 5.1 — Introducción a la Gestión de Riesgos
 
 > **Líder del ejercicio de *tailoring*:** Manuel Restrepo
+>
 > **Revisor :** 
 
 
