@@ -49,7 +49,7 @@ Este documento define cómo el equipo llevará a cabo la **gestión de riesgos**
 | Resultado (6.3.4.2) | ¿Se logra? | Evidencia|
 |---|---|---|
 | a) *"Risks are identified."* | Sí | Issues `[RSG-XX]` en la vista *Registro de Riesgos* |
-| b) *"Risks are analyzed."* | Sí | Probabilidad, impacto y exposición en cada issue |
+| b) *"Risks are analyzed."* | Sí | Probabilidad e impacto en cada issue; exposición = P × I (sección 3.4) |
 | c) *"Risk treatment options are identified, prioritized, and selected."* | Sí | Estrategia, plan de acción y disparador en cada issue|
 | d) *"Appropriate treatment is implemented."* | Se define pero no se ejecuta | Procedimiento de tratamiento (sección 3.7.1) |
 | e) *"Risks are evaluated to assess changes in status and progress in treatment."* | Se define pero no se ejecuta | Procedimiento de monitoreo (sección 3.7.2) |
@@ -100,8 +100,7 @@ Se buscará el objetivo **GG 2 Institucionalizar un proceso administrado** (*Una
 2. **RSKM sin activos organizacionales.** RSKM es del nivel 3 y supone procesos estándar de la organización. Como somos una consultora sin esos activos, RSKM se aplica a nivel de proyecto, con GG 2 y no con GG 3.
 3. **Criterios de prioridad definidos por el equipo.** La nota de b.2 dice que la prioridad se basa en criterios de los interesados. Como la licitación no tiene un cliente con quien acordarlos, el equipo los definió a partir de las perspectivas de 3.2 y de los umbrales de los RNF. Se validarán con el cliente al firmar el contrato.
 4. **Oportunidades en un formulario de amenazas.** El formulario *Riesgo* solo ofrece estrategias para amenazas. Las oportunidades se registran con el mismo formulario y la palabra **"Oportunidad"** en el título. Se marca la estrategia simétrica (Explotar → Evitar, Compartir → Transferir, Mejorar → Mitigar, Aceptar → Aceptar) y la real se escribe al inicio del plan. Esta equivalencia es **convención del equipo**, no de la norma.
-5. **Exposición y estado fuera del formulario.** Para que la vista del Project funcione como perfil, se agregan dos campos: **Exposición** (número) y **Estado del riesgo** (selección). Esto extiende la plantilla.
-6. **Análisis solo cualitativo.** Lo permite la rúbrica. Entre riesgos de igual exposición se priorizan los de la Etapa 3 de [[04c-Modelo-Ciclo-Vida]], porque están en la ruta crítica.
+5. **Análisis solo cualitativo.** Lo permite la rúbrica. Entre riesgos de igual exposición se priorizan los de la Etapa 3 de [[04c-Modelo-Ciclo-Vida]], porque están en la ruta crítica.
 
 ---
 
@@ -109,7 +108,7 @@ Se buscará el objetivo **GG 2 Institucionalizar un proceso administrado** (*Una
 
 ### 3.1 Enfoque
 
-Cada riesgo será un issue `[RSG-XX]` creado con el formulario *Riesgo* (label `riesgo`), con su dueño en *Assignee* y visible en la vista *Registro de Riesgos* ordenada por exposición. Cada riesgo se traza a los requisitos (RF/RNF/RI) y al paquete de la EDT que afecta.
+Cada riesgo será un issue `[RSG-XX]` creado con el formulario *Riesgo* (label `riesgo`), con su dueño en *Assignee* y visible en la vista *Registro de Riesgos* del Project (filtro `label:riesgo`). Cada riesgo se traza a los requisitos (RF/RNF/RI) y al paquete de la EDT que afecta.
 
 ### 3.2 Perspectivas de los interesados (a.2, nota 1)
 
@@ -182,7 +181,7 @@ La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema 
 2. **Identificar** (c.1): se recorre cada categoría de 3.3 contra cada etapa de [[04c-Modelo-Ciclo-Vida]].
 3. **Analizar y evaluar** (c.2, c.3): probabilidad, impacto y exposición.
 4. **Definir respuesta** (c.4, d.1): estrategia, plan de acción y disparador.
-5. **Registrar** (b.2): un issue `[RSG-XX]` por riesgo, con su dueño en *Assignee*, *Exposición* y *Estado* = *Identificado*.
+5. **Registrar** (b.2): un issue `[RSG-XX]` por riesgo, con su dueño en *Assignee*.
 6. **Criterio de salida:** todos los riesgos registrados con dueño. Ese conjunto es la línea base de riesgos.
 
 ### 3.7 Tratamiento y monitoreo durante la ejecución
@@ -191,7 +190,7 @@ La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema 
 
 **Tratamiento (d.2, d.4; SP 3.2).** Las acciones preventivas se convierten en actividades `[ACT-XX]` del cronograma. Si se cumple un disparador, el dueño ejecuta la contingencia y la autoridad de aceptación aprueba el uso de la reserva. Si el tratamiento cambia un requisito o una cláusula, pasa por control de cambios antes de ejecutarse. Los riesgos de exposición 9 se escalan al cliente en un máximo de 2 días hábiles.
 
-**Monitoreo (e.1–e.3; b.2 mantener; PMC SP 1.3).** Los riesgos de exposición alta se revisan cada semana y los de media cada 2 semanas, con un comentario de revisión en el issue. La efectividad se mide volviendo a medir el disparador. Al cerrar cada etapa se revisan las perspectivas y categorías y se buscan riesgos nuevos. Cada riesgo pasa por los estados *Identificado*, *En tratamiento*, *Materializado*, *Controlado* y *Cerrado*, y nunca se borra.
+**Monitoreo (e.1–e.3; b.2 mantener; PMC SP 1.3).** Los riesgos de exposición alta se revisan cada semana y los de media cada 2 semanas, con un comentario de revisión en el issue. La efectividad se mide volviendo a medir el disparador. Al cerrar cada etapa se revisan las perspectivas y categorías y se buscan riesgos nuevos. Los cambios de estado de cada riesgo se registran con comentarios en el issue. Cuando un riesgo ya no puede ocurrir, el issue se cierra con un comentario que lo explique; nunca se borra.
 
 ---
 
