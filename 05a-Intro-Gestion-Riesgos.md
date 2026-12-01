@@ -77,38 +77,127 @@ Este documento define cómo el equipo llevará a cabo la **gestión de riesgos**
 
 ### 2.3 CMMI — Objetivo y prácticas genéricas
 
-Se buscara **GG 2 Institucionalizar un proceso administrado** (*Una Introducción a CMMI*, sección *Objetivos y Prácticas Genéricas*). La idea es que la gestión de riesgos no dependa de la memoria de una persona, sino de un registro con roles y un procedimiento.
+Se buscará el objetivo **GG 2 Institucionalizar un proceso administrado** (*Una Introducción a CMMI*), para que la gestión de riesgos dependa de un registro compartido y no de la memoria de una persona.
 
-| Práctica genérica | Decisión | Cómo se cumplirá en el proyecto |
+| Práctica (nombre textual) | Decisión | Cómo se cumple |
 |---|---|---|
-| **GP 2.2 Planificar el proceso** | Aplica | Plan del proceso de la sección 3.6: pasos, orden y criterio de salida |
-| **GP 2.3 Proveer Recursos** | Aplica | Formulario *Riesgo* de GitHub, vista *Registro de Riesgos* con los campos *Exposición* y *Estado del riesgo*, esta página de la wiki y una sesión de identificación con todo el equipo |
-| **GP 2.4 Asignar responsabilidades** | Aplica | Roles del proceso y matriz de responsabilidades (sección 3.5). El dueño de cada riesgo será el *Assignee* del issue (§1.6 de la rúbrica) |
-| **GP 2.6 Administrar la configuración** | Aplica | Historial de la wiki y de los issues. Los riesgos nunca se borran: se cierran con un comentario que lo justifica |
-| **GP 2.7 Identificar e involucrar a los interesados** | Aplica | Perspectivas de los interesados (sección 3.2), usadas para anclar la escala de impacto |
-| **GP 2.9 Evaluar adhesión objetivamente** | Aplica | El revisor independiente verificará que cada issue cumpla los criterios de la sección 3.6 antes de considerarlo parte de la línea base |
-| **GP 2.10 Revisar el estado con la alta gerencia** | Aplica | El perfil se presentará al comité evaluador en la sustentación y, durante la ejecución, al cliente en cada hito |
+| **GP 2.2 Planificar el proceso** | Aplica | Plan del proceso (3.6) |
+| **GP 2.4 Asignar responsabilidades** | Aplica | Roles (3.5) y *Assignee* de cada issue |
+| **GP 2.6 Administrar la configuración** | Aplica | Historial de la wiki y de los issues. Los riesgos no se borran |
+| **GP 2.7 Identificar e involucrar a los interesados** | Aplica | Perspectivas de los interesados (3.2) |
+| **GP 2.9 Evaluar adhesión objetivamente** | Aplica | Revisor independiente |
+| **SG1 Preparar la gestión del riesgo** (SP 1.1 *Determinar fuentes y categorías de riesgo*; SP 1.2 *Definir parámetros de riesgo*; SP 1.3 *Establecer una estrategia para la gestión del riesgo*) | Aplica | Secciones 3.1 a 3.4 |
+| **SG2 Identificar y analizar riesgos** (SP 2.1 *Identificar riesgos*; SP 2.2 *Evaluar, categorizar y priorizar riesgos*) | Aplica | Registro de Riesgos |
+| **SG3 Mitigar riesgos** (SP 3.1 *Desarrollar planes de mitigación de riesgo*) | Aplica | Plan de acción en cada issue |
+| SP 3.2 *Implementar planes de mitigación de riesgo* | Se define, no se ejecuta | Sección 3.7.1 |
+| PP SP 2.2 *Identificar los riesgos del proyecto* | Aplica | Cumplido por el Paso 5, como remite 04a |
+| PMC SP 1.3 *Monitorear los riesgos del proyecto* | Se define, no se ejecuta | Sección 3.7.2 |
 
-*No se seleccionaron:* GP 2.1, porque no se definen políticas de organización en este proyecto. GP 2.5, porque no se espera entrenamiento formal; la falta de conocimiento en firmware se trata con el riesgo `RSG-14`. GP 2.8, porque monitorear el desempeño del proceso es parte de la ejecución.
+*No seleccionadas:* GP 2.1 y GP 2.5, por ser de la organización o de entrenamiento formal, que no aplican a un proyecto académico. GP 2.8 y GP 2.9 se refieren al proceso y no a los riesgos; el monitoreo de riesgos sí se define en 3.7.2.
 
-### 2.4 CMMI — Área de proceso Gestión del Riesgo (RSKM)
+### 2.4 Limitaciones y adaptaciones razonadas
 
-| Objetivo / práctica | Decisión | Aplicación en PetTracker |
+1. **Fuente de CMMI.** *Una Introducción a CMMI* (Villagra, 2006) está basado en CMMI v1.1 y solo trae el nombre de las prácticas. Por eso las prácticas se citan por su nombre.
+2. **RSKM sin activos organizacionales.** RSKM es del nivel 3 y supone procesos estándar de la organización. Como somos una consultora sin esos activos, RSKM se aplica a nivel de proyecto, con GG 2 y no con GG 3.
+3. **Criterios de prioridad definidos por el equipo.** La nota de b.2 dice que la prioridad se basa en criterios de los interesados. Como la licitación no tiene un cliente con quien acordarlos, el equipo los definió a partir de las perspectivas de 3.2 y de los umbrales de los RNF. Se validarán con el cliente al firmar el contrato.
+4. **Oportunidades en un formulario de amenazas.** El formulario *Riesgo* solo ofrece estrategias para amenazas. Las oportunidades se registran con el mismo formulario y la palabra **"Oportunidad"** en el título. Se marca la estrategia simétrica (Explotar → Evitar, Compartir → Transferir, Mejorar → Mitigar, Aceptar → Aceptar) y la real se escribe al inicio del plan. Esta equivalencia es **convención del equipo**, no de la norma.
+5. **Exposición y estado fuera del formulario.** Para que la vista del Project funcione como perfil, se agregan dos campos: **Exposición** (número) y **Estado del riesgo** (selección). Esto extiende la plantilla.
+6. **Análisis solo cualitativo.** Lo permite la rúbrica. Entre riesgos de igual exposición se priorizan los de la Etapa 3 de [[04c-Modelo-Ciclo-Vida]], porque están en la ruta crítica.
+
+---
+
+## 3. Estrategia de gestión de riesgos
+
+### 3.1 Enfoque
+
+Cada riesgo será un issue `[RSG-XX]` creado con el formulario *Riesgo* (label `riesgo`), con su dueño en *Assignee* y visible en la vista *Registro de Riesgos* ordenada por exposición. Cada riesgo se traza a los requisitos (RF/RNF/RI) y al paquete de la EDT que afecta.
+
+### 3.2 Perspectivas de los interesados (a.2, nota 1)
+
+| Interesado | Qué le preocupa |
+|---|---|
+| Dueño de la mascota | Alertas tardías o perdidas, batería en el momento crítico y exposición de su ubicación |
+| Familiar o amigo que recibe el enlace | Que el enlace funcione en una emergencia sin cuenta, y que se pueda revocar |
+| Cliente que licita | Plazo, costo, reputación ante una filtración y que el contrato refleje lo entregado |
+| Administrador de la plataforma | Disponibilidad, atención de incidentes y acceso controlado a los datos |
+| Proveedor del collar | Plazos de fabricación, garantía del lote y soporte del SDK |
+
+### 3.3 Categorías de riesgo (a.2, nota 1; SP 1.1)
+
+La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema y faciliten la identificación a lo largo del ciclo de vida. Por eso salen de PetTracker y no de una lista genérica.
+
+| Categoría | Fuente en PetTracker | Artefactos |
 |---|---|---|
-| **SG1 Preparar la Gestión del Riesgo** — *"Se establece y mantiene una estrategia para identificar, analizar y mitigar riesgos."* | **Aplica** | Sección 3 |
-| SP 1.1 Determinar Fuentes y Categorías de Riesgo | Aplica | 8 categorías propias del dominio (3.3) |
-| SP 1.2 Definir Parámetros de Riesgo | Aplica | Escalas ancladas a los RNF y umbrales de exposición (3.4) |
-| SP 1.3 Establecer una Estrategia para la Gestión del Riesgo | Aplica | Secciones 3.1 y 3.6 |
-| **SG2 Identificar y Analizar Riesgos** — *"Los riesgos son identificados y analizados para determinar su importancia relativa."* | **Aplica** | Registro de Riesgos |
-| SP 2.1 Identificar Riesgos | Aplica | Sesión de identificación y un issue por riesgo, trazado a RF/RNF/RI y a la EDT |
-| SP 2.2 Evaluar, Categorizar y Priorizar Riesgos | Aplica | Exposición P × I y vista ordenada por exposición |
-| **SG3 Mitigar Riesgos** — *"Los riesgos son manejados y mitigados para reducir su impacto negativo en los objetivos."* | **Aplica: planes completos · implementación definida** | |
-| SP 3.1 Desarrollar Planes de Mitigación de Riesgo | Aplica | Plan de acción y disparador en cada issue |
-| SP 3.2 Implementar Planes de Mitigación de Riesgo | Se define, no se ejecuta | Procedimiento de tratamiento (3.7.1) |
+| **C1. Proveedor y hardware del collar** | Compra a un tercero; firmware atado a su SDK y a su OTA | `RI-09`, 04b §2.2, EDT 1.4.1–1.4.2 |
+| **C2. Energía y firmware** | Batería de ≤ 45 g con reporte cada 30 s | `RNF-01`, `RNF-02` |
+| **C3. Conectividad y posicionamiento** | Red móvil y GNSS, fuera del control del software | `RI-01`, `RI-02`, `RNF-04`, `RNF-05`, `RNF-07` |
+| **C4. Plataforma, app y notificaciones** | Push de Android/iOS, rendimiento y tiendas | `RI-04`, `RI-08`, `RNF-11`, `RNF-13`–`RNF-15` |
+| **C5. Seguridad y privacidad de la ubicación** | La ubicación revela rutina y domicilio; enlaces sin cuenta | `RNF-10`, `RNF-18`, `RF-27`, `RF-28` |
+| **C6. Integración** | Dos ramas que convergen en la Integración (6.4.8) | 04c Etapa 3, EDT 1.6.4 |
+| **C7. Gestión del proyecto y equipo** | Equipo de 5 personas, 6 meses | EDT 1.1, 04b |
+| **C8. Contractual y de alcance** | Modelo verbal incompleto y requisitos adaptados (cifrado E2E, 99,9 %) | 01, 04b §2.3 y §4, 08b |
 
-**Prácticas de nivel 2 que RSKM complementa:**
+### 3.4 Parámetros, umbrales y aceptación (b.1; SP 1.2)
 
-| Práctica | Decisión | Justificación |
+> El **perfil de riesgos** (b.2) es el registro de todos los riesgos con su estado, prioridad y tratamiento. Lo que el equipo y el cliente están dispuestos a aceptar son los **umbrales** de esta sección (b.1), que el perfil incluye.
+
+**Probabilidad:** Baja (1), Media (2), Alta (3).
+
+**Impacto:** Bajo (1): retraso menor de 1 semana fuera de la ruta crítica. Medio (2): retraso de 1 a 2 semanas o degradación de un RNF no contractual. Alto (3): retraso de más de 2 semanas en la ruta crítica, incumplimiento de un umbral comprometido (24 h + 6 h de batería, ≥ 95 % de notificaciones, ≤ 10 m, SUS ≥ 80), incidente de privacidad o bloqueo de la v1.0.
+
+**Exposición = P × I**, con valores 1, 2, 3, 4, 6 y 9:
+
+| Exposición | Nivel | Condición |
 |---|---|---|
-| PP — SP 2.2 Identificar los riesgos del proyecto | **Aplica** | En [[04a-Tailoring-Normativo-Planificacion-Proyecto]] esta práctica quedó remitida al Paso 5; aquí se cumple |
-| PMC — SP 1.3 Monitorear los riesgos del proyecto | **Se define, no se ejecuta** | Coherente con la actividad e) de la 12207 (3.7.2) |
+| 1–2 | Baja | Se puede aceptar; se revisa en cada hito |
+| 3–4 | Media | Requiere plan de mitigación y dueño; revisión cada 2 semanas |
+| 6–9 | Alta | Tratamiento obligatorio y contingencia con disparador; revisión semanal; candidato a la reserva del Paso 6 |
+
+**Regla de aceptación excepcional (d.3):** si el cliente acepta un riesgo de exposición 3 o más sin tratarlo, la decisión se registra como comentario en el issue y el riesgo pasa a revisión semanal.
+
+**Oportunidades:** mismas escalas, con el impacto leído como beneficio. Las de exposición 4 o más tienen plan y dueño.
+
+### 3.5 Roles
+
+**Roles del proceso**
+
+| Rol | Función |
+|---|---|
+| **Gestor de riesgos** | Coordina el proceso, convoca las revisiones y presenta el perfil |
+| **Autoridad de aceptación** | Aprueba umbrales, acepta riesgos fuera de umbral y aprueba el uso de reservas |
+| **Dueño del riesgo** (*Assignee*) | Vigila el disparador, comenta cada revisión y activa la contingencia |
+| **Revisor independiente** | Verifica cada issue antes de la línea base |
+
+**Roles de área (dueños de riesgo)**
+
+| Rol de área | Riesgos que le corresponden |
+|---|---|
+| Gerente de proyecto | C7 y C8 |
+| Líder de firmware / IoT | C1 y C2 |
+| Líder de backend / plataforma | C3 y C6 |
+| Líder de app móvil y UX | C4 |
+| Líder de calidad y seguridad | C5 |
+
+### 3.6 Plan del proceso (GP 2.2)
+
+1. **Preparar** (a.1, a.2, b.1): el gestor publica esta estrategia.
+2. **Identificar** (c.1): sesión de todo el equipo que recorre cada categoría de 3.3 contra cada etapa de [[04c-Modelo-Ciclo-Vida]], con una propuesta inicial de riesgos como insumo.
+3. **Analizar y evaluar** (c.2, c.3): probabilidad, impacto y exposición.
+4. **Definir respuesta** (c.4, d.1): estrategia, plan de acción y disparador.
+5. **Registrar** (b.2): cada dueño crea su issue, con *Exposición* y *Estado* = *Identificado*.
+6. **Revisar** (GP 2.9): el revisor independiente verifica el issue y deja su comentario.
+7. **Criterio de salida:** todos los riesgos registrados, con dueño y revisados. Entonces se consolida la línea base.
+
+### 3.7 Tratamiento y monitoreo durante la ejecución
+
+> No se ejecuta en la Entrega 1. Se define para cuando el proyecto esté en marcha.
+
+**Tratamiento (d.2, d.4; SP 3.2).** Las acciones preventivas se convierten en actividades `[ACT-XX]` del cronograma. Si se cumple un disparador, el dueño ejecuta la contingencia y la autoridad de aceptación aprueba el uso de la reserva. Si el tratamiento cambia un requisito o una cláusula, pasa por control de cambios antes de ejecutarse. Los riesgos de exposición 9 se escalan al cliente en un máximo de 2 días hábiles.
+
+**Monitoreo (e.1–e.3; b.2 mantener; PMC SP 1.3).** Los riesgos de exposición alta se revisan cada semana y los de media cada 2 semanas, con un comentario de revisión en el issue. La efectividad se mide volviendo a medir el disparador. Al cerrar cada etapa se revisan las perspectivas y categorías y se buscan riesgos nuevos. Cada riesgo pasa por los estados *Identificado*, *En tratamiento*, *Materializado*, *Controlado* y *Cerrado*, y nunca se borra.
+
+---
+
+## 4. Cómo abordará el equipo la gestión de riesgos
+
+El equipo gestionará los riesgos como un proceso administrado (GG 2), con el plan del punto 3.6 y el registro en GitHub. La estrategia incluye al proveedor del collar, porque su SDK y su OTA condicionan todo el firmware. Las ocho categorías de 3.3 salen de las características de PetTracker y las perspectivas de 3.2 anclan el impacto. Los umbrales de 3.4 indican qué se puede aceptar y qué exige tratamiento. Durante la ejecución, el seguimiento seguirá el procedimiento de 3.7.
