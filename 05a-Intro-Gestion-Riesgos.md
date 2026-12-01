@@ -6,7 +6,7 @@
 
 ## 1. Introducción
 
-### 1.1 Propósito del documento
+** 1.1 Propósito del documento **
 
 Este documento define cómo el equipo llevará a cabo la **gestión de riesgos** de PetTracker , adaptando la ISO/IEC/IEEE 12207:2017 y CMMI al proyecto. Establece la estrategia, los roles, los parámetros de análisis, el tratamiento y monitoreo. 
 #### Insumos: 
@@ -37,7 +37,7 @@ Este documento define cómo el equipo llevará a cabo la **gestión de riesgos**
 
 ### 2.2 Proceso 6.3.4 *Risk Management*
 
-**Propósito (6.3.4.1).** Según la norma, el propósito del proceso es *"to identify, analyze, treat and monitor the risks continually"*. Un riesgo puede ser positivo, a esto se le llama oportunidad.
+**Propósito (6.3.4.1).** Según la norma, el propósito del proceso es *"to identify, analyze, treat and monitor the risks continually"*. Según la nota de 6.3.4.1, un riesgo puede ser positivo, a esto se le llama oportunidad.
 
 **Contexto que justifica la adaptación.** PetTracker depende de tres factores que el equipo no controla: el **hardware de un proveedor** (el collar y su SDK), la **red móvil** y la **constelación GNSS**. A esto se suman umbrales de calidad exigentes sobre un dispositivo de 45 g (24 h de batería reportando cada 30 s, 95 % de entrega de notificaciones) y datos de ubicación que podrían revelar la rutina y el domicilio de su dueño. Por eso:
 
@@ -129,7 +129,7 @@ La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema 
 | Categoría | Fuente en PetTracker | Artefactos |
 |---|---|---|
 | **C1. Proveedor y hardware del collar** | Compra a un tercero; firmware atado a su SDK y a su OTA | `RI-09`, 04b §2.2, EDT 1.4.1–1.4.2 |
-| **C2. Energía y firmware** | Batería de ≤ 45 g con reporte cada 30 s | `RNF-01`, `RNF-02` |
+| **C2. Energía y firmware** | Collar de ≤ 45 g con reporte cada 30 s | `RNF-01`, `RNF-02` |
 | **C3. Conectividad y posicionamiento** | Red móvil y GNSS, fuera del control del software | `RI-01`, `RI-02`, `RNF-04`, `RNF-05`, `RNF-07` |
 | **C4. Plataforma, app y notificaciones** | Push de Android/iOS, rendimiento y tiendas | `RI-04`, `RI-08`, `RNF-11`, `RNF-13`–`RNF-15` |
 | **C5. Seguridad y privacidad de la ubicación** | La ubicación revela rutina y domicilio; enlaces sin cuenta | `RNF-10`, `RNF-18`, `RF-27`, `RF-28` |
