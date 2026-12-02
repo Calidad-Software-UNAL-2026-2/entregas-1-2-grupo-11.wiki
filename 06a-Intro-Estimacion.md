@@ -1,5 +1,7 @@
 # Paso 6.1 — Introducción a Estimación, Cronograma y Presupuesto
 
+>Lider del ejercicio del tailoring: Samuel Abreu Vélez
+
 Redactar una breve introducción de cómo el equipo abordará la
 estimación de esfuerzos, el cronograma y el presupuesto, mediante un
 ejercicio de *tailoring* de los procesos correspondientes de la norma
