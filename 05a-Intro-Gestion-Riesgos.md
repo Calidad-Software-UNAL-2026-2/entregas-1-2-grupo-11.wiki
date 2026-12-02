@@ -171,11 +171,11 @@ El equipo de trabajo decidió asignar un rol a cada uno de los miembros del equi
 
 | Rol de área | Riesgos que le corresponden | Miembro del equipo |
 |---|---|
-| Gerente de proyecto | C7 y C8 | |
-| Líder de firmware / IoT | C1 y C2 | |
-| Líder de backend / plataforma | C3 y C6 | |
-| Líder de app móvil y UX | C4 | |
-| Líder de calidad y seguridad | C5 | |
+| Gerente de proyecto | C7 y C8 | Gian Carlo Mier |
+| Líder de firmware / IoT | C1 y C2 | Medina |
+| Líder de backend / plataforma | C3 y C6 | Samuel Abreu |
+| Líder de app móvil y UX | C4 | Jeremy Paez|
+| Líder de calidad y seguridad | C5 | Manuel Restrepo |
 
 
 
