@@ -167,13 +167,17 @@ La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema 
 
 **Roles de área (dueños de riesgo)**
 
-| Rol de área | Riesgos que le corresponden |
+El equipo de trabajo decidió asignar un rol a cada uno de los miembros del equipo para asignar un encargado en los issues.
+
+| Rol de área | Riesgos que le corresponden | Miembro del equipo |
 |---|---|
-| Gerente de proyecto | C7 y C8 |
-| Líder de firmware / IoT | C1 y C2 |
-| Líder de backend / plataforma | C3 y C6 |
-| Líder de app móvil y UX | C4 |
-| Líder de calidad y seguridad | C5 |
+| Gerente de proyecto | C7 y C8 | |
+| Líder de firmware / IoT | C1 y C2 | |
+| Líder de backend / plataforma | C3 y C6 | |
+| Líder de app móvil y UX | C4 | |
+| Líder de calidad y seguridad | C5 | |
+
+
 
 ### 3.6 Plan del proceso (GP 2.2)
 
