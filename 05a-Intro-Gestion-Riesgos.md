@@ -170,7 +170,7 @@ La nota 1 de a.2 pide categorías que incluyan las áreas técnicas del sistema 
 El equipo de trabajo decidió asignar un rol a cada uno de los miembros del equipo para asignar un encargado en los issues.
 
 | Rol de área | Riesgos que le corresponden | Miembro del equipo |
-|---|---|
+|---|---|---|
 | Gerente de proyecto | C7 y C8 | Gian Carlo Mier |
 | Líder de firmware / IoT | C1 y C2 | Medina |
 | Líder de backend / plataforma | C3 y C6 | Samuel Abreu |
