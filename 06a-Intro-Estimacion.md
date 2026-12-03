@@ -108,7 +108,8 @@ resultados finales de ambas técnicas._
 | FPA | **268 puntos sin ajustar → 327 puntos ajustados (≈ 2.289 horas de trabajo)** | Contamos 7 grupos de datos propios, 3 conexiones externas, 19 entradas de datos, 13 reportes/alertas y 10 consultas. Como el sistema requiere telemetría cada 30 s, guardado *offline* de 180 posiciones y alertas rápidas ($\le 2\text{ s}$), aplicamos un factor de dificultad de **1,22** y **7 horas por punto**. |
 | Planning Poker | **156 Story Points (≈ 2.340 horas de trabajo)** | Entre los 5 integrantes votamos la dificultad de los 32 requisitos funcionales y las tareas de gestión, compra de collares, pruebas y lanzamiento. Equivale a **26 semanas (6 meses)** trabajando **90 horas semanales** entre todo el equipo. Ambos métodos dan resultados casi iguales (diferencia de solo **2,2 %**). |
 
-[Estimacion-Esfuerzos-PetTracker.xlsx](https://github.com/user-attachments/files/35818189/Estimacion-Esfuerzos-PetTracker.xlsx)
+[Estimacion-Esfuerzos-PetTracker.xlsx](https://github.com/user-attachments/files/35818316/Estimacion-Esfuerzos-PetTracker.xlsx)
+
 
 
 
