@@ -54,15 +54,15 @@ Este presupuesto aplica la tarea 3 de `6.3.1.3 b)` de ISO/IEC/IEEE 12207:2017 (*
 
 ### 2.1 De dónde sale la reserva de contingencia
 
-| Categoría de riesgo (05a §3.3) | Riesgos | Qué cubre si se activa la contingencia | Costo (COP) | Mes |
+| Categoría de riesgo (05a §3.3) | Riesgos (exposición P × I) | Qué cubre si se activa la contingencia | Costo (COP) | Mes |
 | --- | --- | --- | ---: | --- |
-| C1. Proveedor y hardware del collar | [RSG-XX] | Reponer 20 collares rechazados en la aceptación ($4.400.000) y envío urgente ($413.000) | $4.813.000 | 4 |
-| C2. Energía y firmware | [RSG-XX] | 70 h extra para rediseñar los ciclos de reporte si no se alcanzan 24 h + 6 h | $3.780.000 | 3–4 |
-| C6. Integración | [RSG-XX] | 60 h extra para corregir fallos de protocolo, sincronización u OTA y repetir pruebas | $3.240.000 | 5 |
-| C3. Conectividad y posicionamiento | [RSG-XX] | 40 h extra de pruebas de campo y ajuste de geocercas para evitar falsas alertas | $2.160.000 | 5 |
+| C1. Proveedor y hardware del collar | `[RSG-01]` (6) | Activar el proveedor alterno precalificado: recomprar 20 collares ($4.400.000) con envío urgente ($413.000) | $4.813.000 | 4 |
+| C2. Energía y firmware | `[RSG-02]` (9), `[RSG-14]` (6) | 70 h extra para rediseñar los ciclos de reporte si no se alcanzan 24 h + 6 h | $3.780.000 | 3–4 |
+| C6. Integración | `[RSG-11]` (6), `[RSG-10]` (6) | 60 h extra para corregir fallos de protocolo, sincronización u OTA y repetir pruebas | $3.240.000 | 5 |
+| C3. Conectividad y posicionamiento | `[RSG-03]` (6), `[RSG-04]` (6) | 40 h extra de pruebas de campo y ajuste de geocercas para evitar falsas alertas | $2.160.000 | 5 |
 | **Total** | | | **$13.993.000** | |
 
-> Las horas extra se valoran a la tarifa media de $54.000/h.
+> Las horas extra se valoran a la tarifa media de $54.000/h. Los demás riesgos de exposición alta (`[RSG-05]`, `[RSG-06]`, `[RSG-07]`, `[RSG-08]` y `[RSG-13]`) tienen contingencias que no requieren dinero adicional (cláusulas del contrato, margen de 2 semanas antes de la entrega o rediseño dentro de las horas planificadas). `[RSG-16]` (exposición 3) se transfiere al proveedor mediante la garantía de reposición, y el sobrecosto aceptado de `[RSG-15]` (exposición 2) se cubre con el saldo que quede de esta reserva.
 
 **Línea base del presupuesto** = costo base + contingencia = **$153.923.000 COP**.
 **Presupuesto total** = línea base + reserva de gestión = **$160.919.500 COP**.
@@ -92,13 +92,13 @@ Costo planeado por mes y acumulado, construido con el cronograma de la vista *Ro
 
 ## 4. Resumen del trabajo en GitHub Projects
 
-El cronograma de **PetTracker v1.0** está en el Project del equipo (vista *Roadmap*): **7 Milestones**, uno por entregable de primer nivel de la EDT (`1.1` a `1.7`, con su semana y criterio de cierre en [[06a-Intro-Estimacion]] §4), y actividades `[ACT-XX]` (`label:actividad`) a lo largo de **26 semanas**, con **2.340 horas-persona** en total.
+El cronograma de **PetTracker v1.0** está en el Project del equipo (vista *Roadmap*): **6 Milestones** (M1 a M6, que siguen las etapas del ciclo de vida; sus paquetes de la EDT, semana y criterio de cierre están en [[06a-Intro-Estimacion]] §4) y **20 actividades** `[ACT-01]`–`[ACT-20]` (`label:actividad`) a lo largo de **26 semanas**, con **2.340 horas-persona** en total.
 
-* **Trabajo en paralelo.** Los Milestones `1.2` y `1.3` cierran los requisitos y la arquitectura en las semanas 3 y 4. Desde ahí el cronograma se divide en dos ramas, como en el ciclo de vida concurrente:
-  * **Rama 1 (`1.4` Collar y firmware):** compra y aceptación de los collares (`6.1.1`) y firmware (reporte cada 30 s, modo de ahorro bajo el 15 %, memoria offline de 180 registros FIFO, sincronización en $\le 60$ s y OTA). Cierra en la semana 18.
-  * **Rama 2 (`1.5` Plataforma, app y web):** backend con TLS 1.3 y AES-256, motor de geocercas y alertas ($\le 2$ s), app en React Native, visor web de enlaces temporales y panel administrativo. Cierra en la semana 18.
-  * **Convergencia y cierre (`1.6` y `1.7`):** integración extremo a extremo (`1.6.4`) y validación en campo (`1.6.5`) hasta la semana 22; despliegue v1.0, publicación en las tiendas y carga del firmware en el lote inicial hasta la semana 26.
+* **Trabajo en paralelo.** El Milestone M1 cierra la línea base, la infraestructura y la arquitectura en la semana 4. Desde ahí el cronograma se divide en dos ramas, como en el ciclo de vida concurrente:
+  * **Rama 1 (`1.4` Collar y firmware):** compra y aceptación de los collares (`6.1.1`, M2) y firmware (reporte cada 30 s, modo de ahorro bajo el 15 %, memoria offline de 180 registros FIFO, sincronización en $\le 60$ s y OTA) (M3). Cierra en la semana 18.
+  * **Rama 2 (`1.5` Plataforma, app y web):** backend con TLS 1.3 y AES-256, motor de geocercas y alertas ($\le 2$ s), app en React Native, visor web de enlaces temporales y panel administrativo (M4). Cierra en la semana 18.
+  * **Convergencia y cierre (`1.6` y `1.7`):** integración extremo a extremo (`1.6.4`, M5) hasta la semana 22; validación en campo (`1.6.5`), despliegue v1.0, publicación en las tiendas y carga del firmware en el lote inicial (M6) hasta la semana 26.
 * **PERT.** Cada `[ACT-XX]` tiene en su issue la estimación optimista ($O$), más probable ($M$) y pesimista ($P$) en días, el tiempo esperado $t_e = \frac{O + 4M + P}{6}$, la desviación estándar $\sigma = \frac{P - O}{6}$, las predecesoras, los tiempos más tempranos y más tardíos, la holgura y la semana de inicio y fin.
-* **Ruta crítica (`label:ruta-critica`).** Las actividades con holgura cero forman la cadena: arquitectura y protocolo IoT → compra y aceptación de los collares (`6.1.1`) → firmware offline (180 registros) y sincronización ($\le 60$ s) → pruebas de autonomía (24 h + 6 h) → integración extremo a extremo → validación en campo → carga del firmware en el lote inicial y liberación v1.0. Depende del proveedor del collar, por eso los riesgos C1 tienen la mayor parte de la contingencia.
+* **Ruta crítica (`label:ruta-critica`).** Las actividades con holgura cero forman la cadena: arquitectura y protocolo IoT (`[ACT-03]`) → kits de desarrollo y validación del SDK (`[ACT-05]`) → firmware offline (180 registros) y sincronización ($\le 60$ s) → verificación del firmware y pruebas de autonomía (24 h + 6 h) (`[ACT-10]`) → integración extremo a extremo (`[ACT-16]`) → validación en campo (`[ACT-17]`) → carga del firmware en el lote inicial y liberación v1.0. Depende del SDK del proveedor del collar (`[RSG-01]`), por eso los riesgos C1 tienen la mayor parte de la contingencia. La aceptación del lote inicial (`[ACT-06]`) tiene holgura porque termina antes de que acabe la verificación del firmware.
 
 **Conclusión.** La carga del equipo se mantiene constante en 90 h/semana; el costo mensual sube en los meses 3 y 4 porque esos meses tienen cinco semanas, se compra el lote inicial y se concentra la contingencia de firmware y del proveedor, y baja al final, cuando solo quedan el despliegue y el cierre. El cronograma y la curva S coinciden mes a mes y terminan en la semana 26 con **$153.923.000 COP** de línea base.
