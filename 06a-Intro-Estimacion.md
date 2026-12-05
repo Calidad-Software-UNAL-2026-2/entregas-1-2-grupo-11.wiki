@@ -18,12 +18,12 @@ Este documento establece la adaptación normativa (*tailoring*) de **ISO/IEC/IEE
 
 | Artefacto | Qué contiene | Relación con este paso |
 | --- | --- | --- |
-| Issues + vista **Registro de Requisitos** | Módulos, 32 requisitos funcionales (`RF-01`–`RF-32`) y 18 RNF (`RNF-01`–`RNF-18`) | Base del conteo FPA y de las historias estimadas en Planning Poker |
+| Issues + vista **Registro de Requisitos** | 7 módulos (`MOD-00`–`MOD-06`), 32 requisitos funcionales (`RF-01`–`RF-32`) y 17 RNF (`RNF-01`–`RNF-18`; el antiguo `RNF-03` quedó cubierto por `RNF-11`) | Base del conteo FPA y de las historias estimadas en Planning Poker |
 | [[02e-Requisitos-Interfaz]] | 9 interfaces externas (`RI-01` a `RI-09`) | Define los archivos de interfaz externa (`EIF`) y parte de las transacciones (`EI`/`EO`/`EQ`) del FPA |
 | [[04b-Declaracion-Alcance]] | Objetivos, restricciones (6 meses, sin fabricación de hardware ni operación 24/7) y EDT (`1.1`–`1.7`, 36 paquetes) | Paquetes de trabajo que originan los hitos y las actividades `[ACT-XX]` |
 | [[04c-Modelo-Ciclo-Vida]] | Ciclo de vida concurrente en dos ramas (Rama 1: Collar/Firmware; Rama 2: Plataforma/App/Web) | Define el paralelismo y el punto de convergencia (`1.6.4`) para PERT y ruta crítica |
 | [[05a-Intro-Gestion-Riesgos]] + vista **Registro de Riesgos** | Riesgos `[RSG-XX]` con su exposición | Sustenta la reserva de contingencia |
-| Milestones + Issues `label:actividad` + vista **Roadmap** | 7 hitos, actividades `[ACT-XX]` con PERT, ruta crítica y Gantt | Cronograma derivado de este ejercicio |
+| Milestones + Issues `label:actividad` + vista **Roadmap** | 6 hitos (M1–M6), 20 actividades `[ACT-01]`–`[ACT-20]` con PERT, ruta crítica y Gantt | Cronograma derivado de este ejercicio |
 | [[06b-Presupuesto-Curva-S]] | Desglose del costo base, reservas y curva S | Línea base de costo derivada de este ejercicio |
 | `Estimacion-Esfuerzos-PetTracker.xlsx` (adjunto al final de esta página) | Hojas de FPA, Planning Poker, PERT/ruta crítica y presupuesto | Fuente de todos los cálculos |
 
@@ -58,7 +58,7 @@ Este documento establece la adaptación normativa (*tailoring*) de **ISO/IEC/IEE
 | --- | --- | --- |
 | **6.3.1.3 a) Define the project** | **Insumo previo** | Ejecutada en el Paso 4 ([[04b-Declaracion-Alcance]] y [[04c-Modelo-Ciclo-Vida]]): objetivos, restricciones, alcance, EDT (`1.1`–`1.7`) y ciclo de vida concurrente. |
 | **6.3.1.3 b) Plan project and technical management** — tarea 1: *"Define and maintain a project schedule based on management and technical objectives and work estimates."* | **Se aplica** | Los paquetes de la EDT se convierten en actividades `[ACT-XX]` con duraciones PERT y ruta crítica dentro de 26 semanas, en la vista *Roadmap*. |
-| tarea 2: *"Define achievement criteria for the life cycle stage decision gates, delivery dates, and major dependencies on external inputs or outputs."* | **Se aplica** | Los 7 hitos de la sección 4, cada uno con semana y criterio de cumplimiento. La dependencia externa principal es la entrega y aceptación de los collares del proveedor (`6.1.1`). |
+| tarea 2: *"Define achievement criteria for the life cycle stage decision gates, delivery dates, and major dependencies on external inputs or outputs."* | **Se aplica** | Los 6 hitos (M1–M6) de la sección 4, cada uno con semana y criterio de cumplimiento. La dependencia externa principal es la entrega y aceptación de los collares del proveedor (`6.1.1`). |
 | tarea 3: *"Define the costs and plan a budget."* | **Se aplica** | Costo base de $139.930.000 COP, reserva de contingencia (10 %), reserva de gestión (5 %) y curva S mensual ([[06b-Presupuesto-Curva-S]]). |
 | tarea 4: *"Define roles, responsibilities, accountabilities, and authorities."* | **Se aplica** | Cinco roles (Gerencia/Arquitectura, Firmware/IoT, Backend/Plataforma, App móvil/UX y Calidad/Seguridad), los mismos de [[05a-Intro-Gestion-Riesgos]], asignados a paquetes de la EDT y a actividades `[ACT-XX]` (*Assignee*), con su tarifa en el presupuesto. |
 | tarea 5: *"Define the infrastructure and services required."* | **Se aplica** | Ambientes de desarrollo, *staging* y pruebas (`EDT 1.1.6`), servicios en la nube, planes SIM M2M para los collares de prueba, APIs externas y cuentas de desarrollador. |
@@ -66,7 +66,7 @@ Este documento establece la adaptación normativa (*tailoring*) de **ISO/IEC/IEE
 | tarea 7: *"Generate and communicate a plan for project and technical management and execution, including reviews."* | **Parcial** | Se publican la estimación, el *Roadmap* y el presupuesto como planes parciales y se revisan con el docente/monitor; el plan consolidado es el PMP ([[08a-PMP]]) del Paso 8. |
 | **6.3.1.3 c) Activate the project** — tareas 1 *"Obtain authorization for the project."*, 2 *"Submit requests and obtain commitments for necessary resources to perform the project."* y 3 *"Implement project plans."* | **No se aplica** | Ocurren con la firma del contrato y el arranque real, fuera de esta etapa de propuesta. |
 | **6.3.2.3 b) Assess the project** — tarea 3: *"Assess project and technical status against appropriate plans to determine actual and projected cost, schedule, and performance variances."* | **Parcial (solo línea base)** | La curva S queda como valor planificado (PV) para calcular las variaciones de costo y cronograma durante la ejecución. |
-| tarea 6: *"Assess progress using measured achievement and milestone completion."* | **Parcial (solo línea base)** | Los 7 Milestones y sus criterios (sección 4) son los puntos de control. El porcentaje de issues cerrados de cada Milestone será la medida de avance. |
+| tarea 6: *"Assess progress using measured achievement and milestone completion."* | **Parcial (solo línea base)** | Los 6 Milestones (M1–M6) y sus criterios (sección 4) son los puntos de control. El porcentaje de issues cerrados de cada Milestone será la medida de avance. |
 
 ### 2.2 CMMI — Objetivo y prácticas genéricas (`GG 2`)
 
@@ -95,7 +95,7 @@ Se persigue **GG 2 Institucionalizar un proceso administrado**: *"El proceso se 
 | SP 1.3 Definir el ciclo de vida del proyecto | Insumo previo | Ejecutada en [[04c-Modelo-Ciclo-Vida]]. |
 | SP 1.4 Estimar esfuerzo y costo del proyecto | Se aplica | 2.340 horas-persona (18 h/semana por integrante durante 26 semanas), valorizadas por rol, más hardware, infraestructura y reservas ([[06b-Presupuesto-Curva-S]]). |
 | **SG 2 Desarrollar el plan de proyecto:** *"Se establece y mantiene un plan de proyecto como base para administrar el proyecto."* | **Se aplica** | Cronograma, hitos, ruta crítica, recursos y presupuesto en el tiempo. |
-| SP 2.1 Establecer el cronograma y el presupuesto del proyecto | Se aplica | 7 Milestones, actividades `[ACT-XX]` con PERT ($t_e = \frac{O + 4M + P}{6}$) y ruta crítica en 26 semanas, y curva S de $153.923.000 COP. |
+| SP 2.1 Establecer el cronograma y el presupuesto del proyecto | Se aplica | 6 Milestones (M1–M6), 20 actividades `[ACT-XX]` con PERT ($t_e = \frac{O + 4M + P}{6}$) y ruta crítica en 26 semanas, y curva S de $153.923.000 COP. |
 | SP 2.2 Identificar los riesgos del proyecto | Insumo previo | Ejecutada en [[05a-Intro-Gestion-Riesgos]]; los riesgos de exposición alta definen la reserva de contingencia. |
 | SP 2.3 Planificar la administración de datos del proyecto | Parcial | Se define dónde vive cada dato y cómo se trazan entre sí: el libro de cálculo es la fuente, los issues `[ACT-XX]` copian los valores PERT y 06a/06b publican los resúmenes. |
 | SP 2.4 Planificar recursos necesarios para el proyecto | Se aplica | 90 h/semana del equipo, compra de 45 collares (`6.1.1`) y ambientes de prueba (`1.1.6`). |
@@ -120,7 +120,7 @@ Con el alcance, la EDT, el ciclo de vida y el registro de riesgos ya establecido
 
 Para estimar el tamaño y el esfuerzo (**SG 1**, **SP 1.2**, **SP 1.4**), el equipo usó dos técnicas. Con el **Análisis de Puntos de Función (IFPUG)** contó 7 archivos lógicos internos, 3 archivos de interfaz externa y 42 transacciones (19 EI, 13 EO y 10 EQ), para 268 UFP. Las 14 características generales sumaron un TDI de 57, alto por la telemetría cada 30 s, el *buffer* offline de 180 registros, las alertas en menos de 2 s y el cifrado; eso dio un VAF de 1,22 y 327 AFP, es decir, unas 2.289 horas-persona del desarrollo funcional. Después, los cinco integrantes hicieron una sesión de **Planning Poker** sobre las 32 historias y los paquetes técnicos de la EDT, buscando consenso en cada carta (**GP 2.7**), y obtuvieron 156 SP, equivalentes a 2.340 horas-persona. Como el Poker cubre todo el alcance, se adoptó como línea base.
 
-Con el esfuerzo definido, el equipo armó el cronograma (**SG 2**, **SP 2.1**). Cada entregable de primer nivel de la EDT se volvió un Milestone con su semana y su criterio de cumplimiento (**6.3.1.3 b) 2)**), y cada paquete se descompuso en actividades `[ACT-XX]` con estimaciones PERT optimista, más probable y pesimista en días (**6.3.1.3 b) 1)**). Las actividades respetan la bifurcación del ciclo de vida: la Rama 1 (compra de collares y firmware) y la Rama 2 (backend, app, visor web y panel) avanzan en paralelo y se unen en la integración `1.6.4`. Cada actividad quedó asignada a un rol (**6.3.1.3 b) 4)**), con la infraestructura que necesita (**6.3.1.3 b) 5)**), y la compra de los collares quedó programada en dos tandas: 15 en el mes 2 y 30 del lote inicial en el mes 4 (**6.3.1.3 b) 6)**, **SP 2.4**). Al calcular holguras, la ruta crítica quedó en la cadena que depende del collar: arquitectura → compra y aceptación de collares → firmware offline y sincronización → pruebas de autonomía → integración → validación en campo → carga del lote y v1.0.
+Con el esfuerzo definido, el equipo armó el cronograma (**SG 2**, **SP 2.1**). Los entregables de la EDT se agruparon en seis Milestones que siguen las etapas del ciclo de vida, de M1 (línea base y arquitectura) a M6 (validación y despliegue), cada uno con su semana y su criterio de cumplimiento (**6.3.1.3 b) 2)**), y los paquetes se descompusieron en 20 actividades `[ACT-XX]` con estimaciones PERT optimista, más probable y pesimista en días (**6.3.1.3 b) 1)**). Las actividades respetan la bifurcación del ciclo de vida: la Rama 1 (compra de collares y firmware) y la Rama 2 (backend, app, visor web y panel) avanzan en paralelo y se unen en la integración `1.6.4`. Cada actividad quedó asignada a un rol (**6.3.1.3 b) 4)**), con la infraestructura que necesita (**6.3.1.3 b) 5)**), y la compra de los collares quedó programada en dos tandas: 15 en el mes 2 y 30 del lote inicial en el mes 4 (**6.3.1.3 b) 6)**, **SP 2.4**). Al calcular holguras, la ruta crítica quedó en la cadena que depende del collar: arquitectura → kits de desarrollo y validación del SDK → firmware offline y sincronización → verificación del firmware → integración → validación en campo → carga del lote y v1.0.
 
 Luego, el equipo valorizó las horas por rol y sumó los collares y la infraestructura, para un costo base de $139.930.000 COP (**6.3.1.3 b) 3)**). Agregó una reserva de contingencia del 10 %, calculada a partir de los riesgos de exposición alta del Paso 5, y una reserva de gestión del 5 % fuera de la línea base. La curva S mensual que resulta (**[[06b-Presupuesto-Curva-S]]**) es el valor planificado contra el que se medirán las variaciones de costo y cronograma (**6.3.2.3 b) 3)**), y los Milestones son los puntos donde se medirá el avance (**6.3.2.3 b) 6)**). Finalmente, todo quedó versionado en GitHub como línea base (**GP 2.6**) y se presentó al docente/monitor, que hace de comité evaluador (**GP 2.10**). La consolidación en un único plan queda para el PMP del Paso 8, por eso la tarea **6.3.1.3 b) 7)** y **SP 2.7** se aplican allí y no aquí; la activación del proyecto (**6.3.1.3 c)**) solo ocurrirá si se gana la licitación.
 
@@ -128,15 +128,16 @@ Luego, el equipo valorizó las horas por rol y sumó los collares y la infraestr
 
 ## 4. Hitos del cronograma (Milestones)
 
-| Milestone (EDT) | Semana de cierre | Criterio de cumplimiento |
-| --- | --- | --- |
-| 1.2 Ingeniería de requisitos | 3 | Línea base de requisitos aprobada (RF, RNF y RI en Issues) |
-| 1.3 Arquitectura y diseño | 4 | Arquitectura, protocolo collar–plataforma y contratos de interfaz aprobados; punto de bifurcación de las ramas |
-| 1.4 Collar y firmware (Rama 1) | 18 | Firmware verificado (24 h + 6 h, 180 registros sin pérdida, sincronización ≤ 60 s, OTA) y lote inicial de collares aceptado |
-| 1.5 Plataforma, app y web (Rama 2) | 18 | Plataforma, app, visor web y panel verificados (carga ≤ 3 s, respuesta ≤ 2 s, notificaciones ≥ 95 %) |
-| 1.6 Verificación, integración y validación | 22 | Sistema integrado de extremo a extremo y validado en campo (precisión ≤ 10 m, SUS ≥ 80, aceptación del cliente) |
-| 1.7 Transición v1.0 | 26 | Plataforma en producción, app publicada, firmware cargado en el lote inicial y acta de entrega firmada |
-| 1.1 Gestión, planificación y soporte | 26 | Cierre administrativo del proyecto; sus actividades (seguimiento, riesgos, configuración) duran todo el proyecto |
+| Milestone | Paquetes EDT | Actividades | Semana de cierre | Criterio de cumplimiento |
+| --- | --- | --- | --- | --- |
+| M1 — Línea Base, Arquitectura e Infraestructura | `1.1`, `1.2`, `1.3`, `1.1.6` | `[ACT-01]`–`[ACT-03]` | 4 | Línea base de planificación aprobada, entornos de desarrollo y pruebas con CI/CD listos, y arquitectura, interfaces y esquema de seguridad aprobados (punto de bifurcación de las ramas) |
+| M2 — Adquisición y Aceptación de Collares (6.1.1) | `1.4.1`, `1.4.2` | `[ACT-04]`–`[ACT-06]` | 16 | Proveedor seleccionado, kits de desarrollo y SDK validados (mes 2) y lote inicial de collares aceptado antes de la integración |
+| M3 — Rama 1: Firmware Verificado | `1.3.3`, `1.4.3`–`1.4.5`, `1.6.1` | `[ACT-07]`–`[ACT-10]` | 18 | Firmware verificado: 24 h + 6 h de autonomía, 180 registros sin pérdida, sincronización ≤ 60 s y OTA con *rollback* |
+| M4 — Rama 2: Plataforma, App y Web Verificadas | `1.3.4`, `1.5`, `1.6.2`, `1.6.3` | `[ACT-11]`–`[ACT-15]` | 18 | Backend, app, visor web y panel verificados: carga ≤ 3 s, respuesta ≤ 2 s, notificaciones ≥ 95 %, seguridad y MTTR |
+| M5 — Integración Extremo a Extremo (Join) | `1.6.4` | `[ACT-16]` | 22 | Collar, firmware, red móvil, backend y app integrados sin defectos críticos bloqueantes |
+| M6 — Validación en Campo y Despliegue v1.0 | `1.6.5`, `1.7` | `[ACT-17]`–`[ACT-20]` | 26 | Validación en campo (precisión ≤ 10 m, SUS ≥ 80), app publicada, plataforma en producción, firmware cargado en el lote inicial y acta de entrega firmada |
+
+> La gestión del proyecto (`1.1`: seguimiento, riesgos y configuración) continúa durante las 26 semanas; en M1 solo se cierra su línea base.
 
 ---
 
