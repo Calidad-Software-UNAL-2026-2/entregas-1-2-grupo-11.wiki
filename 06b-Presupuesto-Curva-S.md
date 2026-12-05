@@ -1,4 +1,4 @@
-# Paso 6.4 — Presupuesto y Curva S
+# Paso 6.2 — Presupuesto y Curva S
 
 Este presupuesto aplica la tarea 3 de `6.3.1.3 b)` de ISO/IEC/IEEE 12207:2017 (*"Define the costs and plan a budget."*) y CMMI **SP 1.4** y **SP 2.1**, según el *tailoring* de [[06a-Intro-Estimacion]]. Parte de las **2.340 horas-persona** adoptadas como línea base de esfuerzo (Planning Poker) y del cronograma de 26 semanas de la vista *Roadmap*.
 
