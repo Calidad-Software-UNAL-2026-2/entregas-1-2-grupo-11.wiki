@@ -1,6 +1,6 @@
 # Paso 6.1 — Introducción a Estimación, Cronograma y Presupuesto
 
-> **Líder del ejercicio de *tailoring*:** Samuel Abreu Velez (`@elhalconsas`), distinto de Manuel Restrepo (`@manuelrestrepo23`), líder del Paso 5.
+> **Líder del ejercicio de *tailoring*:** Samuel Abreu Velez (`@elhalconsas`),apollado por Manuel Restrepo (`@manuelrestrepo23`), líder del Paso 5.
 
 ## 1. Introducción
 
