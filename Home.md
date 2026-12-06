@@ -14,9 +14,9 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | Manuel Restrepo (`@manuelrestrepo23`) | Paso 5 — gestión de riesgos |
 | Samuel Abreu (`@elhalconsas`) | Paso 6 — estimación, cronograma y presupuesto |
-| Gian Carlo Mier (`@Gmiercrack`) | Paso 7 — proceso 1: _(por definir en 07a)_ |
-| Juan Medina (`@Jmedinabe`) | Paso 7 — proceso 2: _(por definir en 07a)_ |
-| Jeremy Paez (`@MasterJeremito54`) | Paso 7 — proceso 3: _(por definir en 07a)_ |
+| Gian Carlo Mier (`@Gmiercrack`) | Paso 7 — proceso 1: Adquisición (6.1.1) — [[07c-Proceso-Adquisicion]] |
+| Juan Medina (`@Jmedinabe`) | Paso 7 — proceso 2: Implementación (6.4.7) — [[07d-Proceso-Implementacion]] |
+| Jeremy Paez (`@MasterJeremito54`) | Paso 7 — proceso 3: Verificación (6.4.9) — [[07e-Proceso-Verificacion]] |
 
 ## Estado de la entrega
 
