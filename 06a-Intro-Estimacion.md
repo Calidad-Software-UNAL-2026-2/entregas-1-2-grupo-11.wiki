@@ -171,9 +171,7 @@ Luego, el equipo valorizó las horas por rol y sumó los collares y la infraestr
 ## 5. Estimación de esfuerzos (FPA + Planning Poker)
 
 El detalle de ambas técnicas está en el libro de cálculo adjunto:
-
-[Estimacion-Esfuerzos-PetTracker-PERT-CPM.xlsx](https://github.com/user-attachments/files/35924309/Estimacion-Esfuerzos-PetTracker-PERT-CPM.xlsx)
-
+[Estimacion-Esfuerzos-PetTracker-PERT-CPM.xlsx](https://github.com/user-attachments/files/35924936/Estimacion-Esfuerzos-PetTracker-PERT-CPM.xlsx)
 
 ### Resumen de resultados
 
