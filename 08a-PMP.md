@@ -31,6 +31,60 @@ El cronograma tiene 6 hitos (M1–M6) y 20 actividades `[ACT-XX]`. Con inicio el
 | **Presupuesto total** | **$161.447.000** |
  
 ---
+## 4. Contexto del proyecto (*Project context*)
+
+### 4.1 Modelo de procesos (*Process model*)
+
+PetTracker sigue un modelo secuencial por fases con una bifurcación en dos ramas paralelas. La definición de necesidades y requisitos conduce a la arquitectura; luego avanzan en paralelo Firmware y Plataforma/App, cada uno con diseño, implementación y verificación. Las ramas verificadas convergen en Integración, seguida de Validación y Transición. La arquitectura y las interfaces permiten el trabajo paralelo, mientras que las compuertas y los retornos por defectos evitan integrar componentes que no hayan sido verificados ([04c-Modelo-Ciclo-Vida](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/04c-Modelo-Ciclo-Vida)).
+
+El cronograma agrupa el trabajo en seis hitos: M1, línea base, infraestructura y arquitectura; M2, proveedor y collares aceptados; M3, firmware verificado; M4, plataforma, app y web verificadas; M5, integración; y M6, validación, publicación y entrega. La ruta crítica estimada es de **167,8 días**, dentro del plazo de 182 días. La implementación del firmware (`[ACT-08]`) es la actividad de mayor duración, con 51,8 días. Los procesos y sus relaciones se describen en [03a-Mapa-Procesos-Caracterizacion](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/03a-Mapa-Procesos-Caracterizacion) y [04c-Modelo-Ciclo-Vida](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/04c-Modelo-Ciclo-Vida).
+
+### 4.2 Plan de mejora de procesos (*Process improvement plan*)
+
+**Brecha:** los documentos de planificación, alcance y ciclo de vida no establecen un plan específico de mejora de procesos con responsables, revisiones e indicadores. Aunque el mapa contempla Evaluación y control (6.3.2), Medición (6.3.7) y Aseguramiento de la calidad (6.3.8), estos procesos no sustituyen ese plan. Debe definirse cómo se registrarán y evaluarán las mejoras durante la ejecución ([03a-Mapa-Procesos-Caracterizacion](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/03a-Mapa-Procesos-Caracterizacion)).
+
+### 4.3 Plan de infraestructura (*Infrastructure plan*)
+
+El proyecto requiere GitHub para gestionar el repositorio, la documentación y las actividades; kits de desarrollo y collares aceptados para Firmware e Integración; nube para desarrollo y pruebas; y teléfonos Android/iOS para comprobar compatibilidad. Se prevén 15 collares para desarrollo y pruebas en el mes 2, el lote inicial de 30 en el mes 3 y nube durante los seis meses ([03a-Mapa-Procesos-Caracterizacion](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/03a-Mapa-Procesos-Caracterizacion), [08a-PMP, §5.1.3](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/08a-PMP#513-plan-de-adquisici%C3%B3n-de-recursos-resource-acquisition-plan)).
+
+**Brechas:** falta definir los modelos de teléfono y las versiones de sistema operativo de la matriz de compatibilidad. También deben confirmarse los proveedores y la configuración de los ambientes antes de las actividades que los requieran.
+
+### 4.4 Métodos, herramientas y técnicas (*Methods, tools, and techniques*)
+
+Los requisitos funcionales y no funcionales se gestionan como Issues. GitHub se emplea para mantener los artefactos y los cambios; React Native está propuesto para la aplicación móvil y el firmware utilizará el entorno del fabricante del collar. Para estimar el esfuerzo se emplearon FPA y Planning Poker; para las actividades se usa PERT y sus dependencias se administran en la vista Roadmap. Los resultados y métodos de planificación se resumen en [06a-Intro-Estimacion](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/06a-Intro-Estimacion) y [06b-Presupuesto-Curva-S](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/06b-Presupuesto-Curva-S).
+
+**Brecha:** aún deben seleccionarse el framework de backend, los proveedores de mapas y notificaciones y las herramientas de pruebas automatizadas.
+
+### 4.5 Plan de aceptación del producto (*Product acceptance plan*)
+
+La aceptación se basa en los umbrales de calidad definidos para el producto y en las compuertas del ciclo de vida. Entre los criterios están la autonomía de 24 horas más 6 horas en modo de ahorro, el almacenamiento de 180 registros sin pérdida, la sincronización en un máximo de 60 segundos, la carga de la app en 3 segundos o menos, la respuesta del rastreo en 2 segundos o menos, el éxito de notificaciones de al menos 95 %, la precisión GPS de hasta 10 metros a cielo abierto y una puntuación SUS mínima de 80. También se deben verificar los requisitos de seguridad y privacidad definidos para el sistema. La Validación ocurre después de la Integración y antes de la Transición ([04b-Declaracion-Alcance](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/04b-Declaracion-Alcance), [04c-Modelo-Ciclo-Vida](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/04c-Modelo-Ciclo-Vida)).
+
+**Brecha:** el procedimiento formal de aceptación final, el formato del acta y el tratamiento de un eventual rechazo deben acordarse en el contrato ([08b-Contrato](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/08b-Contrato)).
+
+### 4.6 Organización del proyecto (*Project organization*)
+
+#### 4.6.1 Interfaces externas (*External interfaces*)
+
+El equipo depende del proveedor del collar y su SDK, de la red móvil y la señal GPS/GNSS, de los servicios de nube, mapas y notificaciones, y de Google Play y App Store para la publicación. El cliente o comité evaluador revisa los entregables y su aceptación. Las interfaces externas del sistema están descritas en [02e-Requisitos-Interfaz](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/02e-Requisitos-Interfaz).
+
+**Brecha:** varios proveedores externos aún no están seleccionados y sus acuerdos de servicio no se han formalizado.
+
+#### 4.6.2 Interfaces internas (*Internal interfaces*)
+
+Las ramas Firmware y Plataforma/App trabajan en paralelo a partir de la arquitectura y de las interfaces acordadas. Se coordinan mediante GitHub y convergen en Integración. Calidad y Seguridad participa en las revisiones y compuertas de ambas ramas ([04c-Modelo-Ciclo-Vida](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/04c-Modelo-Ciclo-Vida)).
+
+#### 4.6.3 Autoridades y responsabilidades (*Authorities and responsibilities*)
+
+| Área | Responsable |
+| --- | --- |
+| Gerencia y arquitectura | Gian Carlo Mier |
+| Firmware / IoT | Juan Medina |
+| Backend / plataforma | Samuel Abreu |
+| App móvil y UX | Jeremy Paez |
+| Calidad y seguridad | Manuel Restrepo |
+
+La dedicación estimada por persona y la asignación de actividades se presentan en las secciones 5.1.2 y 5.2.3 de este PMP ([08a-PMP, §5](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/08a-PMP#5-planificaci%C3%B3n-del-proyecto-project-planning)).
+---
  
 ## 5. Planificación del proyecto (*Project planning*)
  
