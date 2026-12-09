@@ -21,6 +21,7 @@
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
   - [[07c-Proceso-Adquisicion]]
+  - [[07d-Proceso-Implementacion]]
   - _(agregar aquí los procesos restantes: 07d-Proceso-Implementacion, 07e-Proceso-Verificacion)_
 - Paso 8:
   - [[08a-PMP]]
