@@ -170,11 +170,14 @@ Para las oportunidades se usan los mismos criterios, aplicados a la condición f
 
 **Roles del proceso**
 
-| Rol | Función |
-|---|---|
-| **Gestor de riesgos** | Coordina el proceso, convoca las revisiones y presenta el perfil |
-| **Autoridad de aceptación** | Aprueba umbrales, acepta riesgos fuera de umbral y aprueba el uso de reservas |
-| **Dueño del riesgo** (*Assignee*) | Vigila el disparador, comenta cada revisión y activa la contingencia |
+| Rol | Función | Integrante |
+|---|---|---|
+| **Gestor de riesgos** | Coordina el proceso, convoca las revisiones y presenta el perfil | [@manuelrestrepo23] |
+| **Autoridad de aceptación (equipo)** | Aprueba umbrales y el uso de la reserva de contingencia | [@Gmiercrack] |
+| **Autoridad de aceptación (cliente)** | Acepta riesgos de exposición 3 o más sin tratamiento (regla d.3, sección 3.4) y aprueba el uso de la reserva de gestión | Representante del cliente |
+| **Dueño del riesgo** (*Assignee*) | Vigila el disparador, comenta cada revisión y activa la contingencia | Según la categoría (tabla siguiente) |
+
+El gestor de riesgos solo es dueño de la categoría C5, de modo que puede cuestionar los riesgos de exposición alta de las demás categorías sin evaluar los propios. Cuando la autoridad de aceptación del equipo es también dueña del riesgo (por ejemplo, `[RSG-14]`, cuya contingencia sale de la reserva de C2), el uso de la reserva lo aprueba además el gestor de riesgos.
 
 **Roles de área (dueños de riesgo)**
 
