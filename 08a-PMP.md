@@ -85,7 +85,7 @@ El cronograma tiene 6 hitos (M1–M6) y 20 actividades `[ACT-XX]`. Con inicio el
 
 ### 4.3 Plan de infraestructura (*Infrastructure plan*)
 
-El proyecto requiere GitHub para gestionar el repositorio, la documentación y las actividades; kits de desarrollo y collares aceptados para Firmware e Integración; nube para desarrollo y pruebas; y teléfonos Android/iOS para comprobar compatibilidad. Se prevén 15 collares para desarrollo y pruebas en el mes 2, el lote inicial de 30 en el mes 3 y nube durante los seis meses ([03a-Mapa-Procesos-Caracterizacion](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/03a-Mapa-Procesos-Caracterizacion), [08a-PMP, §5.1.3](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/08a-PMP#513-plan-de-adquisici%C3%B3n-de-recursos-resource-acquisition-plan)).
+El proyecto requiere GitHub para gestionar el repositorio, la documentación y las actividades; kits de desarrollo y collares aceptados para Firmware e Integración; nube para desarrollo y pruebas; y teléfonos Android/iOS para comprobar compatibilidad. Se prevén 15 collares para desarrollo y pruebas en el mes 2, el lote inicial de 30 en el mes 3 y nube durante los seis meses ([03a-Mapa-Procesos-Caracterizacion](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/03a-Mapa-Procesos-Caracterizacion), [08a-PMP, 5.1.3](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/08a-PMP#513-plan-de-adquisici%C3%B3n-de-recursos-resource-acquisition-plan)).
 
 **Brechas:** falta definir los modelos de teléfono y las versiones de sistema operativo de la matriz de compatibilidad. También deben confirmarse los proveedores y la configuración de los ambientes antes de las actividades que los requieran.
 
@@ -123,7 +123,7 @@ Las ramas Firmware y Plataforma/App trabajan en paralelo a partir de la arquitec
 | App móvil y UX | Jeremy Paez |
 | Calidad y seguridad | Manuel Restrepo |
 
-La dedicación estimada por persona y la asignación de actividades se presentan en las secciones 5.1.2 y 5.2.3 de este PMP ([08a-PMP, §5](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/08a-PMP#5-planificaci%C3%B3n-del-proyecto-project-planning)).
+La dedicación estimada por persona y la asignación de actividades se presentan en las secciones 5.1.2 y 5.2.3 de este PMP ([08a-PMP, 5](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/08a-PMP#5-planificaci%C3%B3n-del-proyecto-project-planning)).
 ---
  
 ## 5. Planificación del proyecto (*Project planning*)
@@ -168,7 +168,7 @@ Los 36 paquetes de la EDT ([[04b-Declaracion-Alcance]]) se agrupan en 20 activid
 | M5 | `[ACT-16]` | Integración extremo a extremo |
 | M6 | `[ACT-17]`–`[ACT-20]` | Validación en campo, publicación y acta de entrega |
  
-**Ruta crítica:** `[ACT-01]` → `04` → `05` → `07` → `08` → `09` → `10` → `16` → `17` → `18` → `20`. La manda el collar: la actividad más larga es la implementación del firmware (`[ACT-08]`, 51,8 días). La rama de plataforma y app tiene 13,2 días de holgura, y entre el cierre esperado y el vencimiento quedan 14 días de margen. El detalle está en los issues y en [[06b-Presupuesto-Curva-S]] §4.
+**Ruta crítica:** `[ACT-01]` → `04` → `05` → `07` → `08` → `09` → `10` → `16` → `17` → `18` → `20`. La manda el collar: la actividad más larga es la implementación del firmware (`[ACT-08]`, 51,8 días). La rama de plataforma y app tiene 13,2 días de holgura, y entre el cierre esperado y el vencimiento quedan 14 días de margen. El detalle está en los issues y en [[06b-Presupuesto-Curva-S]] 4.
  
 #### 5.2.3 Asignación de recursos (*Resource allocation*)
  
