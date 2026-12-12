@@ -24,21 +24,55 @@ Seleccione **como mínimo tres (3)** de las ocho características, teniendo en c
 
 ## 2. Caracterización y medidas (en Issues)
 
-Por cada característica incluida:
+La caracterización (definición adaptada al dominio y necesidades o RNF que la motivan) y las medidas de cada característica incluida se registran como issues. Cada medida `[MED-XX]` es sub-issue de su característica `[CAR-XX]` y lleva el label `origen:rnf` u `origen:implicita`.
 
-1. Cree un issue con el formulario **Característica de calidad** (`[CAR-XX]`): definición adaptada al dominio y necesidades o RNF que la motivan. Asigne al integrante responsable.
-2. Cree **como mínimo dos (2)** medidas de la ISO/IEC 25023:2016 con el formulario **Medida de calidad de producto** (`[MED-XX] <Subcaracterística>: <nombre de la medida>`). Se recomienda que sean de subcaracterísticas distintas, aunque no es obligatorio.
-3. Asocie cada medida a su característica como **sub-issue**. Se hace desde la medida, después de crearla: abra el issue `[MED-XX]` → en el panel derecho, **Relationships** → **Add parent** → busque el issue `[CAR-XX]` y selecciónelo.
-4. Agregue a cada medida el label `origen:rnf` o `origen:implicita`.
+**Resultado:** 5 características y 15 medidas de la ISO/IEC 25023:2016 (11 provienen de un RNF y 4 son necesidades implícitas). Los 15 RNF ubicados en las características incluidas llegan al menos a una medida.
 
-Mínimo esperado: **3 características y 6 medidas en total**. Las necesidades implícitas **no modifican** la línea base de requisitos de la Entrega 1: se registran como tales (con el label `origen:implicita`) y muestran qué faltó en el levantamiento de requisitos.
+### 2.1 Características (issues padre)
+
+| Issue | Característica | Responsable | RNF que la motivan | Necesidad implícita identificada |
+|---|---|---|---|---|
+| `[CAR-01]` #165 | Adecuación funcional | @MasterJeremito54 | #108 | Alertas de geocerca falsas u omitidas por el error del GPS: ningún RNF fija cuántas se toleran. |
+| `[CAR-02]` #166 | Eficiencia de desempeño | @elhalconsas | #115, #116, #114, #107, #113, #109, #110 | Reconexión simultánea de muchos collares cuando vuelve la red: los RNF fijan latencias, pero no la carga bajo la que se cumplen. |
+| `[CAR-03]` #167 | Fiabilidad | @Jmedinabe | #105, #112, #120 | — |
+| `[CAR-04]` #168 | Seguridad | @manuelrestrepo23 | #106, #124 | Autenticación de cada collar ante la plataforma: sin ella, un tercero puede inyectar posiciones falsas. |
+| `[CAR-05]` #169 | Mantenibilidad | @Gmiercrack | #119, #120 | Registro suficiente para diagnosticar de forma remota un collar que dejó de reportar. |
+
+### 2.2 Medidas (sub-issues)
+
+| Issue | Padre | Subcaracterística | Medida de referencia (ISO/IEC 25023:2016) | Origen | RNF |
+|---|---|---|---|---|---|
+| `[MED-01]` #170 | `[CAR-01]` #165 | Corrección funcional | FCr-1-G — Functional correctness (precisión GPS) | `origen:rnf` | #108 |
+| `[MED-02]` #171 | `[CAR-01]` #165 | Corrección funcional | FCr-1-G — Functional correctness (alertas de geocerca) | `origen:implicita` | — |
+| `[MED-03]` #172 | `[CAR-02]` #166 | Comportamiento temporal | PTb-2-G — Response time adequacy (app móvil) | `origen:rnf` | #115, #116, #114 |
+| `[MED-04]` #173 | `[CAR-02]` #166 | Comportamiento temporal | PTb-4-G — Turnaround time adequacy (alertas y sincronización) | `origen:rnf` | #107, #113 |
+| `[MED-05]` #174 | `[CAR-02]` #166 | Utilización de recursos | PRu-3-G — Mean I/O devices utilization (radios del collar) | `origen:rnf` | #109, #110 |
+| `[MED-06]` #175 | `[CAR-02]` #166 | Capacidad | PCa-1-G — Transaction processing capacity (reconexión masiva) | `origen:implicita` | — |
+| `[MED-07]` #176 | `[CAR-03]` #167 | Disponibilidad | RAv-1-G — System availability | `origen:rnf` | #105, #120 |
+| `[MED-08]` #177 | `[CAR-03]` #167 | Recuperabilidad | RRe-1-G — Mean recovery time | `origen:rnf` | #105 |
+| `[MED-09]` #178 | `[CAR-03]` #167 | Tolerancia a fallos | RFt-1-G — Failure avoidance (buffer offline del collar) | `origen:rnf` | #112 |
+| `[MED-10]` #179 | `[CAR-04]` #168 | Confidencialidad | SCo-2-G — Data encryption correctness | `origen:rnf` | #106 |
+| `[MED-11]` #180 | `[CAR-04]` #168 | Confidencialidad | SCo-1-G — Access controllability | `origen:rnf` | #124 |
+| `[MED-12]` #181 | `[CAR-04]` #168 | Autenticidad | SAu-1-G — Authentication mechanism sufficiency | `origen:implicita` | — |
+| `[MED-13]` #182 | `[CAR-05]` #169 | Modificabilidad | MMd-2-G — Modification correctness (nuevos servicios) | `origen:rnf` | #119 |
+| `[MED-14]` #183 | `[CAR-05]` #169 | Modificabilidad | MMd-2-G — Modification correctness (OTA del collar) | `origen:rnf` | #120 |
+| `[MED-15]` #184 | `[CAR-05]` #169 | Analizabilidad | MAn-1-G — System log completeness | `origen:implicita` | — |
+
+Las medidas #170 y #171, y las medidas #182 y #183, comparten subcaracterística porque miden focos distintos: posición frente a alertas, y cambios del backend frente a actualizaciones del collar. La rúbrica lo admite cuando los objetivos GQM son distintos.
+
+Las necesidades implícitas **no modifican** la línea base de requisitos de la Entrega 1. Solo muestran qué faltó en el levantamiento: las cuatro tienen que ver con el uso real del collar en la calle (error del GPS, caídas de red de zona, suplantación de dispositivos y soporte remoto).
 
 ## 3. Vista "Plan de Medición" del Project
 
-El equipo docente ya agregó al Project del equipo la vista **Plan de Medición** (una tabla filtrada por `label:"tipo:medida-producto"`, con la columna *Labels* visible). Falta un ajuste que debe hacer el equipo, **una sola vez**:
+La vista **Plan de Medición** (filtro `label:"tipo:medida-producto"`, columna *Labels* visible) está configurada con **Group by → Parent issue**. Las 15 medidas aparecen agrupadas bajo su característica:
 
-1. Abra el Project del equipo y seleccione la pestaña **Plan de Medición**.
-2. Abra el menú de la vista (la flecha junto al nombre de la pestaña) → **Group by** → **Parent issue**.
-3. Pulse **Save** para guardar la vista.
+| Grupo (Parent issue) | Medidas | `origen:rnf` | `origen:implicita` |
+|---|---|---|---|
+| `[CAR-01]` #165 Adecuación funcional | `[MED-01]` #170, `[MED-02]` #171 | 1 | 1 |
+| `[CAR-02]` #166 Eficiencia de desempeño | `[MED-03]` #172, `[MED-04]` #173, `[MED-05]` #174, `[MED-06]` #175 | 3 | 1 |
+| `[CAR-03]` #167 Fiabilidad | `[MED-07]` #176, `[MED-08]` #177, `[MED-09]` #178 | 3 | 0 |
+| `[CAR-04]` #168 Seguridad | `[MED-10]` #179, `[MED-11]` #180, `[MED-12]` #181 | 2 | 1 |
+| `[CAR-05]` #169 Mantenibilidad | `[MED-13]` #182, `[MED-14]` #183, `[MED-15]` #184 | 3 | 1 |
+| **Total** | **15** | **11** | **4** |
 
-Así se ven todas las medidas agrupadas bajo su característica, y se distingue a simple vista cuáles provienen de un RNF y cuáles son necesidades implícitas. Una medida que aparece en el grupo *No Parent issue* aún no se ha asociado a su característica.
+Ninguna medida queda en el grupo *No Parent issue*.
