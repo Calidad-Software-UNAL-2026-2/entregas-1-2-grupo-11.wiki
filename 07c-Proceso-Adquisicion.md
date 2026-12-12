@@ -16,7 +16,7 @@
 
 Este documento establece la caracterización y adaptación normativa (*tailoring*) del proceso estratégico de **Adquisición** para **PetTracker**, aplicando **ISO/IEC/IEEE 12207:2017** y **CMMI** (*Una Introducción a CMMI*, Villagra, 2006).
 
-Dado que el alcance contractual del equipo es exclusivamente de **software e integración de firmware** —sin diseño ni fabricación de hardware propio ([[04b-Declaracion-Alcance]] §2.1 y §4)—, el collar GPS físico se adquiere a un proveedor externo. Este proceso gobierna el ciclo completo de esa compra en el Milestone **M2** (`EDT 1.4.1`–`1.4.2`):
+Dado que el alcance contractual del equipo es exclusivamente de **software e integración de firmware** —sin diseño ni fabricación de hardware propio ([[04b-Declaracion-Alcance]] Sección 2.1 y Sección 4)—, el collar GPS físico se adquiere a un proveedor externo. Este proceso gobierna el ciclo completo de esa compra en el Milestone **M2** (`EDT 1.4.1`–`1.4.2`):
 
 1. Definición de criterios técnicos mínimos de selección, evaluación de apertura del SDK/OTA y precalificación de al menos dos proveedores (`[ACT-04]`, ruta crítica).
 2. Compra, importación/recepción y validación técnica temprana (prueba de concepto de firmware, lectura de batería y OTA) sobre **15 collares de desarrollo y pruebas** en el Mes 2 (`[ACT-05]`, ruta crítica, `$3.300.000 COP`).
@@ -29,7 +29,7 @@ El presupuesto asignado a los **45 collares** es de **`$9.900.000 COP`**, respal
 | Página / artefacto | Qué contiene | Relación con este proceso |
 |---|---|---|
 | [[02e-Requisitos-Interfaz]] + vista **Registro de Requisitos** | Interfaz **`RI-09`** (hardware, SDK y gestor OTA del collar), `RNF-08` (≤ 45 g, IP67) y RNF de firmware habilitados (`RNF-01`, `RNF-02`, `RNF-04`, `RNF-07`, `RNF-17`) | Insumo técnico y de calidad: fija los criterios obligatorios de selección y aceptación del collar |
-| [[04b-Declaracion-Alcance]] | Criterios técnicos de adquisición (§2.2), exclusión de manufactura (§4) y paquetes `EDT 1.4.1`–`1.4.2` | Delimita las fronteras del alcance y las especificaciones formales de compra al proveedor |
+| [[04b-Declaracion-Alcance]] | Criterios técnicos de adquisición (Sección 2.2), exclusión de manufactura (Sección 4) y paquetes `EDT 1.4.1`–`1.4.2` | Delimita las fronteras del alcance y las especificaciones formales de compra al proveedor |
 | [[05a-Intro-Gestion-Riesgos]] + vista **Registro de Riesgos** | `[RSG-01]` (exp. 6), `[RSG-14]` (exp. 6), `[RSG-16]` (exp. 3) y oportunidades `[RSG-18]` y `[RSG-19]` | Define disparadores, controles preventivos (prueba de concepto, dos proveedores, garantía) y plan de contingencia |
 | [[06a-Intro-Estimacion]], [[06b-Presupuesto-Curva-S]] + vista **Roadmap** | Milestone `M2`, actividades `[ACT-04]`–`[ACT-06]` (`30,4 días` críticos), `$9.900.000 COP` de hardware y `$4.813.000 COP` de contingencia | Fija tiempos PERT/CPM, ventanas externas de importación/alistamiento y línea base financiera |
 | [[07a-Aplicacion-Normativa]] | Matrices de cruce y selección Pareto | Origina y justifica la selección de *Adquisición (6.1.1)* como proceso crítico |
@@ -53,7 +53,7 @@ Este contexto introduce dos condiciones clave de *tailoring*:
 
 | Resultado esperado (`6.1.1.2`) | Estado en Entrega 1 / Ejecución | Evidencia en PetTracker |
 |---|---|---|
-| a) *"A request for supply is prepared."* | **Preparado (especificación base) / Se emite en `[ACT-04]`** | Criterios técnicos mínimos (`04b` §2.2, `RNF-08`, `RI-09`) y criterios deseables (`[RSG-18]`, `[RSG-19]`) listos para la solicitud de cotización técnica (RFQ). |
+| a) *"A request for supply is prepared."* | **Preparado (especificación base) / Se emite en `[ACT-04]`** | Criterios técnicos mínimos (`04b` Sección 2.2, `RNF-08`, `RI-09`) y criterios deseables (`[RSG-18]`, `[RSG-19]`) listos para la solicitud de cotización técnica (RFQ). |
 | b) *"One or more suppliers are selected."* | **Se define / Se ejecuta en `[ACT-04]`** | Matriz de evaluación ponderada y precalificación de al menos **dos proveedores** (principal y alterno por `[RSG-01]`). |
 | c) *"An agreement is established between the acquirer and supplier."* | **Se define / Se ejecuta en `[ACT-04]`–`[ACT-05]`** | Acuerdo escrito de compraventa con prueba de concepto condicionante, entregas escalonadas (15 + 30 collares), garantía de reposición (`[RSG-16]`) y cláusula de salida. |
 | d) *"A product or service complying with the agreement is accepted."* | **Se define / Se ejecuta en `[ACT-05]` y `[ACT-06]`** | Reporte de prueba de concepto del SDK/OTA (15 unidades, Mes 2) y **Acta de Aceptación del Lote Inicial** por muestreo (30 unidades, Mes 3). |
