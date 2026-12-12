@@ -5,7 +5,7 @@ Este presupuesto aplica la tarea 3 de `6.3.1.3 b)` de ISO/IEC/IEEE 12207:2017 (*
 **Supuestos del presupuesto**
 * Cinco integrantes con **dedicación variable**: en promedio 18 h/semana cada uno (90 h/semana de equipo, $5 \times 18 \times 26 = 2.340$ horas-persona), con picos de hasta 40 h/semana en las etapas de desarrollo y menos al final. Con 18 h/semana fijas no caben las esperas externas (kits, lote, beta, tiendas) y la ruta crítica pasaría de 182 días. Las horas de cada integrante y de cada mes salen del cronograma (hojas `6_PERT_CPM` y `7_Horas_por_Mes` del libro de cálculo).
 * Meses del proyecto: mes 1 (semanas 1–4), mes 2 (5–8), mes 3 (9–13), mes 4 (14–18), mes 5 (19–22) y mes 6 (23–26).
-* Los costos recurrentes después de la entrega (servidores, planes de datos, licencias y renovación de cuentas) quedan fuera, como dice [[04b-Declaracion-Alcance]] §4.
+* Los costos recurrentes después de la entrega (servidores, planes de datos, licencias y renovación de cuentas) quedan fuera, como dice [[04b-Declaracion-Alcance]] Sección 4.
 
 ---
 
@@ -50,12 +50,12 @@ Este presupuesto aplica la tarea 3 de `6.3.1.3 b)` de ISO/IEC/IEEE 12207:2017 (*
 
 | Concepto | Valor | Justificación |
 | --- | --- | --- |
-| Reserva de contingencia | **$14.027.000 COP** *(≈ 10 % del costo base)* | Cubre los riesgos **conocidos** de exposición alta (6–9) del Registro de Riesgos ([[05a-Intro-Gestion-Riesgos]] §3.4). Su valor sale de estimar cuánto costaría activar el plan de contingencia de cada uno (tabla 2.1). Forma parte de la línea base del presupuesto y la aprueba la autoridad de aceptación (05a §3.5). |
+| Reserva de contingencia | **$14.027.000 COP** *(≈ 10 % del costo base)* | Cubre los riesgos **conocidos** de exposición alta (6–9) del Registro de Riesgos ([[05a-Intro-Gestion-Riesgos]] Secció n3.4). Su valor sale de estimar cuánto costaría activar el plan de contingencia de cada uno (tabla 2.1). Forma parte de la línea base del presupuesto y la aprueba la autoridad de aceptación (05a Sección 3.5). |
 | Reserva de gestión | **$7.020.000 COP** *(5 % del costo base)* | Cubre imprevistos **no identificados** hoy (por ejemplo, cambios de tarifas de servicios externos o nuevas exigencias de las tiendas de aplicaciones). No entra en la curva S y solo se usa con aprobación formal del cliente. |
 
 ### 2.1 De dónde sale la reserva de contingencia
 
-| Categoría de riesgo (05a §3.3) | Riesgos (exposición P × I) | Qué cubre si se activa la contingencia | Costo (COP) | Mes |
+| Categoría de riesgo (05a Sección 3.3) | Riesgos (exposición P × I) | Qué cubre si se activa la contingencia | Costo (COP) | Mes |
 | --- | --- | --- | ---: | --- |
 | C1. Proveedor y hardware del collar | `[RSG-01]` (6) | Activar el proveedor alterno precalificado: recomprar 20 collares ($4.400.000) con envío urgente ($413.000) | $4.813.000 | 3 |
 | C2. Energía y firmware | `[RSG-02]` (9), `[RSG-14]` (6) | 70 h extra para rediseñar los ciclos de reporte si no se alcanzan 24 h + 6 h | $3.794.000 | 3–4 |
@@ -93,7 +93,7 @@ Costo planeado por mes y acumulado, construido con el cronograma de la vista *Ro
 
 ## 4. Resumen del trabajo en GitHub Projects
 
-El cronograma de **PetTracker v1.0** está en el Project del equipo (vista *Roadmap*): **6 Milestones** (M1 a M6, que siguen las etapas del ciclo de vida) y **20 actividades** `[ACT-01]`–`[ACT-20]` (`label:actividad`) a lo largo de **26 semanas**, con **2.340 horas-persona** en total. El detalle de cada hito y actividad está en [[06a-Intro-Estimacion]] §4.
+El cronograma de **PetTracker v1.0** está en el Project del equipo (vista *Roadmap*): **6 Milestones** (M1 a M6, que siguen las etapas del ciclo de vida) y **20 actividades** `[ACT-01]`–`[ACT-20]` (`label:actividad`) a lo largo de **26 semanas**, con **2.340 horas-persona** en total. El detalle de cada hito y actividad está en [[06a-Intro-Estimacion]] Sección 4.
 
 * **Trabajo en paralelo.** El Milestone M1 (`[ACT-01]`–`[ACT-03]`) cierra la línea base, la infraestructura y la arquitectura. Desde ahí el cronograma se divide en dos ramas, como en el ciclo de vida concurrente:
   * **Rama 1 (M2 y M3):** selección del proveedor, kits de desarrollo y aceptación del lote inicial (`[ACT-04]`–`[ACT-06]`, proceso `6.1.1`), y firmware con reporte cada 30 s, modo de ahorro bajo el 15 %, memoria offline de 180 registros FIFO, sincronización en $\le 60$ s y OTA con *rollback*, hasta su verificación (`[ACT-07]`–`[ACT-10]`).
