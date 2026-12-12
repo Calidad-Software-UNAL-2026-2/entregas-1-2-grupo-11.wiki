@@ -87,7 +87,7 @@ Para que ambas ramas avancen en paralelo sin bloquearse ni degradar la integraci
 
 Se adopta **GG 2** — *«Institucionalizar un proceso administrado»* — con las prácticas genéricas que hacen repetible y controlable la construcción. Para la ingeniería técnica se selecciona **SG 3** del área de proceso **Solución Técnica (TS)** (*Una Introducción a CMMI*, Villagra, 2006, p. 31).
 
-> **Adaptación razonada de nivel de madurez y alcance de `TS`:** En CMMI, `TS` pertenece al Nivel 3, pero ante la ausencia de procesos estándar organizacionales en la consultora se institucionaliza a nivel de proyecto con **GG 2** (excluyendo **GG 3**, en coherencia con [[05a-Intro-Gestion-Riesgos]] §2.4). Asimismo, dado que la selección de alternativas y el diseño detallado corresponden a `6.4.4`/`6.4.5`, de `TS` se aplica exclusivamente **SG 3** (*Implementar el Diseño*), sin duplicar aquí `SG 1` ni `SG 2`.
+> **Adaptación razonada de nivel de madurez y alcance de `TS`:** En CMMI, `TS` pertenece al Nivel 3, pero ante la ausencia de procesos estándar organizacionales en la consultora se institucionaliza a nivel de proyecto con **GG 2** (excluyendo **GG 3**, en coherencia con [[05a-Intro-Gestion-Riesgos]] Sección 2.4). Asimismo, dado que la selección de alternativas y el diseño detallado corresponden a `6.4.4`/`6.4.5`, de `TS` se aplica exclusivamente **SG 3** (*Implementar el Diseño*), sin duplicar aquí `SG 1` ni `SG 2`.
 
 ### 3.1 Objetivo y prácticas genéricas (`GG 2`)
 
