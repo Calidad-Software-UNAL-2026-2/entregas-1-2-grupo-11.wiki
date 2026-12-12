@@ -72,7 +72,7 @@ La vista **Plan de Medición** (filtro `label:"tipo:medida-producto"`, columna *
 | `[CAR-02]` #166 Eficiencia de desempeño | `[MED-03]` #172, `[MED-04]` #173, `[MED-05]` #174, `[MED-06]` #175 | 3 | 1 |
 | `[CAR-03]` #167 Fiabilidad | `[MED-07]` #176, `[MED-08]` #177, `[MED-09]` #178 | 3 | 0 |
 | `[CAR-04]` #168 Seguridad | `[MED-10]` #179, `[MED-11]` #180, `[MED-12]` #181 | 2 | 1 |
-| `[CAR-05]` #169 Mantenibilidad | `[MED-13]` #182, `[MED-14]` #183, `[MED-15]` #184 | 3 | 1 |
+| `[CAR-05]` #169 Mantenibilidad | `[MED-13]` #182, `[MED-14]` #183, `[MED-15]` #184 | 2 | 1 |
 | **Total** | **15** | **11** | **4** |
 
 Ninguna medida queda en el grupo *No Parent issue*.
