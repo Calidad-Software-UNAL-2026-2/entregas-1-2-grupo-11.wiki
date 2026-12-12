@@ -37,7 +37,7 @@
 
 ### 1.3 Procesos vs. ruta crítica del cronograma
 
-La ruta crítica del cronograma ([[06b-Presupuesto-Curva-S]] §4) tiene una duración esperada de **167,83 días** (plazo de 182 días / 26 semanas, holgura `0,0`) e incluye **11 actividades**: `[ACT-01]` → `[ACT-04]` → `[ACT-05]` → `[ACT-07]` → `[ACT-08]` → `[ACT-09]` → `[ACT-10]` → `[ACT-16]` → `[ACT-17]` → `[ACT-18]` → `[ACT-20]`. La Rama Plataforma/App (`[ACT-11]`–`[ACT-15]`) opera como ruta subcrítica con `13,2 días` de holgura.
+La ruta crítica del cronograma ([[06b-Presupuesto-Curva-S]] Sección 4) tiene una duración esperada de **167,83 días** (plazo de 182 días / 26 semanas, holgura `0,0`) e incluye **11 actividades**: `[ACT-01]` → `[ACT-04]` → `[ACT-05]` → `[ACT-07]` → `[ACT-08]` → `[ACT-09]` → `[ACT-10]` → `[ACT-16]` → `[ACT-17]` → `[ACT-18]` → `[ACT-20]`. La Rama Plataforma/App (`[ACT-11]`–`[ACT-15]`) opera como ruta subcrítica con `13,2 días` de holgura.
 
 | Proceso del ciclo de vida | ¿Está involucrado en la ruta crítica del cronograma? (Cuál/Cuáles Actividades) | Cómo se involucra |
 |---|---|---|
