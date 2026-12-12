@@ -17,7 +17,43 @@ Al realizar el PMP tengan en cuenta el criterio "Rigor normativo" de la matriz d
 ## 1. Visión general (*Overview*)
  
 ### 1.1 Resumen del proyecto (*Project summary*)
- 
+
+#### 1.1.1 Propósito, alcance y objetivos (*Purpose, scope, and objectives*)
+
+**PetTracker v1.0** es un ecosistema de software e integración de firmware embebido diseñado para que los dueños de mascotas localicen y monitoreen a sus animales de forma continua, oportuna y segura, pasando de una búsqueda reactiva a un esquema preventivo con alertas tempranas y red de apoyo compartida. El proyecto responde a una licitación con plazo contractual de **seis meses (26 semanas)** y un equipo consultor de cinco integrantes.
+
+El problema de negocio se consolida en **once necesidades de negocio (`N-1` a `N-11`)** ([[02c-Necesidades-Negocio]]), las cuales abarcan la reducción del tiempo de localización ante extravíos, la detección preventiva por áreas seguras, la ampliación de la red de búsqueda con familiares o amigos, la accesibilidad económica de la solución, la protección de datos sensibles de ubicación, la capacidad operativa de administración y soporte, la extensibilidad futura y la salida al mercado en seis meses.
+
+**Extensión del modelo verbal (decisión del equipo — Paso 1).** El enunciado original asumía de forma implícita batería ilimitada y cobertura celular ininterrumpida. Para hacer viable el rastreo en escenarios urbanos reales, el equipo extendió el alcance con una capacidad integral de **continuidad del rastreo** ([[01-Extension-Modelo-Verbal]]), articulada en tres funciones complementarias: (1) visibilidad del porcentaje y estado de carga de la batería con activación automática del **Modo de Ahorro de Emergencia** al bajar del `15 %`, (2) tolerancia a desconexiones celulares mediante indicación de estado en línea/fuera de línea, visualización de la última ubicación válida conocida, almacenamiento local *offline* en el collar y sincronización automática al recuperar señal, y (3) consulta del **historial de recorridos de hasta 7 días** con exportación a formatos estándar GPX/KML.
+
+**Interesados y fronteras del alcance.** El levantamiento de interesados identificó **siete actores** ([[02b-Actores]]) y **29 necesidades (`NI-01` a `NI-29`)** ([[02d-Necesidades-Interesados]]). Cuatro actores operan el sistema en la versión 1.0: *Dueño de mascota* (usuario principal), *Familiares o amigos* (acceso temporal sin cuenta vía navegador), *Administrador de la plataforma* y *Soporte técnico*. Los otros tres (*Veterinarios*, *Organizaciones de bienestar animal* y *Tiendas de mascotas*) se mantienen únicamente como interesados externos sin acceso al software en v1.0.
+
+El alcance comprende exclusivamente **software e integración de firmware** sobre un collar GPS comercial adquirido a un proveedor externo (`Adquisición 6.1.1`), la plataforma backend en la nube, la aplicación móvil en React Native (Android/iOS), el visor web temporal de solo lectura, el panel administrativo web, la validación en campo y el despliegue inicial `v1.0` con carga de firmware en el lote inicial de 30 collares. **Quedan expresamente fuera de alcance** ([[04b-Declaracion-Alcance]] §4): el módulo de comunidad y educación (`NI-06`, `NI-24`, `NI-26`, postergados por decisión formal del equipo), el diseño/prototipado/fabricación u homologación RF de hardware propio, la operación comercial continua 24/7 y sus costos recurrentes post-entrega, servicios veterinarios o biométricos, garantías de recuperación física o cobertura en interiores/sótanos, y plataformas sustitutas o pasarelas de pago no solicitadas.
+
+#### 1.1.2 Supuestos y restricciones (*Assumptions and constraints*)
+
+El proyecto se rige por las siguientes restricciones técnicas, de gestión y de calidad derivadas del modelo verbal, su extensión (Paso 1) y la línea base de requisitos (Paso 2):
+
+| Dimensión | Restricción / Supuesto clave |
+|---|---|
+| Plazo y capacidad | Ejecución total en **6 meses (182 días calendario / 26 semanas)** con cinco integrantes y dedicación variable promediada en `18 h/semana` (`2.340 h` totales). |
+| Hardware COTS de terceros | No se fabrica hardware; el collar comercial adquirido al proveedor debe pesar `≤ 45 g` (apto para mascotas pequeñas, medianas y grandes), contar con certificación `IP67`, módulos GPS/GNSS y celular compatibles localmente, y SDK/OTA abiertos (`RI-09`, `RNF-08`). |
+| Umbrales verificables de calidad | Autonomía `≥ 24 h` reportando cada `30 s` (`RNF-01`) + `≥ 6 h` adicionales en modo ahorro `< 15 %` cada `5 min` (`RNF-02`); retención *offline* de `180 registros` (3 h) con `0 %` de pérdida FIFO (`RNF-04`) y sincronización `≤ 60 s` (`RNF-05`); carga de app e historial `≤ 3 s` (`RNF-06`, `RNF-12`); respuesta de rastreo y despacho de alertas críticas `≤ 2 s` (`RNF-11`, `RNF-13`); entrega de notificaciones `≥ 95 %` (`RNF-11`); precisión espacial en historial `≤ 10 m` a cielo abierto (`RNF-07`); disponibilidad `99,9 %` y `MTTR ≤ 30 min` (`RNF-09`); usabilidad `SUS ≥ 80` (`RNF-14`); compatibilidad Android/iOS en React Native (`RNF-15`). |
+| Adaptación de seguridad y privacidad | El modelo verbal solicitaba simultáneamente cifrado de extremo a extremo (E2E) y analítica administrativa de rastreo, requisitos técnicamente incompatibles con geocercas en servidor y enlaces web sin cuenta. Se adopta **cifrado en tránsito (`TLS 1.3`)**, **cifrado en reposo (`AES-256`)**, **control de acceso por rol** y **datos agregados y anonimizados** en el panel administrativo (`RNF-10`, `RNF-18`), acuerdo que se formaliza en [[08b-Contrato]]. |
+| Dependencias externas y frontera operativa | La señal GNSS y la cobertura celular dependen de terceros fuera del control del software. La infraestructura productiva y las cuentas de tiendas se disponen según acuerdo contractual con el cliente; todo costo recurrente posterior al acta de entrega queda fuera del contrato. |
+
+**Brechas:** los criterios de priorización de necesidades y la matriz exacta de modelos de teléfono para `RNF-15` se definieron con supuestos del equipo por tratarse de una licitación sin cliente real activo; deberán validarse al firmar el contrato.
+
+#### 1.1.3 Entregables del proyecto (*Project deliverables*)
+
+Los entregables comprometidos se derivan de la descomposición funcional en siete módulos (`MOD-00` a `MOD-06`) y de la Estructura de Desglose del Trabajo (`EDT 1.1` a `1.7`, [[04b-Declaracion-Alcance]]):
+
+1. **Firmware embebido verificado y cargado (`EDT 1.4`, `1.7.4`):** software de reporte cada `30 s`, gestión de batería/carga, Modo de Ahorro de Emergencia, *buffer* *offline* de `180` registros FIFO, sincronización por lotes y actualización remota OTA con *rollback*, cargado en el lote inicial de **30 collares comerciales aceptados** (más 15 unidades utilizadas en desarrollo, verificación y pruebas de campo).
+2. **Plataforma backend y componentes web (`EDT 1.5.1`–`1.5.2`, `1.5.5`–`1.5.6`):** servicios de ingestión IoT seguros (`TLS 1.3`/`AES-256`), motor de geocercas y notificaciones, integraciones externas (`RI-01` a `RI-09`), visor web temporal de solo lectura sin registro y panel administrativo con analítica anonimizada.
+3. **Aplicación móvil React Native v1.0 (`EDT 1.5.3`–`1.5.4`, `1.5.7`, `1.7.3`):** aplicación para Android e iOS con gestión de cuentas/mascotas/collar, mapa en tiempo real, última ubicación válida, historial de 7 días con exportación GPX/KML, alertas críticas y canal integrado de soporte, publicada en Google Play y App Store.
+4. **Evidencia de verificación, integración y validación (`EDT 1.6`):** reportes independientes de verificación por rama (`M3`, `M4`), reporte de integración extremo a extremo (`M5`) y reporte de validación en campo (`SUS ≥ 80` y precisión `≤ 10 m` a cielo abierto).
+5. **Documentación técnica, manuales y cierre contractual (`EDT 1.1`, `1.2`, `1.7`):** línea base de requisitos, mapa de procesos, PMP, contrato, documentación técnica/manuales de usuario y acta de entrega inicial en producción.
+
 #### 1.1.4 Resumen de cronograma y presupuesto (*Schedule and budget summary*)
  
 El cronograma tiene 6 hitos (M1–M6) y 20 actividades `[ACT-XX]`. Con inicio el 1 feb 2027, la ruta crítica dura **167,8 días** esperados (cierre el 18 jul 2027) frente a un plazo de 182 días (1 ago 2027), con **≈ 91 %** de probabilidad de cumplirlo.
@@ -190,7 +226,23 @@ La contingencia se reparte entre los riesgos de exposición alta: proveedor (C1)
 ---
  
 ## 6. Evaluación y control del proyecto (*Project assessment and control*)
- 
+
+### 6.1 Plan de gestión de requisitos (*Requirements management plan*)
+
+La ingeniería y gestión de requisitos se ejecuta siguiendo el *tailoring* de referencia basado en **ISO/IEC/IEEE 12207:2017 (`6.4.2` y `6.4.3`)**, **BABOK v3** y **CMMI Desarrollo de Requerimientos (`RD`, `SG 1` y `SG 2`)** bajo el objetivo genérico **GG 2** ([[02a-Tailoring-Normativo-Requisitos]]).
+
+**Estructura y línea base de requisitos.** La línea base consolidada en el Paso 2 se organiza en dos planos trazables entre sí:
+- **Requisitos de negocio, interesados e interfaz (Wiki):** 7 actores ([[02b-Actores]]), 11 necesidades de negocio `N-1`–`N-11` ([[02c-Necesidades-Negocio]]), 29 necesidades de interesados `NI-01`–`NI-29` ([[02d-Necesidades-Interesados]]) y **9 requisitos de interfaz externa `RI-01` a `RI-09`** ([[02e-Requisitos-Interfaz]]: GPS/GNSS, red móvil, mapas, notificaciones push, correo electrónico, navegador web, exportación GPX/KML, tiendas de aplicaciones y hardware/SDK/OTA del collar).
+- **Requisitos de solución (GitHub Issues y vista *Registro de Requisitos*):** agrupados en **7 módulos (`MOD-00` a `MOD-06`, issues padre `tipo:modulo`)** con **32 requisitos funcionales (`RF-01` a `RF-32`, sub-issues `tipo:funcional`)** redactados como historias de usuario con criterios de aceptación verificables, y **17 requisitos no funcionales (`RNF-01` a `RNF-18`, sub-issues `tipo:no-funcional`; el antiguo `RNF-03` quedó integrado en `RNF-11`)** expresados con métrica y umbral medible.
+
+**Trazabilidad bidireccional y control de cambios.** Cada requisito de solución enlaza hacia atrás con la necesidad de interesado (`NI-XX`) y de negocio (`N-X`) que lo origina, y hacia adelante con su paquete de la EDT (`1.1`–`1.7`), sus riesgos asociados (`[RSG-XX]`), sus actividades del cronograma (`[ACT-XX]`) y sus casos de verificación (`6.4.9`) y validación (`6.4.11`). Ningún requisito se elimina de la línea base: cualquier cambio posterior a la aprobación exige registrar una solicitud formal en GitHub, evaluar su impacto sobre arquitectura, ruta crítica y presupuesto, y contar con la aprobación del comité de control de cambios definido en la sección 8.4 (`6.3.5`).
+
+**Responsables y recursos.** El levantamiento inicial fue repartido entre los cinco integrantes y revisado internamente por consistencia lógica; durante la ejecución, el gerente (`@Gmiercrack`) y el responsable de configuración (`@elhalconsas`) resguardan la integridad de la línea base en GitHub Issues y en la vista *Registro de Requisitos*.
+
+**Brechas:**
+- Por tratarse de un ejercicio de licitación sin interesados finales reales, se omitieron la validación formal con usuarios reales y la negociación externa de prioridades (`ISO 6.4.2.3 b.1, b.3, c, e` y `CMMI RD SG 3`), sustituyéndolas por revisión interna de consistencia y validación académica; deberán formalizarse al iniciar el contrato.
+- Aunque el flujo de control de cambios está vinculado a `6.3.5`, aún no existe un formato estandarizado de análisis de impacto de cambios de requisitos ni un umbral formal de costo/plazo que distinga cambios menores aprobables por el gerente de cambios contractuales que exijan adenda con el cliente.
+
 ### 6.3 Plan de control del cronograma (*Schedule control plan*)
  
 El avance se mide con el porcentaje de actividades cerradas en cada Milestone y con la vista *Roadmap*. El seguimiento se concentra en las 11 actividades con label `ruta-critica`. Si una se atrasa, se reasigna personal de la rama con holgura; si no alcanza, se usa el margen de 14 días y, como último recurso, se replanifica por control de cambios.
@@ -408,17 +460,51 @@ El proceso 6.3.7 se incluyó porque los RNF de PetTracker se aceptan con cifras.
 
 ### 8.9 Verificación y validación (*Verification and validation*)
 
-**Verificación (6.4.9).** Se ejecuta por rama antes de la Integración:
+**Verificación (`6.4.9` — proceso crítico del Paso 7).** Por su impacto directo en calidad, riesgos y ruta crítica, la verificación fue seleccionada mediante análisis de Pareto ([[07a-Aplicacion-Normativa]]) y caracterizada formalmente en [[07e-Proceso-Verificacion]] adaptando **ISO/IEC/IEEE 12207:2017 (`6.4.9.1`–`6.4.9.3`)** y **CMMI Verificación (`VER`, `SG 1`–`SG 3`)** institucionalizada bajo **GG 2**. Opera como compuerta obligatoria previa a la Integración (`[ACT-16]`) en **dos instancias paralelas**:
 
-- **Rama Firmware:** consumo en modo normal y de ahorro, 180 registros sin pérdida y sincronización al recuperar la red. Usa collares de prueba y simulación de pérdida de cobertura.
-- **Rama Plataforma/App:** criterios de aceptación de los RF, carga ≤ 3 s, respuesta ≤ 2 s y compatibilidad en la matriz de teléfonos (`RNF-15`).
+- **Estrategia de doble filtro:** primero se ejecutan **revisiones entre pares** (`VER SG 2`) con listas de chequeo cruzadas sobre código crítico (gestión energética, partición dual OTA, RBAC, enlaces revocables, anonimización y modularidad `RNF-16`) antes de congelar las versiones candidatas (`fw-rc1`, `platform-app-rc1`); luego se ejecutan **pruebas dinámicas independientes** (`VER SG 3`) combinando inspección, análisis (`6.4.6`), demostración y prueba cuantitativa (`6.4.9.3 a) 3)`).
+- **Rama 1 — Firmware (`[ACT-10]`, cierre de M3, ruta crítica: `TE = 13,2 días`, `H = 0,0`, `7,9 %` de la ruta crítica):** verifica sobre los 10 collares de prueba aceptados en M2 la autonomía `≥ 24 h + 6 h` (`RNF-01`, `RNF-02`), retención *offline* de `180 registros` FIFO con `0 %` pérdida (`RNF-04`) mediante un **modo de prueba en el firmware que apaga el módem celular manteniendo activo el GPS** (`6.4.9.2 a)`), sincronización `≤ 60 s` (`RNF-05`) y actualización OTA con *rollback* seguro ante corte eléctrico (`RNF-17`, `[RSG-09]`). Si la autonomía cae por debajo del disparador `< 26 h` (`[RSG-02]`, exposición 9), se activa retorno controlado `6.4.9 → 6.4.7`, aprobación de reserva C2 (`$3.794.000 COP`) por `@Gmiercrack` y notificación al cliente en `≤ 2 días hábiles`.
+- **Rama 2 — Plataforma, App y Web (`[ACT-15]`, cierre de M4, ruta subcrítica: `TE = 8,5 días`, `H = 13,2 días`):** verifica en el ambiente de pruebas (`EDT 1.1.6`) y en la matriz Android/iOS los criterios de los 32 RF, carga e historial `≤ 3 s` (`RNF-06`, `RNF-12`), respuesta/alertas `≤ 2 s` (`RNF-11`, `RNF-13`), entrega push `≥ 95 %` en cada teléfono de la matriz (`[RSG-05]`, corregible dentro de las horas planificadas sin reserva monetaria), seguridad `TLS 1.3`/`AES-256` (`RNF-10`), privacidad/anonimización (`RNF-18`, `[RSG-06]`), compatibilidad (`RNF-15`), modularidad (`RNF-16`), despliegues con `0 min` de caída (`RNF-17`) y simulacro de recuperación `MTTR ≤ 30 min` (`RNF-09`, `[RSG-12]`).
+- **Independencia y auditoría cruzada (`GP 2.9`):** el desarrollo lo ejecutan los líderes de cada rama (`@Jmedinabe`, `@elhalconsas`, `@MasterJeremito54`), la verificación independiente la ejecuta Calidad y Seguridad (`@manuelrestrepo23`), y antes de cerrar M3 y M4 un par independiente al verificador y al autor audita la adhesión del expediente (`@MasterJeremito54` en Rama Firmware; `@Jmedinabe` en Rama Plataforma/App), habilitando a `@Gmiercrack` para congelar las líneas base `fw-verified` y `platform-app-verified` (`6.4.9.3 c) 5)`).
 
-**Validación (6.4.11).** Se ejecuta con el sistema integrado:
+**Validación (`6.4.11`).** Se ejecuta una vez integrado el sistema completo en `[ACT-17]` (beta cerrada de 14 días en campo):
+- pruebas de campo en ciudad verificando precisión GPS `≤ 10 m` a cielo abierto (`RNF-07`) y escenarios reales de cobertura;
+- evaluación de usabilidad `SUS ≥ 80` (`RNF-14`) con usuarios de distintas edades;
+- aceptación formal del cliente previa a la Transición (`6.4.10`).
 
-- pruebas de campo en ciudad, incluida la precisión GPS ≤ 10 m a cielo abierto;
-- prueba SUS ≥ 80 con usuarios de varias edades;
-- aceptación del cliente.
+**Brechas:** no están elegidas las herramientas específicas de pruebas automatizadas (sección 4.4), no está definida la composición exacta de modelos/versiones de la matriz de teléfonos (sección 5.1.3) y aún no se ha formalizado el plan detallado de Validación (`6.4.11`) al mismo nivel normativo que el de Verificación (`07e`).
 
-**Independencia.** Desarrollan los responsables de cada rama, y Calidad y Seguridad participa en las revisiones y compuertas de ambas (sección 4.6.2).
+---
 
-**Brechas:** no están elegidas las herramientas de pruebas automatizadas (sección 4.4) ni está definida la composición de la matriz de teléfonos (sección 5.1.3).
+## 9. Planes adicionales (*Additional plans*)
+
+En coherencia con la cláusula 9 de **ISO/IEC/IEEE 16326:2009**, esta sección consolida la aplicación normativa del **Paso 7** sobre los procesos críticos seleccionados mediante el principio de Pareto ([[07a-Aplicacion-Normativa]]) que no cuentan con un plan técnico autónomo en las secciones 4 a 8.
+
+### 9.1 Selección de procesos críticos por principio de Pareto (Paso 7a)
+
+Al cruzar los procesos del mapa (`03a`) frente a los requisitos no funcionales (`RNF-01`–`RNF-18`), los riesgos de exposición alta (`[RSG-01]`–`[RSG-20]`) y las 11 actividades de la ruta crítica (`167,83 días`), se seleccionaron **tres procesos críticos** que concentran el **60,9 % de la duración de la ruta crítica (`102,2 de 167,83 días`)**, el **61,4 % de la reserva de contingencia (`$8.607.000` de `$14.027.000 COP`)** y la totalidad de los umbrales técnicos de hardware, firmware y software:
+
+| Proceso crítico | Peso en ruta crítica | Riesgos y contingencia principal | Referencia en el PMP / Wiki |
+|---|---|---|---|
+| **Adquisición (`6.1.1`)** | `30,4 días` (`18,1 %`: `[ACT-04]`, `[ACT-05]`) | `[RSG-01]` (exp. 6, `$4.813.000`), `[RSG-14]`, `[RSG-16]`, `[RSG-18]`, `[RSG-19]` | Sección 9.2 · [[07c-Proceso-Adquisicion]] |
+| **Implementación (`6.4.7`)** | `58,6 días` (`34,9 %`: `[ACT-08]`, `[ACT-09]`) + subcrítica (`H = 13,2 d`) | `[RSG-02]` (exp. 9, `$3.794.000`), `[RSG-03]`–`[RSG-06]`, `[RSG-08]`–`[RSG-10]` | Sección 9.3 · [[07d-Proceso-Implementacion]] |
+| **Verificación (`6.4.9`)** | `13,2 días` (`7,9 %`: `[ACT-10]`) + subcrítica (`H = 13,2 d`) | `[RSG-02]`, `[RSG-05]`, `[RSG-06]`, `[RSG-09]`, `[RSG-12]` | Sección 8.9 · [[07e-Proceso-Verificacion]] |
+
+### 9.2 Plan de adquisición de hardware COTS — Adquisición (`6.1.1`)
+
+Caracterizado en [[07c-Proceso-Adquisicion]] mediante **ISO/IEC/IEEE 12207:2017 (`6.1.1.1`–`6.1.1.3`)**, **CMMI Administración de Acuerdos con Proveedores (`SAM`, `SG 1` y `SG 2`)** bajo **GG 2** y apoyo selectivo de **Análisis y Toma de Decisiones (`DAR`, `SG 1`)** para la selección objetiva de proveedores (excluyendo `ISM` por tratarse de compra COTS sin manufactura a medida).
+
+- **Estrategia de compra escalonada (`M2`: `[ACT-04]`–`[ACT-06]`):** adquisición de **45 collares comerciales** por `$9.900.000 COP` (`$220.000 COP`/unidad) en dos entregas: **15 unidades en el Mes 2** (`[ACT-05]`, `$3.300.000 COP`: 5 kits de desarrollo con SDK y 10 para verificación/campo) y **30 unidades de lote inicial en el Mes 3** (`[ACT-06]`, `$6.600.000 COP`, holgura `41,5 días`).
+- **Controles de selección y aceptación:** solicitud técnica con criterios excluyentes (`RNF-08`: `≤ 45 g` y certificado `IP67` de laboratorio tercero; `RI-09`: SDK y OTA abiertos con respaldo) y deseables ponderados (`[RSG-18]` acelerómetro, `[RSG-19]` A-GPS); precalificación obligatoria de **dos proveedores** (principal y alterno frente a `[RSG-01]`); **Prueba de Concepto (PoC)** obligatoria sobre los kits del Mes 2 como condición suspensiva para liberar el lote de 30 unidades; inspección por muestreo del lote con reposición por garantía si el defecto supera el `2 %` (`[RSG-16]`); y pago escalonado únicamente tras emitir **Acta de Aceptación**.
+- **Gobierno y reservas:** liderado técnicamente por `@Jmedinabe` con apoyo de inspección de `@manuelrestrepo23`, auditoría objetiva independiente (`GP 2.9`) de `@MasterJeremito54` y control gerencial de `@Gmiercrack`, respaldado por la partida de contingencia C1 (`$4.813.000 COP`) para activar el proveedor alterno si falla la PoC o el retraso supera 5 días hábiles.
+
+**Brechas:** los proveedores concretos, cotizaciones vinculantes y plazos exactos de nacionalización solo se cerrarán al ejecutar `[ACT-04]` tras adjudicar el contrato; la garantía posventa del lote entregado al cliente requiere cláusula específica en [[08b-Contrato]].
+
+### 9.3 Plan de implementación técnica en ramas concurrentes — Implementación (`6.4.7`)
+
+Caracterizado en [[07d-Proceso-Implementacion]] mediante **ISO/IEC/IEEE 12207:2017 (`6.4.7.1`–`6.4.7.3`)** y **CMMI Solución Técnica (`TS`, `SG 3`: `SP 3.1` y `SP 3.2`)** institucionalizada bajo **GG 2** (omitiendo `SG 1` y `SG 2` porque el diseño corresponde a `6.4.5`).
+
+- **Construcción concurrente desacoplada:** tras aprobar arquitectura e interfaces `RI-01`–`RI-09` en `[ACT-03]`, se ejecutan en paralelo **Rama 1 Firmware (`[ACT-08]`–`[ACT-09]`, `58,6 días` críticos, `@Jmedinabe`)** —reporte cada `30 s`, ahorro `< 15 %`, *buffer* FIFO de `180` registros, sync `≤ 60 s`, modo de prueba de corte celular para `6.4.9` y OTA con *rollback*— y **Rama 2 Plataforma, App y Web (`[ACT-12]`–`[ACT-14]`, `H = 13,2 días`, `@elhalconsas` y `@MasterJeremito54`)** —backend `TLS 1.3`/`AES-256`, sync idempotente, filtro anti-deriva GPS, alertas `≤ 2 s`, app React Native Android/iOS, exportación GPX/KML, visor temporal sin cuenta, soporte y panel anonimizado—.
+- **Capacitación acotada (`GP 2.5`), control y empaquetado:** antes de `[ACT-08]` se ejecuta nivelación práctica sobre el SDK del collar (`[ACT-07]`) para mitigar `[RSG-14]`. Durante el desarrollo se aplican pruebas unitarias locales, trabajo en ramas Git con trazabilidad requisito–código (`6.4.7.3 c) 2)`), documentación de soporte para compilar y desplegar en pruebas (`TS SP 3.2`) y entrega de versiones candidatas reproducibles (`fw-rc`, `platform-app-rc`) auditadas por `@manuelrestrepo23` (`GP 2.9`) antes de ingresar a Verificación (`6.4.9`).
+
+**Brechas:** las guías detalladas de estilo de código, cobertura mínima de pruebas unitarias y la selección definitiva del *framework* de backend y librerías de mapas/push (sección 4.4) quedan pendientes de formalizar al inicio de `[ACT-02]` y `[ACT-11]`.
