@@ -1,18 +1,52 @@
-# Paso 8.2 — Plan de Gestión del Proyecto (PMP)
+# Plan de Gestión del Proyecto (PMP) — PetTracker v1.0
 
-> **Esta página es, junto con el contrato, el artefacto de mayor peso en la calificación de la entrega** (ver rúbrica, Componente A — 1.3, y Componente B — 1.4). No se acepta como PMP una lista de enlaces a otras páginas de la wiki. El PMP es un documento propio, redactado, que demuestra dominio integral del proyecto.
+### Portada (*Title page*)
 
-## Qué deben hacer, exactamente
+- **Proyecto:** Sistema de Rastreo para Mascotas **PetTracker v1.0**
+- **Identificador y versión:** `PMP-PT-001` — Versión **1.1** *(consolidación completa de Entrega 1 bajo ISO/IEC/IEEE 16326:2009)*
+- **Fecha de emisión:** 2026-12-12
+- **Organización emisora:** Consultora de Software — Grupo 11 (Calidad de Software, Universidad Nacional de Colombia, 2026-2)
 
-1. **Consultar directamente la norma ISO/IEC/IEEE 16326:2009** (o la estructura equivalente vista en clase) e identificar cuáles son sus secciones/apartados. Esto lo hace el equipo — no está resuelto en esta plantilla ni en ninguna otra página del repositorio.
-2. Por cada sección de la norma, **identificar qué parte del trabajo ya desarrollado en los Pasos 1 a 7 la cubre**. Es normal que una sola sección de la norma se cubra con información repartida en varias páginas de wiki, varios Issues o una vista del Project — el trabajo de este paso es precisamente hacer esa síntesis.
-3. **Redactar, para cada sección de la norma, un resumen narrativo propio** (no copiar/pegar el contenido literal de otras páginas) que explique cómo el proyecto la satisface, y enlazar a la wiki/Issue/Project correspondiente **solo como referencia para quien quiera profundizar en el detalle completo**.
-4. Si alguna sección de la norma **no tiene contenido del proyecto que la cubra** (P.D. Son varias), declárenlo explícitamente como una brecha (no la omitan ni la oculten).
+### Página de firmas y aprobación (*Signature page*)
 
+| Rol en el proyecto | Integrante | Usuario GitHub | Responsabilidad sobre el PMP |
+|---|---|---|---|
+| Gerencia de proyecto y arquitectura | Gian Carlo Mier | `@Gmiercrack` | Consolidación, aprobación gerencial y cierre normativo |
+| Líder de Firmware / IoT | Juan Medina | `@Jmedinabe` | Revisión de contexto, infraestructura y planes técnicos |
+| Líder de Backend / Plataforma | Samuel Abreu | `@elhalconsas` | Revisión de estimación, cronograma, presupuesto y configuración |
+| Líder de App móvil y UX | Jeremy Paez | `@MasterJeremito54` | Revisión de visión general, requisitos, verificación y planes adicionales |
+| Líder de Calidad y Seguridad | Manuel Restrepo | `@manuelrestrepo23` | Revisión de modelo de procesos, riesgos y planes de apoyo |
 
-## Advertencia
+### Historial de cambios (*Change history*)
 
-Al realizar el PMP tengan en cuenta el criterio "Rigor normativo" de la matriz de niveles (1.4) de la rúbrica — Pueden llegar a obtener un **Insuficiente** en ese ítem sin importar qué tan completo esté el resto del proyecto.
+| Versión | Fecha | Secciones que cambiaron | Por qué |
+|---|---|---|---|
+| **1.0** | 2026-12-08 a 2026-12-12 | Secciones `1.1.1`–`1.1.4`, `4`, `5.1.1`–`5.1.3`, `5.2.1`–`5.2.4`, `6.1`, `6.3`, `6.4`, `8.2`–`8.7`, `8.9` y `9` | Consolidación colaborativa inicial del PMP a partir de los Pasos 1 a 7 de la Entrega 1 (`@elhalconsas`, `@Jmedinabe`, `@manuelrestrepo23`, `@MasterJeremito54`). |
+| **1.1** | 2026-12-12 | *Front matter*, `1.1.4` (nota de pagos), `1.2`, `2`, `3`, `5.1.4`, `5.2.5`, `6.2`, `6.5`–`6.7`, `7`, `8.1`, `8.8` y `Anexos` | Cierre de la estructura normativa completa de la Figura 1 de ISO/IEC/IEEE 16326:2009 para la Entrega 1, eliminación de instrucciones de plantilla y declaración explícita de brechas (`@Gmiercrack`). |
+
+### Prefacio (*Preface*)
+
+Este Plan de Gestión del Proyecto (PMP) establece el marco técnico, administrativo y normativo bajo el cual el Grupo 11 ejecutará el desarrollo e integración de **PetTracker v1.0** durante seis meses (26 semanas). Está estructurado siguiendo la Figura 1 y la Cláusula 5 de **ISO/IEC/IEEE 16326:2009** y dirigido al **comité evaluador / cliente licitante** (para demostrar la viabilidad y control de la propuesta) y al **equipo de cinco integrantes** (como referencia viva de ejecución).
+
+### Tabla de contenido (*Table of contents*)
+
+- **1. Visión general:** 1.1 Resumen del proyecto (`1.1.1`–`1.1.4`) · 1.2 Evolución del plan
+- **2. Referencias**
+- **3. Definiciones**
+- **4. Contexto del proyecto:** 4.1 Modelo de procesos · 4.2 Mejora de procesos · 4.3 Infraestructura · 4.4 Métodos, herramientas y técnicas · 4.5 Aceptación del producto · 4.6 Organización (`4.6.1`–`4.6.3`)
+- **5. Planificación del proyecto:** 5.1 Iniciación (`5.1.1`–`5.1.4`) · 5.2 Planes de trabajo (`5.2.1`–`5.2.5`)
+- **6. Evaluación y control del proyecto:** 6.1 Requisitos · 6.2 Control de cambios de alcance · 6.3 Cronograma · 6.4 Presupuesto · 6.5 Aseguramiento de la calidad · 6.6 Subcontratistas · 6.7 Cierre del proyecto
+- **7. Entrega del producto**
+- **8. Planes de procesos de apoyo:** 8.1 Supervisión y ambiente · 8.2 Decisiones · 8.3 Riesgos · 8.4 Configuración · 8.5 Información (`8.5.1`–`8.5.2`) · 8.6 Aseguramiento de la calidad · 8.7 Medición · 8.8 Revisiones y auditorías · 8.9 Verificación y validación
+- **9. Planes adicionales:** 9.1 Selección Pareto · 9.2 Adquisición (`6.1.1`) · 9.3 Implementación (`6.4.7`)
+- **Anexos**
+
+### Lista de figuras y lista de tablas
+
+- **Figuras:** Figura 1 — *Mapa de procesos PetTracker (ISO/IEC/IEEE 12207:2017)* (Sección 4.1). *(Los diagramas de EDT, ciclo de vida, red PERT/CPM y Curva S se referencian en los Anexos).*
+- **Tablas:** Firmas y aprobación · Historial de cambios · Supuestos y restricciones (`1.1.2`) · Resumen presupuestal (`1.1.4`) · Referencias (`2`) · Definiciones y acrónimos (`3`) · Mapa de procesos e hitos (`4.1`) · Autoridades y responsabilidades (`4.6.3`) · Dotación de personal (`5.1.2`) · Asignación del cronograma (`5.2.2`) · Asignación mensual del presupuesto (`5.2.4`) · Compras planificadas (`5.2.5`) · Reglas CPI/SPI (`6.4`) · Categorías de decisión (`8.2`) · Exposición, factores 16326, contingencias, calendario y roles de riesgos (`8.3`) · Procesos críticos por Pareto (`9.1`).
+
+---
 
 ## 1. Visión general (*Overview*)
  
@@ -65,7 +99,52 @@ El cronograma tiene 6 hitos (M1–M6) y 20 actividades `[ACT-XX]`. Con inicio el
 | **Línea base del presupuesto** | **$154.427.000** |
 | Reserva de gestión (5 %) | $7.020.000 |
 | **Presupuesto total** | **$161.447.000** |
- 
+
+**Esquema de pagos:** los desembolsos del cliente se atan al cumplimiento y aceptación formal de los hitos `M1` a `M6`; el porcentaje exacto por hito, los plazos de revisión y las penalizaciones se formalizan en [[08b-Contrato]] *(brecha: detalle contractual pendiente de cierre final en `08b`)*.
+
+### 1.2 Evolución del plan (*Evolution of the plan*)
+
+Este PMP es un documento vivo gestionado bajo **Gestión de la configuración (`6.3.5`, sección 8.4)** dentro del repositorio wiki de GitHub (`entregas-1-2-grupo-11.wiki`), donde cada modificación conserva autor, fecha y justificación en el historial de commits.
+
+- **Actualizaciones programadas:** se revisa al cierre de cada hito mayor (`M1`–`M6`) y al incorporar planes de calidad, medición y mejora continua (como ocurrirá en la versión `2.0` del plan).
+- **Actualizaciones no programadas:** se disparan ante la activación de un riesgo alto con impacto en línea base, un cambio de alcance/requisitos aprobado por el Comité de Control de Cambios (`§8.4`), o una desviación `CPI`/`SPI < 0,90` (`§6.4`).
+- **Control y difusión:** la línea base inicial y cada nueva versión se aprueban por el gerente (`@Gmiercrack`) previa revisión cruzada del equipo, actualizando la tabla de *Historial de cambios* al inicio del documento y notificando al equipo y al cliente mediante el repositorio y los reportes de hito.
+
+---
+
+## 2. Referencias (*References*)
+
+| Identificador | Documento / Fuente | Autor / Entidad | Acceso / Ubicación |
+|---|---|---|---|
+| `REF-01` | Modelo verbal oficial: *Sistema de Rastreo para Mascotas "PetTracker"* (RFP) | Curso Calidad de Software — UNAL (2026-2) | Enunciado de licitación y [[01-Extension-Modelo-Verbal]] |
+| `REF-02` | *ISO/IEC/IEEE 12207:2017 — Systems and software engineering — Software life cycle processes* | ISO / IEC / IEEE (2017) | Base normativa de procesos (`03a`, `05a`, `06a`, `07a`–`07e`) |
+| `REF-03` | *ISO/IEC/IEEE 16326:2009 — Systems and software engineering — Life cycle processes — Project management* | ISO / IEC / IEEE (2009) | Estructura normativa de este PMP (`08a-PMP`) |
+| `REF-04` | *Una Introducción a CMMI* (basado en CMMI v1.1 *Staged Representation*) | Villagra & Axentia (2006) | Base de objetivos y prácticas (`GG 2`, `RSKM`, `PP`, `SAM`, `DAR`, `TS`, `VER`) |
+| `REF-05` | *A Guide to the Business Analysis Body of Knowledge (BABOK v3)* | IIBA (2015) | Estructura de necesidades y requisitos (`02b`–`02e` e Issues) |
+| `REF-06` | Artefactos vivos del proyecto PetTracker (Wiki `01`–`08b`, Issues `[MOD/RF/RNF/RSG/ACT-XX]`, Project y `docs/mapa-procesos.md`) | Equipo Grupo 11 (2026) | Repositorio `Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11` |
+
+**Desviaciones justificadas respecto a las normas referenciadas:** (1) la `16326:2009` remite a la numeración `12207:2008`, pero este PMP adopta la numeración vigente `12207:2017` (detallado en `§4.1`); (2) la consultora carece de activos organizacionales previos, por lo que las áreas de Nivel 3 de CMMI (`RSKM`, `TS`, `VER`, `DAR`) se institucionalizan a nivel de proyecto con `GG 2` en lugar de `GG 3`; (3) el análisis de riesgos es cualitativo y no incluye FMEA formal (`§8.3`).
+
+---
+
+## 3. Definiciones (*Definitions*)
+
+| Término / Acrónimo | Definición en el contexto de PetTracker |
+|---|---|
+| **AFP / UFP / FPA** | *Adjusted / Unadjusted Function Points* y *Function Point Analysis* (IFPUG): técnica de medición de tamaño funcional usada en `06a`. |
+| **COTS** | *Commercial-Off-The-Shelf*: collar GPS comercial adquirido a un tercero (`6.1.1`), sobre el cual el equipo desarrolla e integra firmware propio. |
+| **CPI / SPI** | *Cost Performance Index* (`EV/AC`) y *Schedule Performance Index* (`EV/PV`): índices de valor ganado para controlar presupuesto y plazo (`§6.4`). |
+| **EDT / WBS** | Estructura de Desglose del Trabajo (`1.1`–`1.7`, 36 paquetes en `04b`). |
+| **FIFO** | *First-In, First-Out*: política de sobrescritura del *buffer* local de 180 registros *offline* del collar (`RNF-04`). |
+| **GNSS / A-GPS** | *Global Navigation Satellite System* / *Assisted GPS*: posicionamiento satelital usado por el collar (`RI-01`, `RNF-07`). |
+| **MTTR** | *Mean Time To Repair*: tiempo medio de recuperación ante fallo de la plataforma (`≤ 30 min`, `RNF-09`). |
+| **OTA** | *Over-The-Air*: actualización remota del firmware del collar con partición de respaldo/*rollback* (`RNF-17`, `[RSG-09]`). |
+| **PERT / CPM** | *Program Evaluation and Review Technique* y *Critical Path Method*: método de estimación de tres puntos (`O, M, P`) y ruta crítica (`06b`). |
+| **PoC** | *Proof of Concept*: prueba técnica obligatoria sobre los 15 kits del Mes 2 antes de liberar la compra del lote inicial de 30 collares (`07c`). |
+| **RBAC** | *Role-Based Access Control*: control de acceso por rol que separa dueños, soporte y administradores (`RNF-18`). |
+| **RF / RNF / RI** | Requisitos Funcionales (`32`), No Funcionales (`17`) y de Interfaz (`9`) gestionados en Issues y `02e`. |
+| **SUS** | *System Usability Scale*: cuestionario estandarizado de usabilidad (escala `0–100`; umbral `≥ 80`, `RNF-14`). |
+
 ---
 ## 4. Contexto del proyecto (*Project context*)
 
@@ -160,6 +239,7 @@ Las ramas Firmware y Plataforma/App trabajan en paralelo a partir de la arquitec
 | Calidad y seguridad | Manuel Restrepo |
 
 La dedicación estimada por persona y la asignación de actividades se presentan en las secciones 5.1.2 y 5.2.3 de este PMP ([08a-PMP, 5](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/08a-PMP#5-planificaci%C3%B3n-del-proyecto-project-planning)).
+
 ---
  
 ## 5. Planificación del proyecto (*Project planning*)
@@ -187,6 +267,14 @@ Cinco integrantes, sin contrataciones. La dedicación promedio es de 18 h/semana
  
 Se compran 15 collares de desarrollo y pruebas en el mes 2, y el lote inicial de 30 se recibe y acepta en el mes 3. La nube de desarrollo y pruebas corre los 6 meses, los planes SIM desde el mes 2 y las cuentas de Google Play y App Store se abren en el mes 5. **Teléfonos de prueba.** Para verificar la compatibilidad (`RNF-15`), la infraestructura incluye una matriz de teléfonos Android e iOS ([[03a-Mapa-Procesos-Caracterizacion]], procesos 6.2.2, 6.4.8 y 6.4.9). El presupuesto no les asigna costo, así que se asume que los aporta el equipo. **Brecha:** la composición de la matriz (modelos y versiones de sistema operativo) todavía no está definida.
  
+#### 5.1.4 Plan de capacitación del personal (*Project staff training plan*)
+
+El proyecto **no contempla un programa formal de capacitación corporativa** (en los ejercicios de *tailoring* `05a`, `06a`, `07c` y `07e` se descartaron `GP 2.5` y `SP 2.5` por contar los cinco integrantes con las competencias base requeridas y por no incluir entrenamiento a personal externo o del cliente).
+
+Únicamente se prevé una **nivelación técnica práctica y acotada** dentro de `[ACT-07]` (Rama Firmware, liderada por `@Jmedinabe`, `GP 2.5` acotada en [[07d-Proceso-Implementacion]]): una vez recibidos los kits de desarrollo en `[ACT-05]`, se valida la documentación, el *toolchain* de compilación y el mecanismo OTA del SDK elegido para mitigar `[RSG-14]` y asegurar la correcta adaptación del firmware antes de iniciar `[ACT-08]`. Criterio de salida: compilar, flashear y ejecutar una actualización OTA de prueba con respaldo sobre el kit.
+
+**Brecha:** no existe capacitación formal en habilidades gerenciales ni un plan de entrenamiento para operadores o personal del cliente (excluido junto con la operación post-entrega).
+
 ### 5.2 Planes de trabajo (*Project work plans*)
  
 #### 5.2.1 Actividades de trabajo (*Work activities*)
@@ -222,7 +310,21 @@ Cada actividad tiene un responsable (*Assignee*). Las horas de cada integrante s
 | 6 | $3.624.000 | 100,0 % |
  
 La contingencia se reparte entre los riesgos de exposición alta: proveedor (C1), energía y firmware (C2), integración (C6) y conectividad (C3). La reserva de gestión queda fuera de la curva S.
- 
+
+#### 5.2.5 Plan de adquisiciones (*Procurement plan*)
+
+Las compras externas del proyecto son exclusivamente bienes comerciales COTS y servicios habilitantes (sin subcontratación de desarrollo de software), gobernados por el proceso de **Adquisición (`6.1.1`, [[07c-Proceso-Adquisicion]] y sección 9.2)**:
+
+| Bien o servicio | Responsable | Tipo de acuerdo / mecanismo | Plazo límite y *lead time* | Presupuesto (COP) |
+|---|---|---|---|---:|
+| 15 collares GPS COTS (5 desarrollo + 10 pruebas) con SDK/OTA abierto (`RI-09`, `RNF-08`) | `@Jmedinabe` (apoyo `@elhalconsas`, aval `@Gmiercrack`) | Orden de compra directa a proveedor precalificado con PoC condicionante (`[ACT-04]`–`[ACT-05]`) | Mes 2 (`M = 21 días` de importación; ruta crítica) | $3.300.000 |
+| Lote inicial de 30 collares GPS COTS | `@Jmedinabe` y `@manuelrestrepo23` | Liberación de segunda entrega condicionada a PoC + garantía de reposición `≤ 10 d hábiles` si defecto `> 2 %` (`[ACT-06]`) | Mes 3 (`M = 35 días`; `H = 41,5 d`, antes de `[ACT-16]`) | $6.600.000 |
+| Infraestructura cloud (dev/*staging*/pruebas) y cuotas APIs de mapas/notificaciones | `@elhalconsas` | Suscripción mensual bajo demanda | Meses 1–6 (nube desde `[ACT-02]`; APIs Meses 3–5) | $2.270.000 |
+| Planes SIM M2M para collares de prueba | `@Jmedinabe` | Plan prepago/mensual de datos IoT | Meses 2–6 (desde recepción de kits en `[ACT-05]`) | $900.000 |
+| Cuentas de desarrollador Google Play y App Store (`RI-08`) | `@MasterJeremito54` | Registro directo en tiendas | Mes 5 (previo a `[ACT-18]`) | $500.000 |
+
+**Brecha:** las plantillas estándar de orden de compra y los contratos definitivos con proveedores específicos se cerrarán al ejecutar `[ACT-04]`.
+
 ---
  
 ## 6. Evaluación y control del proyecto (*Project assessment and control*)
@@ -242,6 +344,15 @@ La ingeniería y gestión de requisitos se ejecuta siguiendo el *tailoring* de r
 **Brechas:**
 - Por tratarse de un ejercicio de licitación sin interesados finales reales, se omitieron la validación formal con usuarios reales y la negociación externa de prioridades (`ISO 6.4.2.3 b.1, b.3, c, e` y `CMMI RD SG 3`), sustituyéndolas por revisión interna de consistencia y validación académica; deberán formalizarse al iniciar el contrato.
 - Aunque el flujo de control de cambios está vinculado a `6.3.5`, aún no existe un formato estandarizado de análisis de impacto de cambios de requisitos ni un umbral formal de costo/plazo que distinga cambios menores aprobables por el gerente de cambios contractuales que exijan adenda con el cliente.
+
+### 6.2 Plan de control de cambios de alcance (*Scope change control plan*)
+
+La línea base de alcance está fijada en [[04b-Declaracion-Alcance]] (36 paquetes de la EDT `1.1`–`1.7`, 32 RF, 17 RNF y exclusiones explícitas como manufactura de hardware, módulo de comunidad v1.0 y operación 24/7).
+
+- **Detección de desviaciones de alcance:** se controla revisando que cada *pull request*, actividad `[ACT-XX]` y entregable de hito (`M1`–`M6`) trace a un requisito de la línea base (`6.4.7.3 c) 2)`). Cualquier solicitud del cliente o propuesta interna que exceda la EDT o toque una exclusión se marca inmediatamente como cambio de alcance (`[RSG-17]`).
+- **Acción ante cambios detectados o solicitados:** toda solicitud se registra como issue en GitHub y pasa por el **Comité de Control de Cambios** definido en la sección 8.4 (`@Gmiercrack`, líder de la rama afectada y `@manuelrestrepo23`), evaluando impacto en arquitectura, ruta crítica (`167,8 d`) y presupuesto. Ningún cambio se implementa sin aprobación formal; si altera alcance, plazo o costo comprometidos, exige adenda contractual según [[08b-Contrato]].
+
+**Brecha:** no existe aún un formulario estandarizado de solicitud de cambio de alcance ni un calendario formal de auditorías periódicas de *scope creep* independiente de las revisiones de hito.
 
 ### 6.3 Plan de control del cronograma (*Schedule control plan*)
  
@@ -263,8 +374,45 @@ La curva S es el valor planificado (PV). Cada dos semanas, el líder de backend 
  
 La contingencia se libera solo cuando se cumple el disparador de un riesgo, y la reserva de gestión solo con aprobación del cliente.
 
+### 6.5 Plan de aseguramiento de la calidad (*Quality assurance plan*)
 
- ## 8. Planes de procesos de apoyo (*Supporting process plans*)
+El control y aseguramiento de la calidad de los procesos y productos de trabajo articula **Aseguramiento de la calidad (`6.3.8`, §8.6)**, **Medición (`6.3.7`, §8.7)**, **Verificación (`6.4.9`, §8.9)** y **Validación (`6.4.11`, §8.9)**:
+
+- **Control de productos de trabajo:** revisiones entre pares con listas de chequeo antes de congelar versiones candidatas (`VER SG 2`), pruebas dinámicas independientes en las compuertas M3 y M4 contra los 14 RNF técnicos, integración extremo a extremo en M5 y validación en campo con usuarios reales (`SUS ≥ 80`, GPS `≤ 10 m`) en M6.
+- **Control de procesos:** evaluación objetiva de adhesión (`GP 2.9`) antes de cerrar compuertas clave y seguimiento de no conformidades hasta su cierre en GitHub Issues.
+- **Evaluación y control de proveedores:** el proveedor del collar comercial se evalúa mediante matriz multicriterio (`DAR`, `[ACT-04]`), Prueba de Concepto obligatoria sobre 15 kits (`[ACT-05]`), inspección por muestreo del lote de 30 unidades con umbral de rechazo `> 2 %` (`[ACT-06]`) y garantía contractual de reposición (`[RSG-16]`, sección 9.2).
+
+**Brecha:** en esta versión inicial (`1.1`, Entrega 1) aún no están formalizados el plan detallado de medición de producto/uso (ISO/IEC 25010/25022/25023), los indicadores KPI de procesos críticos ni el ciclo formal de mejora continua (PDCA); se incorporarán en la actualización `2.0` del PMP.
+
+### 6.6 Planes de gestión de subcontratistas (*Subcontractor management plans*)
+
+**No aplica subcontratación de desarrollo.** Todo el software del proyecto (firmware embebido, backend, aplicación móvil React Native, visor web y panel administrativo) es desarrollado directamente por los cinco integrantes de la consultora. El único tercero externo crítico es el proveedor del hardware comercial COTS (45 collares GPS), cuya selección, acuerdo, seguimiento y aceptación se gestionan como adquisición de producto comercial en la **sección 5.2.5** y en el plan de **Adquisición (`6.1.1`, sección 9.2 y [[07c-Proceso-Adquisicion]])**, sin requerir sub-planes de gestión de subcontratistas bajo ISO/IEC/IEEE 16326.
+
+### 6.7 Plan de cierre del proyecto (*Project closeout plan*)
+
+El cierre del proyecto ocurre al finalizar el Mes 6 (**Milestone M6, `[ACT-20]`**), una vez entregada y aceptada la **versión 1.0 funcional en producción** (sin fase posterior de operación ni mantenimiento 24/7, excluidos en [[04b-Declaracion-Alcance]]).
+
+- **Cierre contractual y aceptación (`6.1.2`):** verificación final de entregables frente a los criterios de aceptación (`§4.5`), suscripción del **Acta de Entrega y Cierre Contractual** con el cliente (`@Gmiercrack`) y liberación del equipo consultor al concluir las 26 semanas.
+- **Cierre administrativo y de acuerdos:** cierre formal del expediente de compra con el proveedor de collares dejando vigente únicamente la garantía posventa (`07c` §4.6).
+
+**Brechas:** tal como se advirtió en la sección 4.1, todavía no están detallados el procedimiento de archivo final del repositorio y disposición/eliminación de datos reales de ubicación recolectados durante la beta (`[RSG-20]`, §8.5), el protocolo de sesión *post-mortem* con el equipo ni la estructura del informe final de lecciones aprendidas y balance de objetivos logrados.
+
+---
+
+## 7. Entrega del producto (*Product delivery*)
+
+La entrega de **PetTracker v1.0** ejecuta los procesos de **Transición (`6.4.10`)** y cierre de **Suministro (`6.1.2`)** durante el Mes 6 (`[ACT-18]`, `[ACT-19]` y `[ACT-20]`):
+
+- **Enfoque de entrega y flujos de información:** una vez aprobada la Validación en campo (`[ACT-17]`), las entregas digitales y físicas se coordinan entre el líder de App móvil (`@MasterJeremito54`), el líder de Firmware (`@Jmedinabe`), el líder de Backend (`@elhalconsas`), el representante del cliente y los canales externos de distribución (**Google Play** y **App Store**, `RI-08`).
+- **Entrega digital (software):** despliegue inicial del backend, base de datos y componentes web en la infraestructura productiva dispuesta por el cliente (`[ACT-19]`), junto con la publicación de la aplicación móvil v1.0 en Google Play y App Store (`[ACT-18]`, ruta crítica).
+- **Empaquetado y entrega física:** flasheo verificado del firmware v1.0 sobre el **lote inicial de 30 collares comerciales aceptados** en M2 (`[ACT-19]`) y entrega física al cliente acompañados de su inventario serializado y certificados IP67.
+- **Documentación para el cliente (`EDT 1.7.1`):** se entregan manuales de uso para dueños y administradores y documentación técnica de arquitectura, interfaces y despliegue inicial. **Quedan excluidos** manuales de operación continua 24/7, guías de mantenimiento evolutivo y capacitación presencial a usuarios finales (`04b` Sección 4).
+
+**Brechas:** faltan especificar las instrucciones de empaquetado/logística física para la entrega de los 30 collares y el formato oficial del acta de entrega y recepción (a formalizar en [[08b-Contrato]]).
+
+---
+
+## 8. Planes de procesos de apoyo (*Supporting process plans*)
 
 La ISO/IEC/IEEE 16326:2009 pide, para cada proceso de apoyo, roles, responsabilidades, autoridad, calendario, presupuesto, recursos, factores de riesgo y productos de trabajo. También pide justificar explícitamente cualquier plan ausente. Esta sección se construye con la caracterización de los procesos de apoyo y estratégicos del mapa de procesos ([03a-Mapa-Procesos-Caracterizacion](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/03a-Mapa-Procesos-Caracterizacion)) y, en el caso de riesgos, con el ejercicio de *tailoring* y el Registro de Riesgos ([05a-Intro-Gestion-Riesgos](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11/wiki/05a-Intro-Gestion-Riesgos)).
 
@@ -272,7 +420,13 @@ La ISO/IEC/IEEE 16326:2009 pide, para cada proceso de apoyo, roles, responsabili
 
 ### 8.1 Supervisión del proyecto y ambiente de trabajo (*Project supervision and work environment*)
 
-[Fuera del alcance de este borrador: no lo alimentan los Pasos 3 ni 5.]
+La supervisión diaria y el seguimiento operativo del equipo recaen en el gerente del proyecto (`@Gmiercrack`, proceso `6.3.2`), con autonomía técnica para cada líder de área dentro de los límites de su rol (`§4.6.3`) y de su presupuesto/alcance:
+
+- **Dirección y coordinación:** asignación clara de actividades `[ACT-XX]`, requisitos y riesgos en GitHub Issues y Projects; reuniones semanales de seguimiento sobre la ruta crítica y revisiones quincenales de valor ganado (`CPI`/`SPI`, §6.4).
+- **Ambiente de trabajo y flujo de información:** trabajo colaborativo centralizado en GitHub (Wiki, Issues, Pull Requests y vistas del Project) junto con los entornos de desarrollo, *staging* y pruebas (`§4.3`), asegurando visibilidad abierta del estado real para los cinco integrantes.
+- **Metas y resolución de conflictos:** las metas del equipo e individuales se fijan mediante los criterios de cumplimiento de los 6 Milestones (`M1`–`M6`) y los umbrales de calidad; las diferencias técnicas entre ramas (p. ej. cambios al contrato de interfaz) se resuelven mediante revisión basada en evidencia y, si persisten, decide el gerente apoyado por Calidad y Seguridad (`§8.2`).
+
+**Brecha:** no existe una política escrita de evaluación de desempeño individual ni un procedimiento formal de escalamiento interno de conflictos laborales (propio de organizaciones con área de recursos humanos, `6.2.4` excluido en `03a`).
 
 ### 8.2 Gestión de decisiones (*Decision management*)
 
@@ -456,7 +610,14 @@ El proceso 6.3.7 se incluyó porque los RNF de PetTracker se aceptan con cifras.
 
 ### 8.8 Revisiones y auditorías (*Reviews and audits*)
 
-[Fuera del alcance de este borrador: no lo alimentan los Pasos 3 ni 5.]
+Las revisiones y auditorías del proyecto se estructuran en cuatro niveles trazables en GitHub:
+
+- **Revisiones entre pares de desarrollo (`VER SG 2`):** revisiones técnicas cruzadas sobre *pull requests*, código crítico (gestión energética, OTA, RBAC, anonimización) y documentos de la wiki antes de congelar versiones candidatas (`§8.9`).
+- **Auditorías de aseguramiento de calidad (`6.3.8` / `GP 2.9`):** evaluación objetiva con lista de chequeo por un par independiente antes de liberar los pagos de hardware en M2 (`07c`) y antes de cerrar las compuertas de verificación M3 y M4 (`07e`).
+- **Revisiones gerenciales de progreso (`6.3.2` / `GP 2.10`):** revisión semanal de riesgos altos y ruta crítica, revisión quincenal de `CPI`/`SPI` (`§6.4`) y aprobación de paso de etapa al cierre de cada hito `M1`–`M6`.
+- **Revisiones conjuntas con el cliente y entidades externas:** presentación del perfil de riesgos y entregables en cada hito con el cliente/comité evaluador y aceptación final en `[ACT-20]`. Como **entidades externas con rol de aprobación o validación** intervienen: los revisores de **Google Play** y **App Store** (`[ACT-18]`, `[RSG-08]`) para aprobar la publicación de la app v1.0, y un **laboratorio tercero acreditado** cuyo certificado respalda el grado de protección **IP67** del collar comercial (`RNF-08`, `07c`).
+
+**Brecha:** no existe todavía un calendario fechado de auditorías independientes de proceso ni formatos estandarizados de actas de revisión conjunta con el cliente (coherente con §8.6).
 
 ### 8.9 Verificación y validación (*Verification and validation*)
 
@@ -508,3 +669,14 @@ Caracterizado en [[07d-Proceso-Implementacion]] mediante **ISO/IEC/IEEE 12207:20
 - **Capacitación acotada (`GP 2.5`), control y empaquetado:** antes de `[ACT-08]` se ejecuta nivelación práctica sobre el SDK del collar (`[ACT-07]`) para mitigar `[RSG-14]`. Durante el desarrollo se aplican pruebas unitarias locales, trabajo en ramas Git con trazabilidad requisito–código (`6.4.7.3 c) 2)`), documentación de soporte para compilar y desplegar en pruebas (`TS SP 3.2`) y entrega de versiones candidatas reproducibles (`fw-rc`, `platform-app-rc`) auditadas por `@manuelrestrepo23` (`GP 2.9`) antes de ingresar a Verificación (`6.4.9`).
 
 **Brechas:** las guías detalladas de estilo de código, cobertura mínima de pruebas unitarias y la selección definitiva del *framework* de backend y librerías de mapas/push (sección 4.4) quedan pendientes de formalizar al inicio de `[ACT-02]` y `[ACT-11]`.
+
+---
+
+## Anexos (*Annexes*)
+
+De acuerdo con la cláusula 5.10 de ISO/IEC/IEEE 16326:2009, los siguientes artefactos de soporte forman parte integral de este PMP por referencia directa:
+
+- **Anexo A — Libro de estimación, cronograma y presupuesto:** `Estimacion-Esfuerzos-PetTracker-PERT-CPM.xlsx` (conteo FPA, Planning Poker, reparto de SP por actividad, cálculos PERT/CPM, horas por mes y Curva S), adjunto en [[06a-Intro-Estimacion]].
+- **Anexo B — Mapa de procesos clave (GitHub Actions):** `docs/mapa-procesos.md` en el repositorio principal (generado mediante `.github/workflows/mapa-procesos-paralelo.yml`).
+- **Anexo C — Registros vivos en GitHub Issues y Project:** vistas *Registro de Requisitos* (`[MOD-00]`–`[MOD-06]`, 32 RF, 17 RNF), *Registro de Riesgos* (20 `[RSG-XX]`) y *Roadmap* (6 Milestones `M1`–`M6`, 20 `[ACT-XX]`).
+- **Anexo D — Diagramas gráficos del proyecto:** Mapa de procesos ([[03a-Mapa-Procesos-Caracterizacion]]), Estructura de Desglose del Trabajo EDT/WBS ([[04b-Declaracion-Alcance]]), Modelo de ciclo de vida concurrente ([[04c-Modelo-Ciclo-Vida]]), red PERT/CPM y gráfico de Curva S ([[06b-Presupuesto-Curva-S]]).
