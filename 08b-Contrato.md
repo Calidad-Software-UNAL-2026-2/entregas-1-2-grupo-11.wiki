@@ -110,7 +110,7 @@ Los pagos se efectuarán dentro de los **quince (15) días calendario** siguient
 
 1. **Criterios objetivos de aceptación:** el producto será aceptado únicamente si satisface los requisitos del **Anexo 1** y sus umbrales verificables (`24 h` + `6 h` de batería, `180` registros FIFO con `0 %` pérdida, sync `≤ 60 s`, carga `≤ 3 s`, respuesta y despacho de alertas `≤ 2 s`, entrega de notificaciones `≥ 95 %`, precisión GPS `≤ 10 m` a cielo abierto, `SUS ≥ 80`, disponibilidad `99,9 %` y `MTTR ≤ 30 min`).
 2. **Frontera del SLA (`[RSG-12]`):** los umbrales de disponibilidad (`99,9 %`) y recuperación (`MTTR ≤ 30 min`) se verifican mediante arquitectura y simulacro controlado en `[ACT-15]` y `[ACT-16]` y **no obligan al Proveedor a prestar operación 24/7 tras la entrega**. Se excluyen de responsabilidad del Proveedor las degradaciones originadas en cobertura de operadores celulares (GSM/LTE), constelación GNSS, servicios externos de mapas/push o disponibilidad de las tiendas de aplicaciones.
-3. **Procedimiento formal de aceptación y rechazo (`[[08a-PMP]]` §4.5):**
+3. **Procedimiento formal de aceptación y rechazo (`[[08a-PMP]]` Sección 4.5):**
    - Al entregar cada hito, el Cliente dispondrá de **cinco (5) días hábiles** (`M1`–`M5`) y **diez (10) días hábiles** (`M6`) para revisar la evidencia y suscribir el **Acta de Aceptación** o emitir un **Acta de Observaciones** fundamentada exclusivamente en incumplimientos objetivos del Anexo 1.
    - Si existe rechazo fundado, el Proveedor dispondrá de un plazo de subsanación de **diez (10) días hábiles** sin costo adicional para corregir las no conformidades y someter nuevamente el entregable a verificación antes de que proceda penalización alguna.
    - Si el Cliente no se pronuncia dentro del plazo de revisión sin causa justificada por escrito, el entregable se entenderá aceptado para efectos de continuidad del cronograma y facturación del hito.
@@ -122,7 +122,7 @@ Los pagos se efectuarán dentro de los **quince (15) días calendario** siguient
 
 ### Cláusula 11 — Gestión de Cambios de Alcance y Escalamiento de Problemas
 
-1. **Control formal de cambios (`[RSG-17]`, `[[08a-PMP]]` §6.2 y §8.4):** ninguna modificación al alcance, requisitos, arquitectura, cronograma o presupuesto será válida si se solicita de forma verbal o informal. Toda solicitud de cambio deberá registrarse por escrito (GitHub Issues), evaluarse por el Comité de Control de Cambios en máximo **cinco (5) días hábiles** (estimando impacto en ruta crítica, costo y riesgos) y formalizarse mediante **Otrosí / Adenda escrita** firmada por ambas partes antes de su ejecución.
+1. **Control formal de cambios (`[RSG-17]`, `[[08a-PMP]]` Sección 6.2 y Sección 8.4):** ninguna modificación al alcance, requisitos, arquitectura, cronograma o presupuesto será válida si se solicita de forma verbal o informal. Toda solicitud de cambio deberá registrarse por escrito (GitHub Issues), evaluarse por el Comité de Control de Cambios en máximo **cinco (5) días hábiles** (estimando impacto en ruta crítica, costo y riesgos) y formalizarse mediante **Otrosí / Adenda escrita** firmada por ambas partes antes de su ejecución.
 2. **Escalamiento de problemas críticos (`[RSG-02]`):** cualquier riesgo de exposición máxima (nivel 9) o bloqueo que amenace los umbrales comprometidos o el plazo contractual será notificado por el Proveedor al Cliente en un máximo de **dos (2) días hábiles**, acompañado de su plan de contingencia y estado de la reserva correspondiente.
 
 ### Cláusula 12 — Penalizaciones por Retraso y Limitación de Responsabilidad
