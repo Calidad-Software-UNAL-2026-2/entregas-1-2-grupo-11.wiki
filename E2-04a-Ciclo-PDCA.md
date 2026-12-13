@@ -11,12 +11,12 @@
 - **Proceso crítico elegido y por qué:** Adquisición (6.1.1), con sus KPI en [[E2-03b-KPI-Proceso-de-adquisición]]. Lo elegimos porque es el único de los tres procesos críticos que depende de un tercero (el *Proveedor A*), porque la desviación ocurre en el Mes 3, cuando todavía queda tiempo para corregir el proceso antes de la Integración, y porque la Entrega 1 ya dejó documentado el hecho en [[07c-Proceso-Adquisicion]] (sección 4.5), así que el ciclo parte de un dato que el equipo ya registró y no de un caso inventado para este paso.
 - **Momento del cronograma en que ocurre:** recepción e inspección del lote inicial de 30 collares en `[ACT-06]` #150, semana 11 del proyecto (día 73, jueves 15 de abril de 2027), dentro del Milestone M2. `[ACT-06]` tiene 41,5 días de holgura antes de `[ACT-16]` #160.
 - **KPI que cruzó su umbral de alerta:** KPI-2, Tasa de conformidad en la primera inspección de recepción (`TCPI`).
-- **Qué pasó:** al llegar el lote, Juan y Manuel hicieron la inspección de peso, hermeticidad IP67, fijación GPS y autonomía. En la prueba de inmersión, 2 collares tuvieron filtración de agua por el sello del puerto de carga, los dos con la misma falla, y por eso no cumplen `RNF-08` #111. Los otros 28 pasaron todo. Esto activó el disparador de `[RSG-16]` #140 (más de 2 % de unidades defectuosas) y obligó a pedir la reposición por garantía.
+- **Qué pasó:** al llegar el lote, @Jmedinabe y @manuelrestrepo23 hicieron la inspección de peso, hermeticidad IP67, fijación GPS y autonomía. Como el protocolo de recepción no definía qué pruebas se hacían a todas las unidades y cuáles por muestra, ese día decidieron hacer la prueba de inmersión a las 30 unidades; el peso, la fijación GPS y la autonomía se revisaron por muestra. En la prueba de inmersión, 2 collares tuvieron filtración de agua por el sello del puerto de carga, los dos con la misma falla, y por eso no cumplen `RNF-08` #111. Los otros 28 pasaron todo. Esto activó el disparador de `[RSG-16]` #140 (más de 2 % de unidades defectuosas) y obligó a pedir la reposición por garantía.
 - **Valor observado del KPI (línea base del ciclo):** `TCPI = 28 / 30 × 100 = 93,3 %`.
 - **Umbral de alerta del KPI:** `< 98 %` en el lote de 30 collares (es decir, 1 o más unidades no conformes), con meta `≥ 98 %`.
 - **Por qué es una señal real de desviación y no una variación normal:**
   - El 6,7 % de unidades no conformes es más de 3 veces el 2 % que acepta `[RSG-16]`.
-  - Las 2 fallas son iguales (el mismo sello, en el mismo puerto), lo que apunta a una causa de fabricación o de ensamble y no a dos accidentes aislados.
+  - Las 2 fallas son iguales (el mismo sello, en el mismo puerto), lo que apunta a una causa de fabricación o de ensamble y no a dos accidentes aislados. Este es el argumento más fuerte, porque el número por sí solo no basta: si el proveedor fabricara con el 2 % de defectos que acepta `[RSG-16]`, la probabilidad de encontrar 2 o más collares defectuosos en un lote de 30 sería de cerca del 12 % (distribución binomial: 1 − 0,98³⁰ − 30 × 0,02 × 0,98²⁹ ≈ 0,12). Lo que descarta la variación normal es que las dos fallas tengan la misma causa.
   - Un collar que deja entrar agua se daña con la lluvia o en un charco, que es justo donde se pierde una mascota, así que el defecto afecta el uso real del producto y no solo un trámite de recepción.
   - Las reposiciones las envía el mismo proveedor, y si no cambia nada en el proceso, el defecto se puede repetir.
 
@@ -30,7 +30,7 @@
 | Categoría | Causa | Explicación |
 |---|---|---|
 | Personas | Poca experiencia del equipo en aceptación de hardware | El equipo es de software; nadie había recibido antes un lote de dispositivos físicos, y la brecha en sistemas embebidos ya estaba registrada en `[RSG-14]` #138. |
-| Personas | Una sola persona concentró la selección, la PoC y la inspección | Juan lideró la evaluación del proveedor, la prueba de concepto y la recepción ([[07c-Proceso-Adquisicion]], GP 2.4), y nadie revisó por separado si los criterios de recepción cubrían la fabricación. |
+| Personas | Una sola persona concentró la selección, la PoC y la inspección | @Jmedinabe lideró la evaluación del proveedor, la prueba de concepto y la recepción ([[07c-Proceso-Adquisicion]], GP 2.4). La revisión independiente de @MasterJeremito54 (GP 2.9) comprueba que se siguió el procedimiento, pero no si los criterios de recepción eran suficientes, así que nadie revisó por separado si esos criterios cubrían la calidad de fabricación. |
 | Proceso | La PoC de los 15 kits no probó hermeticidad | En `[ACT-05]` #149 se probó el firmware «hola mundo», la batería, la OTA y el peso, pero la hermeticidad solo se revisó con el certificado IP67 en papel. |
 | Proceso | El acuerdo de suministro no exigía prueba del lote antes del despacho | El acuerdo pedía el certificado IP67 de laboratorio, pero no un reporte de prueba de las unidades que se iban a enviar. |
 | Proceso | La recepción no tenía un plan de muestreo definido | No estaba escrito qué pruebas se hacen al 100 % de las unidades y cuáles por muestra, ni con qué criterio se rechaza un lote. |
@@ -42,7 +42,9 @@
 | Riesgos | Los criterios se pensaron para el SDK y no para la fabricación | Los criterios de compra se enfocaron en `[RSG-01]` #125 (SDK cerrado o PoC fallida), que era el riesgo más alto, y la calidad de fabricación quedó en segundo plano. |
 | Logística | Manipulación en transporte y nacionalización | El lote pasó unos 35 días en envío internacional y aduana, y un golpe o un cambio de temperatura pudo afectar los sellos. |
 ### 1.2 Cinco porqués
- 
+
+Los porqués no buscan por qué el proveedor fabricó mal el sello, porque eso ocurre en su línea y el equipo no lo controla. Buscan por qué un defecto de fabricación llegó hasta la recepción sin ser detectado, que es lo que mide `TCPI` y lo que el proceso de Adquisición sí puede cambiar. 
+
 Causas seleccionadas del Ishikawa: *el acuerdo no exigía prueba del lote antes del despacho*, *la PoC de los 15 kits no probó hermeticidad* y *`[RSG-16]` solo tenía respuesta reactiva*. Las elegimos porque las tres están bajo control del equipo y se pueden cambiar dentro del proyecto. Las de proveedor y logística no dependen de nosotros, y las de personas se corrigen solas si el proceso queda escrito.
  
 | # | ¿Por qué? | Respuesta |
