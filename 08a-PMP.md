@@ -101,7 +101,7 @@ El cronograma tiene 6 hitos (M1–M6) y 20 actividades `[ACT-XX]`. Con inicio el
 | Reserva de gestión (5 %) | $7.020.000 |
 | **Presupuesto total** | **$161.447.000** |
  
-**Esquema de pagos:** los desembolsos del cliente se atan al cumplimiento y aceptación formal de los hitos `M1` a `M6`; el porcentaje exacto por hito, los plazos de revisión y las penalizaciones se formalizan en [[08b-Contrato]] *(brecha: detalle contractual pendiente de cierre final en `08b`)*.
+**Esquema de pagos:** los desembolsos del cliente se atan al cumplimiento y aceptación formal de los hitos `M1` a `M6` (`15 %`, `20 %`, `20 %`, `20 %`, `10 %` y `15 %` sobre la línea base fija de `$154.427.000 COP`), junto con los plazos de revisión y penalizaciones formalizados en [[08b-Contrato]] (Cláusulas 6, 9 y 12).
  
 ### 1.2 Evolución del plan (*Evolution of the plan*)
  
@@ -122,7 +122,8 @@ Este PMP es un documento vivo gestionado bajo **Gestión de la configuración (`
 | `REF-03` | *ISO/IEC/IEEE 16326:2009 — Systems and software engineering — Life cycle processes — Project management* | ISO / IEC / IEEE (2009) | Estructura normativa de este PMP (`08a-PMP`) |
 | `REF-04` | *Una Introducción a CMMI* (basado en CMMI v1.1 *Staged Representation*) | Villagra & Axentia (2006) | Base de objetivos y prácticas (`GG 2`, `RSKM`, `PP`, `SAM`, `DAR`, `TS`, `VER`) |
 | `REF-05` | *A Guide to the Business Analysis Body of Knowledge (BABOK v3)* | IIBA (2015) | Estructura de necesidades y requisitos (`02b`–`02e` e Issues) |
-| `REF-06` | Artefactos vivos del proyecto PetTracker (Wiki `01`–`08b`, Issues `[MOD/RF/RNF/RSG/ACT-XX]`, Project y `docs/mapa-procesos.md`) | Equipo Grupo 11 (2026) | Repositorio `Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11` |
+| `REF-06` | *ISO/IEC 25010:2011*, *ISO/IEC 25022:2016* e *ISO/IEC 25023:2016* (SQuaRE) | ISO / IEC (2011–2016) | Modelo y medidas de calidad de producto y calidad en uso (`E2-01a`, `E2-02a`, Issues `#165`–`#184`) |
+| `REF-07` | Artefactos vivos del proyecto PetTracker (Wiki `01`–`08b` y `E2-01a`–`E2-05a`, Issues `[MOD/RF/RNF/RSG/ACT/CAR/MED-XX]`, Project y `docs/mapa-procesos.md`) | Equipo Grupo 11 (2026) | Repositorio `Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11` |
  
 **Desviaciones justificadas respecto a las normas referenciadas:** (1) la `16326:2009` remite a la numeración `12207:2008`, pero este PMP adopta la numeración vigente `12207:2017` (detallado en sección 4.1); (2) la consultora carece de activos organizacionales previos, por lo que las áreas de Nivel 3 de CMMI (`RSKM`, `TS`, `VER`, `DAR`) se institucionalizan a nivel de proyecto con `GG 2` en lugar de `GG 3`; (3) el análisis de riesgos es cualitativo y no incluye FMEA formal (sección 8.3).
  
@@ -138,8 +139,11 @@ Este PMP es un documento vivo gestionado bajo **Gestión de la configuración (`
 | **EDT / WBS** | Estructura de Desglose del Trabajo (`1.1`–`1.7`, 36 paquetes en `04b`). |
 | **FIFO** | *First-In, First-Out*: política de sobrescritura del *buffer* local de 180 registros *offline* del collar (`RNF-04`). |
 | **GNSS / A-GPS** | *Global Navigation Satellite System* / *Assisted GPS*: posicionamiento satelital usado por el collar (`RI-01`, `RNF-07`). |
+| **GQM** | *Goal-Question-Metric* (Basili): enfoque descendente usado para derivar medidas de producto/uso (`E2-01a`, `E2-02a`) y KPI de procesos críticos (`E2-03b`–`E2-03d`). |
+| **KPI** | *Key Performance Indicator*: indicador clave de desempeño de un proceso crítico (no del producto), con meta y umbral de alerta (`E2-03b`–`E2-03d`). |
 | **MTTR** | *Mean Time To Repair*: tiempo medio de recuperación ante fallo de la plataforma (`≤ 30 min`, `RNF-09`). |
 | **OTA** | *Over-The-Air*: actualización remota del firmware del collar con partición de respaldo/*rollback* (`RNF-17`, `[RSG-09]`). |
+| **PDCA** | *Plan-Do-Check-Act* (ciclo de Deming / CMMI `CAR`): mecanismo formal de análisis de causa raíz y estandarización de mejoras de proceso (`E2-04a`). |
 | **PERT / CPM** | *Program Evaluation and Review Technique* y *Critical Path Method*: método de estimación de tres puntos (`O, M, P`) y ruta crítica (`06b`). |
 | **PoC** | *Proof of Concept*: prueba técnica obligatoria sobre los 15 kits del Mes 2 antes de liberar la compra del lote inicial de 30 collares (`07c`). |
 | **RBAC** | *Role-Based Access Control*: control de acceso por rol que separa dueños, soporte y administradores (`RNF-18`). |
@@ -680,7 +684,7 @@ Caracterizado en [[07c-Proceso-Adquisicion]] mediante **ISO/IEC/IEEE 12207:2017 
 - **Controles de selección y aceptación:** solicitud técnica con criterios excluyentes (`RNF-08`: `≤ 45 g` y certificado `IP67` de laboratorio tercero; `RI-09`: SDK y OTA abiertos con respaldo) y deseables ponderados (`[RSG-18]` acelerómetro, `[RSG-19]` A-GPS); precalificación obligatoria de **dos proveedores** (principal y alterno frente a `[RSG-01]`); **Prueba de Concepto (PoC)** obligatoria sobre los kits del Mes 2 como condición suspensiva para liberar el lote de 30 unidades; protocolo de recepción estandarizado tras el ciclo PDCA ([[E2-04a-Ciclo-PDCA]]): reporte de prueba de hermeticidad por número de serie en cada despacho, inmersión al 100 % de las unidades y peso y fijación GPS por muestra, con reposición por garantía si el defecto supera el `2 %` (`[RSG-16]`); y pago escalonado únicamente tras emitir **Acta de Aceptación**.
 - **Gobierno y reservas:** liderado técnicamente por `@Jmedinabe` con apoyo de inspección de `@manuelrestrepo23`, auditoría objetiva independiente (`GP 2.9`) de `@MasterJeremito54` y control gerencial de `@Gmiercrack`, respaldado por la partida de contingencia C1 (`$4.813.000 COP`) para activar el proveedor alterno si falla la PoC o el retraso supera 5 días hábiles.
  
-**Brechas:** los proveedores concretos, cotizaciones vinculantes y plazos exactos de nacionalización solo se cerrarán al ejecutar `[ACT-04]` tras adjudicar el contrato; la garantía posventa del lote entregado al cliente requiere cláusula específica en [[08b-Contrato]].
+**Brechas:** los proveedores concretos, cotizaciones vinculantes y plazos exactos de nacionalización solo se cerrarán al ejecutar `[ACT-04]` tras adjudicar el contrato *(la cesión de la garantía posventa del lote al cliente ya quedó formalizada en [[08b-Contrato]], Cláusula 10.2)*.
  
 ### 9.3 Plan de implementación técnica en ramas concurrentes — Implementación (`6.4.7`)
  
