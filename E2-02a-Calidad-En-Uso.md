@@ -84,6 +84,24 @@ Las medidas se recolectan en la validación en campo `[ACT-17]`, que es el únic
   - Se pide responder cada ítem de inmediato, sin pensarlo mucho.
   - Todos los ítems deben quedar respondidos. Si el participante no sabe qué contestar, marca el punto central (3). Un cuestionario incompleto no se cuenta.
 - **Fuente del dato:** cuestionario SUS en una traducción al español ya publicada (versión validada de Sevilla-González et al., «Spanish Version of the System Usability Scale for the Assessment of Electronic Tools: Development and Validation», *JMIR Human Factors*, 7(4), e21161, 2020), aplicado dentro de la app o en un formulario enviado al terminar la beta. Se usa una traducción publicada y no una propia para que el puntaje se pueda comparar con la tabla de interpretación. El participante responde pensando en las dos semanas completas de uso.
+- **Cuestionario que se aplica.** Se usan tal cual la instrucción y los 10 ítems de la versión en español de Sevilla-González et al. (2020, *Multimedia Appendix 2*, licencia CC BY 4.0), sin cambiar el texto. El cuestionario dice «la herramienta» para referirse al sistema evaluado. Antes de empezar se le aclara al participante: «la herramienta es PetTracker, la app y el collar que usó durante estas dos semanas».
+
+  *Instrucción:* «Por favor seleccione de cada uno de los enunciados la opción que mejor describa su experiencia con la herramienta electrónica. Un puntaje de 1 significa que usted se encuentra totalmente en desacuerdo con el enunciado, mientras que un puntaje en 5 significa que está totalmente de acuerdo, un puntaje de 3 significaría que usted se encuentra neutral con el enunciado.»
+
+  | N.º | Enunciado | Sentido | Aporte al puntaje |
+  |---|---|---|---|
+  | 1 | Me gustaría usar esta herramienta frecuentemente. | Positivo | r − 1 |
+  | 2 | Considero que esta herramienta es innecesariamente compleja. | Negativo | 5 − r |
+  | 3 | Considero que la herramienta es fácil de usar. | Positivo | r − 1 |
+  | 4 | Considero necesario el apoyo de personal experto para poder utilizar esta herramienta. | Negativo | 5 − r |
+  | 5 | Considero que las funciones de la herramienta están bien integradas. | Positivo | r − 1 |
+  | 6 | Considero que la herramienta presenta muchas contradicciones. | Negativo | 5 − r |
+  | 7 | Imagino que la mayoría de las personas aprenderían a usar esta herramienta rápidamente. | Positivo | r − 1 |
+  | 8 | Considero que el uso de esta herramienta es tedioso. | Negativo | 5 − r |
+  | 9 | Me sentí muy confiado al usar la herramienta. | Positivo | r − 1 |
+  | 10 | Necesité saber bastantes cosas antes de poder empezar a usar esta herramienta. | Negativo | 5 − r |
+
+  Escala: 1 = Totalmente en desacuerdo … 5 = Totalmente de acuerdo; *r* es la respuesta del participante. La traducción conserva el orden del original (ítems impares positivos y pares negativos), así que la fórmula de la función adaptada se aplica sin cambios.
 - **Cuándo se recolecta:** al terminar los 14 días de `[ACT-17]` (semana 21). La SUS preliminar sobre el prototipo en `[ACT-11]` es formativa: es el disparador de `[RSG-13]` y no cuenta para la aceptación.
 - **Umbral:** media ≥ 80 con al menos 12 participantes, de los cuales al menos 3 son mayores de 60 años. Lo fijan el modelo verbal (sección 6) y `RNF-14`.
   - La media de los mayores de 60 años se reporta por separado como **señal de alerta** (no es un umbral): 3 personas no bastan para concluir, pero una diferencia grande indica dónde rediseñar.
