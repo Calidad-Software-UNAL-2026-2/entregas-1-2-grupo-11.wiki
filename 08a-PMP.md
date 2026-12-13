@@ -1,4 +1,4 @@
-# Plan de Gestión del Proyecto (PMP) — PetTracker v1.0
+#Plan de Gestión del Proyecto (PMP) — PetTracker v1.0
 
 ### Portada (*Title page*)
 
@@ -107,7 +107,7 @@ El cronograma tiene 6 hitos (M1–M6) y 20 actividades `[ACT-XX]`. Con inicio el
 Este PMP es un documento vivo gestionado bajo **Gestión de la configuración (`6.3.5`, sección 8.4)** dentro del repositorio wiki de GitHub (`entregas-1-2-grupo-11.wiki`), donde cada modificación conserva autor, fecha y justificación en el historial de commits.
 
 - **Actualizaciones programadas:** se revisa al cierre de cada hito mayor (`M1`–`M6`) y al incorporar planes de calidad, medición y mejora continua (como ocurrirá en la versión `2.0` del plan).
-- **Actualizaciones no programadas:** se disparan ante la activación de un riesgo alto con impacto en línea base, un cambio de alcance/requisitos aprobado por el Comité de Control de Cambios (`§8.4`), o una desviación `CPI`/`SPI < 0,90` (`§6.4`).
+- **Actualizaciones no programadas:** se disparan ante la activación de un riesgo alto con impacto en línea base, un cambio de alcance/requisitos aprobado por el Comité de Control de Cambios (`sección8.4`), o una desviación `CPI`/`SPI < 0,90` (`sección6.4`).
 - **Control y difusión:** la línea base inicial y cada nueva versión se aprueban por el gerente (`@Gmiercrack`) previa revisión cruzada del equipo, actualizando la tabla de *Historial de cambios* al inicio del documento y notificando al equipo y al cliente mediante el repositorio y los reportes de hito.
 
 ---
@@ -123,7 +123,7 @@ Este PMP es un documento vivo gestionado bajo **Gestión de la configuración (`
 | `REF-05` | *A Guide to the Business Analysis Body of Knowledge (BABOK v3)* | IIBA (2015) | Estructura de necesidades y requisitos (`02b`–`02e` e Issues) |
 | `REF-06` | Artefactos vivos del proyecto PetTracker (Wiki `01`–`08b`, Issues `[MOD/RF/RNF/RSG/ACT-XX]`, Project y `docs/mapa-procesos.md`) | Equipo Grupo 11 (2026) | Repositorio `Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-11` |
 
-**Desviaciones justificadas respecto a las normas referenciadas:** (1) la `16326:2009` remite a la numeración `12207:2008`, pero este PMP adopta la numeración vigente `12207:2017` (detallado en `§4.1`); (2) la consultora carece de activos organizacionales previos, por lo que las áreas de Nivel 3 de CMMI (`RSKM`, `TS`, `VER`, `DAR`) se institucionalizan a nivel de proyecto con `GG 2` en lugar de `GG 3`; (3) el análisis de riesgos es cualitativo y no incluye FMEA formal (`§8.3`).
+**Desviaciones justificadas respecto a las normas referenciadas:** (1) la `16326:2009` remite a la numeración `12207:2008`, pero este PMP adopta la numeración vigente `12207:2017` (detallado en `sección4.1`); (2) la consultora carece de activos organizacionales previos, por lo que las áreas de Nivel 3 de CMMI (`RSKM`, `TS`, `VER`, `DAR`) se institucionalizan a nivel de proyecto con `GG 2` en lugar de `GG 3`; (3) el análisis de riesgos es cualitativo y no incluye FMEA formal (`sección8.3`).
 
 ---
 
@@ -133,7 +133,7 @@ Este PMP es un documento vivo gestionado bajo **Gestión de la configuración (`
 |---|---|
 | **AFP / UFP / FPA** | *Adjusted / Unadjusted Function Points* y *Function Point Analysis* (IFPUG): técnica de medición de tamaño funcional usada en `06a`. |
 | **COTS** | *Commercial-Off-The-Shelf*: collar GPS comercial adquirido a un tercero (`6.1.1`), sobre el cual el equipo desarrolla e integra firmware propio. |
-| **CPI / SPI** | *Cost Performance Index* (`EV/AC`) y *Schedule Performance Index* (`EV/PV`): índices de valor ganado para controlar presupuesto y plazo (`§6.4`). |
+| **CPI / SPI** | *Cost Performance Index* (`EV/AC`) y *Schedule Performance Index* (`EV/PV`): índices de valor ganado para controlar presupuesto y plazo (`sección6.4`). |
 | **EDT / WBS** | Estructura de Desglose del Trabajo (`1.1`–`1.7`, 36 paquetes en `04b`). |
 | **FIFO** | *First-In, First-Out*: política de sobrescritura del *buffer* local de 180 registros *offline* del collar (`RNF-04`). |
 | **GNSS / A-GPS** | *Global Navigation Satellite System* / *Assisted GPS*: posicionamiento satelital usado por el collar (`RI-01`, `RNF-07`). |
@@ -376,7 +376,7 @@ La contingencia se libera solo cuando se cumple el disparador de un riesgo, y la
 
 ### 6.5 Plan de aseguramiento de la calidad (*Quality assurance plan*)
 
-El control y aseguramiento de la calidad de los procesos y productos de trabajo articula **Aseguramiento de la calidad (`6.3.8`, §8.6)**, **Medición (`6.3.7`, §8.7)**, **Verificación (`6.4.9`, §8.9)** y **Validación (`6.4.11`, §8.9)**:
+El control y aseguramiento de la calidad de los procesos y productos de trabajo articula **Aseguramiento de la calidad (`6.3.8`, sección8.6)**, **Medición (`6.3.7`, sección8.7)**, **Verificación (`6.4.9`, sección8.9)** y **Validación (`6.4.11`, sección8.9)**:
 
 - **Control de productos de trabajo:** revisiones entre pares con listas de chequeo antes de congelar versiones candidatas (`VER SG 2`), pruebas dinámicas independientes en las compuertas M3 y M4 contra los 14 RNF técnicos, integración extremo a extremo en M5 y validación en campo con usuarios reales (`SUS ≥ 80`, GPS `≤ 10 m`) en M6.
 - **Control de procesos:** evaluación objetiva de adhesión (`GP 2.9`) antes de cerrar compuertas clave y seguimiento de no conformidades hasta su cierre en GitHub Issues.
@@ -392,10 +392,10 @@ El control y aseguramiento de la calidad de los procesos y productos de trabajo 
 
 El cierre del proyecto ocurre al finalizar el Mes 6 (**Milestone M6, `[ACT-20]`**), una vez entregada y aceptada la **versión 1.0 funcional en producción** (sin fase posterior de operación ni mantenimiento 24/7, excluidos en [[04b-Declaracion-Alcance]]).
 
-- **Cierre contractual y aceptación (`6.1.2`):** verificación final de entregables frente a los criterios de aceptación (`§4.5`), suscripción del **Acta de Entrega y Cierre Contractual** con el cliente (`@Gmiercrack`) y liberación del equipo consultor al concluir las 26 semanas.
-- **Cierre administrativo y de acuerdos:** cierre formal del expediente de compra con el proveedor de collares dejando vigente únicamente la garantía posventa (`07c` §4.6).
+- **Cierre contractual y aceptación (`6.1.2`):** verificación final de entregables frente a los criterios de aceptación (`sección4.5`), suscripción del **Acta de Entrega y Cierre Contractual** con el cliente (`@Gmiercrack`) y liberación del equipo consultor al concluir las 26 semanas.
+- **Cierre administrativo y de acuerdos:** cierre formal del expediente de compra con el proveedor de collares dejando vigente únicamente la garantía posventa (`07c` sección4.6).
 
-**Brechas:** tal como se advirtió en la sección 4.1, todavía no están detallados el procedimiento de archivo final del repositorio y disposición/eliminación de datos reales de ubicación recolectados durante la beta (`[RSG-20]`, §8.5), el protocolo de sesión *post-mortem* con el equipo ni la estructura del informe final de lecciones aprendidas y balance de objetivos logrados.
+**Brechas:** tal como se advirtió en la sección 4.1, todavía no están detallados el procedimiento de archivo final del repositorio y disposición/eliminación de datos reales de ubicación recolectados durante la beta (`[RSG-20]`, sección8.5), el protocolo de sesión *post-mortem* con el equipo ni la estructura del informe final de lecciones aprendidas y balance de objetivos logrados.
 
 ---
 
@@ -420,11 +420,11 @@ La ISO/IEC/IEEE 16326:2009 pide, para cada proceso de apoyo, roles, responsabili
 
 ### 8.1 Supervisión del proyecto y ambiente de trabajo (*Project supervision and work environment*)
 
-La supervisión diaria y el seguimiento operativo del equipo recaen en el gerente del proyecto (`@Gmiercrack`, proceso `6.3.2`), con autonomía técnica para cada líder de área dentro de los límites de su rol (`§4.6.3`) y de su presupuesto/alcance:
+La supervisión diaria y el seguimiento operativo del equipo recaen en el gerente del proyecto (`@Gmiercrack`, proceso `6.3.2`), con autonomía técnica para cada líder de área dentro de los límites de su rol (`sección4.6.3`) y de su presupuesto/alcance:
 
-- **Dirección y coordinación:** asignación clara de actividades `[ACT-XX]`, requisitos y riesgos en GitHub Issues y Projects; reuniones semanales de seguimiento sobre la ruta crítica y revisiones quincenales de valor ganado (`CPI`/`SPI`, §6.4).
-- **Ambiente de trabajo y flujo de información:** trabajo colaborativo centralizado en GitHub (Wiki, Issues, Pull Requests y vistas del Project) junto con los entornos de desarrollo, *staging* y pruebas (`§4.3`), asegurando visibilidad abierta del estado real para los cinco integrantes.
-- **Metas y resolución de conflictos:** las metas del equipo e individuales se fijan mediante los criterios de cumplimiento de los 6 Milestones (`M1`–`M6`) y los umbrales de calidad; las diferencias técnicas entre ramas (p. ej. cambios al contrato de interfaz) se resuelven mediante revisión basada en evidencia y, si persisten, decide el gerente apoyado por Calidad y Seguridad (`§8.2`).
+- **Dirección y coordinación:** asignación clara de actividades `[ACT-XX]`, requisitos y riesgos en GitHub Issues y Projects; reuniones semanales de seguimiento sobre la ruta crítica y revisiones quincenales de valor ganado (`CPI`/`SPI`, sección6.4).
+- **Ambiente de trabajo y flujo de información:** trabajo colaborativo centralizado en GitHub (Wiki, Issues, Pull Requests y vistas del Project) junto con los entornos de desarrollo, *staging* y pruebas (`sección4.3`), asegurando visibilidad abierta del estado real para los cinco integrantes.
+- **Metas y resolución de conflictos:** las metas del equipo e individuales se fijan mediante los criterios de cumplimiento de los 6 Milestones (`M1`–`M6`) y los umbrales de calidad; las diferencias técnicas entre ramas (p. ej. cambios al contrato de interfaz) se resuelven mediante revisión basada en evidencia y, si persisten, decide el gerente apoyado por Calidad y Seguridad (`sección8.2`).
 
 **Brecha:** no existe una política escrita de evaluación de desempeño individual ni un procedimiento formal de escalamiento interno de conflictos laborales (propio de organizaciones con área de recursos humanos, `6.2.4` excluido en `03a`).
 
@@ -612,12 +612,12 @@ El proceso 6.3.7 se incluyó porque los RNF de PetTracker se aceptan con cifras.
 
 Las revisiones y auditorías del proyecto se estructuran en cuatro niveles trazables en GitHub:
 
-- **Revisiones entre pares de desarrollo (`VER SG 2`):** revisiones técnicas cruzadas sobre *pull requests*, código crítico (gestión energética, OTA, RBAC, anonimización) y documentos de la wiki antes de congelar versiones candidatas (`§8.9`).
+- **Revisiones entre pares de desarrollo (`VER SG 2`):** revisiones técnicas cruzadas sobre *pull requests*, código crítico (gestión energética, OTA, RBAC, anonimización) y documentos de la wiki antes de congelar versiones candidatas (`sección8.9`).
 - **Auditorías de aseguramiento de calidad (`6.3.8` / `GP 2.9`):** evaluación objetiva con lista de chequeo por un par independiente antes de liberar los pagos de hardware en M2 (`07c`) y antes de cerrar las compuertas de verificación M3 y M4 (`07e`).
-- **Revisiones gerenciales de progreso (`6.3.2` / `GP 2.10`):** revisión semanal de riesgos altos y ruta crítica, revisión quincenal de `CPI`/`SPI` (`§6.4`) y aprobación de paso de etapa al cierre de cada hito `M1`–`M6`.
+- **Revisiones gerenciales de progreso (`6.3.2` / `GP 2.10`):** revisión semanal de riesgos altos y ruta crítica, revisión quincenal de `CPI`/`SPI` (`sección6.4`) y aprobación de paso de etapa al cierre de cada hito `M1`–`M6`.
 - **Revisiones conjuntas con el cliente y entidades externas:** presentación del perfil de riesgos y entregables en cada hito con el cliente/comité evaluador y aceptación final en `[ACT-20]`. Como **entidades externas con rol de aprobación o validación** intervienen: los revisores de **Google Play** y **App Store** (`[ACT-18]`, `[RSG-08]`) para aprobar la publicación de la app v1.0, y un **laboratorio tercero acreditado** cuyo certificado respalda el grado de protección **IP67** del collar comercial (`RNF-08`, `07c`).
 
-**Brecha:** no existe todavía un calendario fechado de auditorías independientes de proceso ni formatos estandarizados de actas de revisión conjunta con el cliente (coherente con §8.6).
+**Brecha:** no existe todavía un calendario fechado de auditorías independientes de proceso ni formatos estandarizados de actas de revisión conjunta con el cliente (coherente con sección8.6).
 
 ### 8.9 Verificación y validación (*Verification and validation*)
 
