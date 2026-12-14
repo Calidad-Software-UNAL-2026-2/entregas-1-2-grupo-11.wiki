@@ -67,7 +67,7 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
-| 1.0 | 13/12/2023 | versión 0.1 | Entrega 1 |
+| 1.0 | _(fecha de cierre de la Entrega 1)_ | Versión inicial | Entrega 1 |
 | 2.0 | | | |
 
 **Paso 6 — revisión cruzada.** Antes de consolidar el PMP, cada artefacto lo revisa un integrante distinto de quien lo elaboró. Dejen evidencia de esa revisión: comentarios en los issues o commits de verificación en las páginas de la wiki.
