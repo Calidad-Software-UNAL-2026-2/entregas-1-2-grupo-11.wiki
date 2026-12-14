@@ -287,7 +287,7 @@ Cinco integrantes, sin contrataciones. La dedicación promedio es de 18 h/semana
  
 #### 5.1.3 Plan de adquisición de recursos (*Resource acquisition plan*)
  
-Se compran 15 collares de desarrollo y pruebas en el mes 2, y el lote inicial de 30 se recibe y acepta en el mes 3. Cada entrega de collares se recibe con el protocolo que se estandarizó en el ciclo PDCA de la Entrega 2 ([[E2-04a-Ciclo-PDCA]]): el proveedor envía un reporte de prueba de hermeticidad por número de serie y el equipo hace la prueba de inmersión al 100 % de las unidades antes de firmar el acta. La nube de desarrollo y pruebas corre los 6 meses, los planes SIM desde el mes 2 y las cuentas de Google Play y App Store se abren en el mes 5. **Teléfonos de prueba.** Para verificar la compatibilidad (`RNF-15`), la infraestructura incluye una matriz de teléfonos Android e iOS ([[03a-Mapa-Procesos-Caracterizacion]], procesos 6.2.2, 6.4.8 y 6.4.9). El presupuesto no les asigna costo, así que se asume que los aporta el equipo. **Brecha:** la composición de la matriz (modelos y versiones de sistema operativo) todavía no está definida.
+Se compran 15 collares de desarrollo y pruebas en el mes 2, y el lote inicial de 30 se recibe y acepta en el mes 3. Cada entrega de collares se recibe con el protocolo que se estandarizó en el ciclo PDCA de la Entrega 2 ([[E2-04a-Ciclo-PDCA]]): el proveedor envía un reporte de prueba de hermeticidad por número de serie y el equipo hace la prueba de inmersión al 100 % de las unidades antes de firmar el acta. La nube de desarrollo y pruebas corre los 6 meses, los planes SIM desde el mes 2 y las cuentas de Google Play y App Store se abren en el mes 5. **Teléfonos de prueba.** Para verificar la compatibilidad (`RNF-15`), la infraestructura incluye una matriz de teléfonos **Android 10 (API 29) o superior** e **iOS 16.0 o superior** ([[03a-Mapa-Procesos-Caracterizacion]], procesos 6.2.2, 6.4.8 y 6.4.9), compuesta como mínimo por **4 dispositivos físicos** (≥ 3 Android de distintos fabricantes —incluyendo 1 de gama baja y 1 con gestión agresiva de batería por `[RSG-05]`— y ≥ 1 iOS, cubriendo distintos tamaños de pantalla). El presupuesto no les asigna costo, así que se asume que los aporta el equipo. **Brecha acotada:** el rango mínimo de sistemas operativos y el tamaño de la matriz ya están fijados; solo queda pendiente listar los modelos físicos exactos aportados por el equipo al iniciar ejecución.
  
 #### 5.1.4 Plan de capacitación del personal (*Project staff training plan*)
  
@@ -664,7 +664,7 @@ Las revisiones y auditorías del proyecto se estructuran en cuatro niveles traza
 - evaluación de usabilidad `SUS ≥ 80` (`RNF-14`) con usuarios de distintas edades;
 - aceptación formal del cliente previa a la Transición (`6.4.10`).
  
-**Brechas:** no están elegidas las herramientas específicas de pruebas automatizadas (sección 4.4), no está definida la composición exacta de modelos/versiones de la matriz de teléfonos (sección 5.1.3) y aún no se ha formalizado el plan detallado de Validación (`6.4.11`) al mismo nivel normativo que el de Verificación (`07e`).
+**Brechas:** no están elegidas las herramientas específicas de pruebas automatizadas (sección 4.4), queda pendiente listar los modelos físicos exactos de la matriz de teléfonos (ya acotada en `RNF-15` a ≥ 4 equipos con Android 10+ e iOS 16+, sección 5.1.3) y aún no se ha formalizado el plan detallado de Validación (`6.4.11`) al mismo nivel normativo que el de Verificación (`07e`).
  
 ---
  

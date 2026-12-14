@@ -23,7 +23,7 @@
 | --- | --- |
 | Tiempo | La ejecución total del proyecto es de **seis (6) meses**, incluyendo análisis, adquisición de hardware de terceros, diseño, desarrollo de firmware y software, integración, validación y despliegue en producción. |
 | Alcance netamente de software | El equipo consultor desarrolla exclusivamente componentes de software (firmware del collar, backend/plataforma, app móvil y panel administrativo). **No diseña ni fabrica hardware físico**; el collar GPS se adquiere a un proveedor externo. |
-| Plataforma móvil | La aplicación debe operar en **Android e iOS**, utilizando **React Native** y ser compatible con la matriz de dispositivos y sistemas operativos definida. |
+| Plataforma móvil | La aplicación debe operar en **Android 10 (API 29) o superior** e **iOS 16.0 o superior** (hasta la versión estable vigente al lanzamiento), utilizando **React Native**, y ser compatible con la matriz de dispositivos definida por el equipo (`RNF-15`). |
 | Comunicaciones externas | La transmisión de datos del collar depende de la red móvil del operador y la obtención de coordenadas depende de la constelación satelital GPS/GNSS. La cobertura celular y la recepción satelital en interiores o cañones urbanos escapan al control del software. |
 | Frontera de entrega y operación | El proyecto cubre el despliegue inicial en producción, la carga de firmware en el lote inicial de collares y la publicación de la primera versión en Google Play y App Store (con cuentas e infraestructura productiva dispuestas según acuerdo contractual con el cliente). La operación comercial continua 24/7 y los costos recurrentes post-entrega quedan fuera de este contrato. |
 
