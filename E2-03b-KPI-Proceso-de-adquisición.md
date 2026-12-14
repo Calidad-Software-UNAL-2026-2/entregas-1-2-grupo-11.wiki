@@ -13,6 +13,8 @@
 *"Analizar **el proceso de Adquisición (6.1.1)** con el propósito de **controlarlo y mejorarlo** con respecto a **la puntualidad de suministro, la eficacia de selección y aceptación de hardware COTS y la agilidad en la resolución de incidencias y reposiciones con proveedores**, desde el punto de vista de **el gerente del proyecto y el líder de Firmware/IoT**, en el contexto de **la compra escalonada de los 45 collares GPS de PetTracker v1.0 (Milestone M2)**."*
 
 > **Objetivo:** Asegurar que la compra y aceptación escalonada de los 45 collares comerciales (15 unidades de desarrollo/pruebas en Mes 2 por `$3.300.000 COP` y 30 unidades de lote inicial en Mes 3 por `$6.600.000 COP`) se ejecute dentro de los plazos comprometidos sin desplazar la ruta crítica, logre aceptación conforme en la primera inspección y resuelva con agilidad cualquier bloqueo técnico, aduanero o de garantía con el proveedor.
+>
+> **Nota aclaratoria de alcance ([[07c-Proceso-Adquisicion]]):** En coherencia con la delimitación de *PetTracker* como proyecto estrictamente de software e integración de firmware, estos KPI controlan únicamente el desempeño del proceso de gestión y apoyo de compra de los **45 dispositivos COTS destinados a desarrollo, integración extremo a extremo (`[ACT-16]`) y pruebas piloto en campo (`[ACT-17]`)**, sin abarcar ingeniería de hardware ni abastecimiento comercial masivo.
 
 ## 3. Preguntas
 
