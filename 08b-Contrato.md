@@ -36,6 +36,8 @@ El Proveedor se obliga a diseñar, desarrollar, integrar, verificar, validar en 
    - Módulo de comunidad y educación para dueños (`NI-06`, `NI-24`, `NI-26`), postergado fuera de la versión 1.0.
    - Servicios veterinarios, monitoreo biométrico/de salud, pasarelas de pago no solicitadas y garantías de recuperación física de la mascota o de señal celular/satelital en interiores, túneles o sótanos.
 
+> **Nota aclaratoria sobre el alcance del hardware COTS ([[07c-Proceso-Adquisicion]]):** El objeto de este contrato es estrictamente de **software e integración de firmware** y no abarca ingeniería, diseño, manufactura, certificación regulatoria ni abastecimiento comercial de hardware. La gestión y apoyo de compra de los 45 collares comerciales COTS (`15` unidades para desarrollo/verificación y `30` unidades del lote inicial/piloto) se circunscribe exclusivamente a disponer de los dispositivos físicos necesarios para desarrollar el firmware, ejecutar la integración extremo a extremo (`[ACT-16]`) y realizar la validación beta en campo (`[ACT-17]`), transfiriéndose al Cliente el lote piloto ya verificado al cierre sin que el Proveedor asuma rol de fabricante ni distribuidor comercial de hardware. Queda expresamente excluida del alcance cualquier compra masiva, importación o suministro comercial recurrente de collares para la operación futura del Cliente.
+
 ### Cláusula 3 — Cooperación entre las Partes y Trazabilidad
 
 Ambas partes se comprometen a cooperar activamente para el cumplimiento del cronograma:
