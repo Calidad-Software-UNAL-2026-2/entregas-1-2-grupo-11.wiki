@@ -24,6 +24,9 @@ Dado que el alcance contractual del equipo es exclusivamente de **software e int
 
 El presupuesto asignado a los **45 collares** es de **`$9.900.000 COP`**, respaldado por una reserva de contingencia de **`$4.813.000 COP`** para activar el proveedor alterno precalificado ante un incumplimiento.
 
+> **Nota aclaratoria — Delimitación estricta del alcance de hardware (solo dispositivos de prueba y piloto):**
+> El proyecto **PetTracker** es estrictamente un proyecto de **software e integración de firmware** y **no pretende abarcar casos de ingeniería, diseño, manufactura, certificación regulatoria ni abastecimiento comercial de hardware**. El proceso de **Adquisición (`6.1.1`)** se contempla únicamente con el alcance de **gestión y apoyo técnico de compra para los dispositivos de prueba y piloto** necesarios para viabilizar el desarrollo del firmware (`15 unidades` en `[ACT-05]`), la integración extremo a extremo (`[ACT-16]`) y la validación beta en campo con usuarios y mascotas (`30 unidades` en `[ACT-06]` → `[ACT-17]`). En todo este documento, la denominación *«collares comerciales»* hace referencia exclusivamente a su naturaleza **COTS** (*Commercial-Off-The-Shelf*, adquiridos listos en el mercado y no fabricados por el equipo) y no implica comercialización ni suministro masivo de hardware; toda adquisición comercial a escala para operación futura es responsabilidad exclusiva del cliente fuera de este alcance. Pese a estar acotado únicamente a dispositivos de prueba y piloto, el proceso mantiene plenamente su **criticidad** (`18,1 %` de la ruta crítica, contingencia C1 y habilitador de `RNF-08` / `RI-09`), ya que sin contar oportunamente con estas unidades verificadas no es posible construir, integrar ni probar el sistema de software.
+
 ### 1.3 Documentos complementarios
 
 | Página / artefacto | Qué contiene | Relación con este proceso |
@@ -42,9 +45,10 @@ El presupuesto asignado a los **45 collares** es de **`$9.900.000 COP`**, respal
 
 De acuerdo con la cláusula `5.2.1` y `6.1` de ISO/IEC/IEEE 12207:2017, un sistema de software requiere componentes físicos (*hardware*) para operar, y el proceso `6.1.1 Acquisition process` provee los mecanismos para adquirir elementos de un sistema a un proveedor externo mediante un acuerdo. En **PetTracker**, el objeto de adquisición no es un desarrollo a la medida de hardware, sino un **producto comercial disponible (*Commercial-Off-The-Shelf — COTS*)** con SDK abierto y soporte OTA (`RI-09`, `45 unidades` totales en dos entregas).
 
-Este contexto introduce dos condiciones clave de *tailoring*:
+Este contexto introduce tres condiciones clave de *tailoring*:
 1. **Naturaleza COTS y escala de consultora:** Siguiendo la Nota 3 de `6.1.1.3 a) 1)`, al tratarse de un dispositivo comercial adquirido por una consultora de cinco personas, la adquisición se enfoca en especificar criterios técnicos verificables, precalificar proveedores, validar técnicamente el SDK mediante una prueba de concepto y formalizar un contrato de compraventa con garantía, sin montar procesos licitatorios públicos complejos.
 2. **Etapa de licitación (Entrega 1) vs. ejecución del proyecto (Meses 1–3):** En esta entrega se dejan **definidos y aprobados** la estrategia de adquisición, los requisitos técnicos de compra y los criterios de evaluación/aceptación (`6.1.1.3 a)`), mientras que la solicitud formal a proveedores, la negociación del contrato, el monitoreo de importación y la aceptación física de las 45 unidades (`6.1.1.3 b)`–`e)`) quedan **formalmente diseñados para ejecutarse** en el Milestone **M2** (`[ACT-04]`–`[ACT-06]`) una vez adjudicado el contrato con el cliente.
+3. **Alcance acotado exclusivamente a unidades de prueba y piloto (sin gestión de hardware productivo/comercial):** El *tailoring* de `6.1.1` se restringe a la gestión y apoyo de compra de los dispositivos estrictamente indispensables para desarrollo de firmware (`15 unidades`) e integración extremo a extremo y validación beta en campo (`30 unidades`). Por esta razón, el proceso no incorpora actividades de ingeniería de hardware, gestión de cadena de suministro masiva ni operación logística comercial posproyecto, concentrando su rigor únicamente en asegurar que las unidades de prueba/piloto lleguen a tiempo y cumplan los requisitos técnicos que habilitan el software.
 
 ### 2.2 Propósito y resultados esperados (`6.1.1.1` y `6.1.1.2`)
 
@@ -162,6 +166,8 @@ Aunque *PetTracker* opera a nivel de madurez 2, la selección del proveedor de c
 En el Nivel 3 de CMMI existe el área **Gestión Integrada de Proveedores (SS) (ISM)** (Villagra, 2006, pp. 36–37), orientada a la disciplina *supplier sourcing* mediante dos objetivos: **SG 1 Analizar y Seleccionar Proveedores de Productos** (`SP 1.1`–`SP 1.2`) y **SG 2 Coordinar Trabajo con Proveedores** (`SP 2.1 Monitorear Procesos Seleccionados del Proveedor`, `SP 2.2 Evaluar Artefactos Seleccionados del Proveedor` y `SP 2.3 Revisar el Acuerdo con el Proveedor`).
 
 **Decisión: No se aplica.** Como señala el modelo (p. 37), `ISM` está concebida para establecer *«alianza estratégica con proveedores»* mediante contratos marco que contemplan *«auditoría de productos y procesos»* sobre actividades críticas delegadas al proveedor. En *PetTracker* **no** se subcontrata diseño electrónico ni manufactura a medida, ni el equipo tiene facultad para auditar los procesos internos de fábrica de un fabricante internacional de hardware COTS. Los riesgos de adquisición quedan completamente cubiertos con `SAM` (Nivel 2) + el apoyo acotado de `DAR` para la selección formal.
+
+> **Nota aclaratoria de congruencia con el alcance:** Esta exclusión refuerza que el proyecto no pretende cubrir ingeniería ni aprovisionamiento comercial de hardware; la interacción con el proveedor se limita estrictamente a gestionar y apoyar la compra acotada de los dispositivos COTS necesarios para pruebas de firmware, integración extremo a extremo y validación piloto en campo.
 
 ---
 
