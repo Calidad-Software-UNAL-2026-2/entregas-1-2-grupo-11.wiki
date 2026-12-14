@@ -1,6 +1,6 @@
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
-| 1.0 | _(fecha de cierre de la Entrega 1)_ | Versión inicial | Entrega 1 |
+| 1.0 | 12/12/2026| Versión inicial | Entrega 1 |
 | 2.0 | 13/12/2026 | 1.1.4, 1.2, 2, 3, 4.2, 4.5, 5.1.3, 5.2.5, 6.5, 8.3, 8.6, 8.7, 8.8, 9.2 y Anexos | Entrega 2: se agregan las medidas de calidad de producto y en uso, los KPI de los procesos críticos, el ciclo PDCA y las prácticas de mejora continua. |
 
 
